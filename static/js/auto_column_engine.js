@@ -973,7 +973,7 @@
   // 즉시 정제 수행
   sanitizeObsoleteColumnsAndTitles();
 
-  function ensureDynamicColumnBatch() {
+  function ensureDynamicColumnBatch(forceExpand) {
     sanitizeStoredColumnImages();
     // 1. 기존 캐시된 동적 풀 복원
     try {
@@ -999,7 +999,7 @@
     });
 
     // 3. 풀이 고갈된 경우, 신규 배치를 생성하여 풀에 영구 확장
-    if (!hasAvailable) {
+    if (!hasAvailable || forceExpand) {
       var added = [];
       var curPoolCount = columnsPool.length;
 
@@ -1022,7 +1022,7 @@
       });
 
       // 템플릿마저 다 소진되었을 경우, 무제한 신규 생성기 작동
-      if (added.length === 0) {
+      if (added.length === 0 || forceExpand) {
         var batchSerial = Math.floor(curPoolCount / 5) + 1;
         var clinicalThemes = [
           {
@@ -1143,22 +1143,120 @@
     }
   }
 
-  function checkAndRunAutoColumnPublish(isManual) {
-    // Only superadmin or manual trigger can publish new articles
-    // Prevents regular visitors from generating fragmented local posts
-    var isAdminUser = false;
-    try {
-      if (typeof window !== 'undefined' && typeof window.isHealimSuperAdmin === 'function') {
-        isAdminUser = window.isHealimSuperAdmin();
-      } else {
-        var rawUser = localStorage.getItem('healim_auth_user');
-        if (rawUser) {
-          var u = JSON.parse(rawUser);
-          isAdminUser = u && (u.id === 'healim0071' || u.role === 'superadmin');
+  // ──────────────────────────────────────────────────────────
+  // [결정론적(Deterministic) 글로벌 스케줄 자동발행 엔진]
+  // PC·모바일·모든 브라우저(로그인/비로그인 무관)가 동일한 기준 시각과 시드로
+  // 100% 똑같은 예약 발행 치료칼럼(동일 제목·날짜·ID·조회수)을 노출하도록 보장합니다.
+  // ──────────────────────────────────────────────────────────
+  var DETERMINISTIC_COL_EPOCH = Date.parse('2026-11-20T00:00:00+09:00');
+  var DETERMINISTIC_COL_SEED = 2026112022;
+
+  function colMulberry32(seed) {
+    var a = seed >>> 0;
+    return function() {
+      a |= 0;
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function formatKstDateOnlyCol(ts) {
+    var d = new Date(ts + 9 * 3600 * 1000);
+    return d.getUTCFullYear() + '.' + String(d.getUTCMonth() + 1).padStart(2, '0') + '.' + String(d.getUTCDate()).padStart(2, '0');
+  }
+
+  function buildDeterministicColumnSlots(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var prng = colMulberry32(DETERMINISTIC_COL_SEED);
+    var slots = [];
+    var curDayBase = DETERMINISTIC_COL_EPOCH;
+    var maxSlots = 180;
+
+    for (var i = 0; i < maxSlots; i++) {
+      var dayOffset = prng() < 0.5 ? 1 : 2;
+      curDayBase += dayOffset * 24 * 3600 * 1000;
+      var hour = 8 + Math.floor(prng() * 3);
+      var minute = Math.floor(prng() * 60);
+      var second = Math.floor(prng() * 60);
+      var views = 185 + Math.floor(prng() * 135);
+      var slotTs = curDayBase + (hour * 3600 + minute * 60 + second) * 1000;
+      slots.push({ index: i + 1, timestamp: slotTs, views: views });
+      if (slotTs > targetNow) break;
+    }
+    return slots;
+  }
+
+  function getNextDeterministicColumnSchedule(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicColumnSlots(targetNow);
+    for (var i = 0; i < slots.length; i++) {
+      if (slots[i].timestamp > targetNow) return slots[i].timestamp;
+    }
+    return targetNow + 24 * 3600 * 1000;
+  }
+
+  function getDeterministicScheduledColumns(baseItems, nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicColumnSlots(targetNow);
+    var dueSlots = slots.filter(function(s) { return s.timestamp <= targetNow; });
+    if (dueSlots.length === 0) return [];
+
+    var candidates = [];
+    for (var expandAttempt = 0; expandAttempt < 3; expandAttempt++) {
+      ensureDynamicColumnBatch(true);
+      var existingNorms = new Set();
+      if (Array.isArray(baseItems)) {
+        baseItems.forEach(function(it) {
+          if (it && it.title) existingNorms.add(normalizeColumnTitle(it.title));
+        });
+      }
+      candidates = [];
+      for (var p = 0; p < columnsPool.length; p++) {
+        var item = columnsPool[p];
+        if (!item || !item.title) continue;
+        var norm = normalizeColumnTitle(item.title);
+        if (!existingNorms.has(norm) && !isColumnPoolBlacklisted(item)) {
+          existingNorms.add(norm);
+          candidates.push(item);
         }
       }
-    } catch(e) {}
-    if (!isAdminUser && !isManual) {
+      if (candidates.length >= dueSlots.length) break;
+    }
+
+    var scheduledPosts = [];
+    for (var sIdx = 0; sIdx < dueSlots.length && sIdx < candidates.length; sIdx++) {
+      var slot = dueSlots[sIdx];
+      var article = candidates[sIdx];
+      var colTitle = sanitizeMedicalCompliance(article.title);
+      var colSummary = sanitizeMedicalCompliance(article.summary || '');
+      var rawColContent = stripColumnSeoHeader(sanitizeMedicalCompliance(article.content));
+      var colContent = ensureAeoGeoDirectAnswerCol(rawColContent, article.title, article.summary, article.category);
+      scheduledPosts.push({
+        id: 'col-sched-' + slot.index + '-' + slot.timestamp,
+        poolId: article.idPrefix,
+        category: '칼럼',
+        author: '해아림한의원',
+        date: formatKstDateOnlyCol(slot.timestamp),
+        views: slot.views,
+        image: getSafeColumnImage(article.image || article.idPrefix || article.title),
+        title: colTitle,
+        summary: colSummary || colTitle,
+        content: colContent,
+        isScheduledDeterministic: true,
+        isAutoPublished: true,
+        createdAt: slot.timestamp,
+        updatedAt: slot.timestamp
+      });
+    }
+    return scheduledPosts;
+  }
+
+  function checkAndRunAutoColumnPublish(isManual) {
+    if (!isManual) {
+      var nextTs = getNextDeterministicColumnSchedule(Date.now());
+      updateStatusBadgeUI({ nextScheduledTime: nextTs });
       return false;
     }
 
@@ -1167,11 +1265,6 @@
     sanitizeStoredPosts();
     var state = getAutoColumnState();
     var now = Date.now();
-
-    if (!isManual && now < state.nextScheduledTime) {
-      updateStatusBadgeUI(state);
-      return false; // Not yet scheduled time
-    }
 
     // 4. 자동발행 목록이 소진되면 기준에 맞춘 신규 자동발행 목록을 동적으로 보충
     ensureDynamicColumnBatch();
@@ -1235,6 +1328,7 @@
       summary: colSummary,
       content: colContent,
       isCustom: true,
+      isManualCustom: true,
       isAutoPublished: true,
       createdAt: now,
       updatedAt: now
@@ -1577,7 +1671,8 @@
       summary: cleanSummary,
       content: cleanContent,
       isCustom: true,
-      isAutoPublished: true,
+      isManualCustom: true,
+      isAutoPublished: false,
       createdAt: now,
       updatedAt: now
     };
@@ -1627,8 +1722,8 @@
       localStorage.setItem('healim_community_posts_v2', JSON.stringify(legList));
 
       // Push to HealimCloudDB
-      if (typeof window !== 'undefined' && window.HealimCloudDB && window.HealimCloudDB.pushItem) {
-        window.HealimCloudDB.pushItem('columns', newPost);
+      if (typeof window !== 'undefined' && window.HealimCloudDB && window.HealimCloudDB.savePost) {
+        window.HealimCloudDB.savePost('columns', newPost);
       }
     } catch(e) {
       console.warn('[Healim Auto-Column Engine] Storage save error:', e);
@@ -1736,6 +1831,8 @@
 
   // Global exports
   window.checkAndRunAutoColumnPublish = checkAndRunAutoColumnPublish;
+  window.getDeterministicScheduledColumns = getDeterministicScheduledColumns;
+  window.getNextDeterministicColumnSchedule = getNextDeterministicColumnSchedule;
   window.columnsPool = columnsPool;
   window.stripColumnSeoHeader = stripColumnSeoHeader;
   window.sanitizeStoredColumnPosts = sanitizeStoredPosts;

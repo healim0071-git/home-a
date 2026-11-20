@@ -1299,7 +1299,7 @@
   // 즉시 정제 수행
   sanitizeObsoleteFaqAndTitles();
 
-  function ensureDynamicFaqBatch() {
+  function ensureDynamicFaqBatch(forceExpand) {
     sanitizeStoredFaqImages();
     if (!window.autoFaqContentPool) window.autoFaqContentPool = [];
 
@@ -1323,7 +1323,7 @@
     });
 
     // 3. 풀 고갈 시 신규 배치 자동 확장
-    if (!hasAvailable) {
+    if (!hasAvailable || forceExpand) {
       var added = [];
       var curPoolCount = window.autoFaqContentPool.length;
 
@@ -1344,7 +1344,7 @@
       });
 
       // 템플릿 소진 시 무제한 임상 문답 생성기
-      if (added.length === 0) {
+      if (added.length === 0 || forceExpand) {
         var batchSerial = Math.floor(curPoolCount / 5) + 1;
         var dynamicFaqThemes = [
           {
@@ -1505,27 +1505,127 @@
     }
   }
 
-  function checkAndRunAutoFaqPublish(forceImmediate) {
-    var isAdminUser = false;
-    try {
-      if (typeof window !== 'undefined' && typeof window.isHealimSuperAdmin === 'function') {
-        isAdminUser = window.isHealimSuperAdmin();
-      } else {
-        var rawUser = localStorage.getItem('healim_auth_user');
-        if (rawUser) {
-          var u = JSON.parse(rawUser);
-          isAdminUser = u && (u.id === 'healim0071' || u.role === 'superadmin');
+  // ──────────────────────────────────────────────────────────
+  // [결정론적(Deterministic) 글로벌 스케줄 자동발행 엔진]
+  // PC·모바일·모든 브라우저(로그인/비로그인 무관)가 동일한 기준 시각과 시드로
+  // 100% 똑같은 예약 발행 FAQ(동일 제목·날짜·ID·조회수)를 노출하도록 보장합니다.
+  // ──────────────────────────────────────────────────────────
+  var DETERMINISTIC_FAQ_EPOCH = Date.parse('2026-11-20T00:00:00+09:00');
+  var DETERMINISTIC_FAQ_SEED = 2026112011;
+
+  function faqMulberry32(seed) {
+    var a = seed >>> 0;
+    return function() {
+      a |= 0;
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function formatKstDateOnlyFaq(ts) {
+    var d = new Date(ts + 9 * 3600 * 1000);
+    return d.getUTCFullYear() + '.' + String(d.getUTCMonth() + 1).padStart(2, '0') + '.' + String(d.getUTCDate()).padStart(2, '0');
+  }
+
+  function buildDeterministicFaqSlots(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var prng = faqMulberry32(DETERMINISTIC_FAQ_SEED);
+    var slots = [];
+    var curDayBase = DETERMINISTIC_FAQ_EPOCH;
+    var maxSlots = 120;
+
+    for (var i = 0; i < maxSlots; i++) {
+      var dayOffset = prng() < 0.5 ? 2 : 3;
+      curDayBase += dayOffset * 24 * 3600 * 1000;
+      var hour = 8 + Math.floor(prng() * 3);
+      var minute = Math.floor(prng() * 60);
+      var second = Math.floor(prng() * 60);
+      var views = 145 + Math.floor(prng() * 95);
+      var slotTs = curDayBase + (hour * 3600 + minute * 60 + second) * 1000;
+      slots.push({ index: i + 1, timestamp: slotTs, views: views });
+      if (slotTs > targetNow) break;
+    }
+    return slots;
+  }
+
+  function getNextDeterministicFaqSchedule(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicFaqSlots(targetNow);
+    for (var i = 0; i < slots.length; i++) {
+      if (slots[i].timestamp > targetNow) return slots[i].timestamp;
+    }
+    return targetNow + 2 * 24 * 3600 * 1000;
+  }
+
+  function getDeterministicScheduledFaqs(baseItems, nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicFaqSlots(targetNow);
+    var dueSlots = slots.filter(function(s) { return s.timestamp <= targetNow; });
+    if (dueSlots.length === 0) return [];
+
+    if (!window.autoFaqContentPool) window.autoFaqContentPool = [];
+    var candidates = [];
+    for (var expandAttempt = 0; expandAttempt < 3; expandAttempt++) {
+      ensureDynamicFaqBatch(true);
+      var existingNorms = new Set();
+      if (Array.isArray(baseItems)) {
+        baseItems.forEach(function(it) {
+          if (it && it.title) existingNorms.add(normalizeQuestionTitle(it.title));
+        });
+      }
+      candidates = [];
+      for (var p = 0; p < window.autoFaqContentPool.length; p++) {
+        var item = window.autoFaqContentPool[p];
+        if (!item || !item.title) continue;
+        var norm = normalizeQuestionTitle(item.title);
+        if (!existingNorms.has(norm) && !isFaqPoolBlacklisted(item)) {
+          existingNorms.add(norm);
+          candidates.push(item);
         }
       }
-    } catch(e) {}
-    if (!isAdminUser && !forceImmediate) {
+      if (candidates.length >= dueSlots.length) break;
+    }
+
+    var scheduledPosts = [];
+    for (var sIdx = 0; sIdx < dueSlots.length && sIdx < candidates.length; sIdx++) {
+      var slot = dueSlots[sIdx];
+      var poolItem = candidates[sIdx];
+      var faqTitle = sanitizeMedicalCompliance(poolItem.title);
+      var rawFaqContent = stripFaqSeoHeader(sanitizeMedicalCompliance(poolItem.content));
+      var faqContent = ensureAeoGeoDirectAnswerFaq(rawFaqContent, poolItem.title, poolItem.summary, poolItem.category);
+      scheduledPosts.push({
+        id: 'faq-sched-' + slot.index + '-' + slot.timestamp,
+        poolId: poolItem.id,
+        category: poolItem.category || '자율신경FAQ',
+        author: '해아림한의원',
+        date: formatKstDateOnlyFaq(slot.timestamp),
+        views: slot.views,
+        title: faqTitle,
+        image: getSafeFaqImage(poolItem.image || poolItem.id || poolItem.title),
+        summary: poolItem.summary || faqTitle,
+        content: faqContent,
+        isScheduledDeterministic: true,
+        isAutoPublished: true,
+        createdAt: slot.timestamp,
+        updatedAt: slot.timestamp
+      });
+    }
+    return scheduledPosts;
+  }
+
+  function checkAndRunAutoFaqPublish(forceImmediate) {
+    if (!forceImmediate) {
+      var nextTs = getNextDeterministicFaqSchedule(Date.now());
+      updateAutoFaqStatusUI({ nextScheduledTime: nextTs });
       return null;
     }
     if (!window.autoFaqContentPool || window.autoFaqContentPool.length === 0) return null;
     var state = getAutoFaqState();
     var now = Date.now();
 
-    if (forceImmediate || now >= state.nextScheduledTime) {
+    if (forceImmediate) {
       // 4. 자동발행 목록이 소진되면 기준에 맞춘 신규 자동발행 목록을 동적으로 보충
       ensureDynamicFaqBatch();
 
@@ -1586,6 +1686,7 @@
         image: poolItem.image,
         content: faqContent,
         isCustom: true,
+        isManualCustom: true,
         isAutoPublished: true,
         poolId: poolItem.id,
         createdAt: pubTimestamp,
@@ -1683,6 +1784,8 @@
 
   // 전역 노출 API
   window.checkAndRunAutoFaqPublish = checkAndRunAutoFaqPublish;
+  window.getDeterministicScheduledFaqs = getDeterministicScheduledFaqs;
+  window.getNextDeterministicFaqSchedule = getNextDeterministicFaqSchedule;
   window.normalizeQuestionTitle = normalizeQuestionTitle;
   window.isFaqPoolBlacklisted = isFaqPoolBlacklisted;
   window.ensureDynamicFaqBatch = ensureDynamicFaqBatch;

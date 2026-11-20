@@ -304,19 +304,33 @@
     var editedMap = {};
     try { editedMap = JSON.parse(localStorage.getItem('healim_edited_posts_' + bKey) || '{}'); } catch(e) {}
 
-    // 1. Preserve only genuine user-written custom posts or edits from local
+    var deletedIds = [];
+    try {
+      var d1 = JSON.parse(localStorage.getItem('healim_deleted_posts_' + bKey) || '[]');
+      var d2 = JSON.parse(localStorage.getItem('healim_deleted_post_ids') || '[]');
+      deletedIds = d1.concat(d2).map(String);
+    } catch(e) {}
+
+    // 1. Preserve ONLY genuinely hand-written/edited custom posts from local
+    // NEVER preserve stale per-device auto-published caches (prevents PC vs Mobile drift)
     var customLocalPosts = localList.filter(function(p) {
-      if (!p) return false;
-      var strId = String(p.id || '');
-      return p.isCustom === true || p.isAutoPublished === true || (!strId.startsWith('col-p51-'));
+      if (!p || !p.id) return false;
+      var strId = String(p.id);
+      if (deletedIds.indexOf(strId) !== -1) return false;
+      if (p.isEdited === true || p.isManualCustom === true) return true;
+      if (p.isCustom === true && !p.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-)/.test(strId)) {
+        return true;
+      }
+      return false;
     });
 
     var seenIds = {};
     var merged = [];
 
-    // User-created posts take top priority
+    // User-created/edited posts take top priority
     customLocalPosts.forEach(function(p) {
       var strId = String(p.id);
+      if (seenIds[strId] || deletedIds.indexOf(strId) !== -1) return;
       var finalP = editedMap[strId] ? editedMap[strId] : p;
       seenIds[strId] = true;
       merged.push(finalP);
@@ -325,7 +339,7 @@
     // 2. Central Static Web Hub (remoteList) is the Single Source of Truth (SSOT)
     // Ensures PC, Mobile, and all visitors share 100% identical post IDs, counts, and titles
     remoteList.forEach(function(p) {
-      if (p && p.id && !seenIds[String(p.id)]) {
+      if (p && p.id && !seenIds[String(p.id)] && deletedIds.indexOf(String(p.id)) === -1) {
         var strId = String(p.id);
         var finalP = editedMap[strId] ? editedMap[strId] : p;
         seenIds[strId] = true;

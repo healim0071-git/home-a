@@ -4,11 +4,8 @@ const path = require('path');
 const rootDir = 'D:/autonerve';
 const hubData = JSON.parse(fs.readFileSync(path.join(rootDir, 'data/healim_community_hub.json'), 'utf8'));
 
-const communityOriginal = fs.readFileSync(path.join(rootDir, 'content/community/_index.md'), 'utf8').replace(/\r\n/g, '\n');
-const lines = communityOriginal.split('\n');
-
-// Extract universal modals (lines 240 to 510)
-const modalsBlock = lines.slice(240, 510).join('\n');
+// Load intact community modals (Write, Custom Column, Detail) from dedicated template
+const modalsBlock = fs.readFileSync(path.join(rootDir, 'scripts/community_modals.html'), 'utf8').replace(/\r\n/g, '\n').trimEnd();
 
 // Common 5-Tab Bar Generator
 function renderTabs(activeTab) {
@@ -66,15 +63,15 @@ const bookSection = `        <!-- ═══════════════�
         <a href="#branches" class="btn-healim" style="padding: 0.85rem 2.25rem; font-size: 1.05rem;">가까운 16개 지점 찾기 &gt;</a>
         </div>`;
 
-// Script tags for all independent pages
+// Script tags for all independent pages (cache-busted for PC & Mobile parity)
 const scriptTags = `        <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261015_51sync"></script>
-        <script src="/js/auto_column_engine.js?v=1792983215156"></script>
-        <script src="/js/auto_review_engine.js?v=20261015_51sync"></script>
-        <script src="/js/healim_cloud_db.js?v=20261015_51sync"></script>
-        <script src="/js/healim_community_engine.js?v=20261027_fixnav"></script>`;
+        <script src="/js/auto_faq_engine.js?v=20261120_ssot"></script>
+        <script src="/js/auto_column_engine.js?v=20261120_ssot"></script>
+        <script src="/js/auto_review_engine.js?v=20261120_ssot"></script>
+        <script src="/js/healim_cloud_db.js?v=20261120_ssot"></script>
+        <script src="/js/healim_community_engine.js?v=20261120_ssot"></script>`;
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -139,7 +136,7 @@ ${renderTabs('columns')}
           <span id="autoColumnNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>
           <button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>
           <button type="button" id="btnOpenCustomTitleColumnModal" onclick="openCustomTitleColumnModal()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="제목을 직접 입력하여 맞춤 임상 칼럼 생성 및 발행">✍️ 제목설정발행</button>
-          <button type="button" onclick="forceSyncAllCommunity()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="기기간 데이터 불일치 해결 및 최신 51편 즉시 동기화">🔄 최신 동기화</button>
+          <button type="button" onclick="forceSyncAllCommunity()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="PC·모바일 기기 간 데이터 불일치 해결 및 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>
         </div>
         <div class="board-actions" style="margin-left: auto;">
         <button type="button" class="btn-write-post" id="btnWriteColumn" onclick="openWriteModal('columns')" style="display: none;">
@@ -234,6 +231,7 @@ ${renderTabs('faq')}
           <span class="text-[#888888] mx-1">|</span>
           <span id="autoFaqNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>
           <button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>
+          <button type="button" onclick="forceSyncAllCommunity()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="PC·모바일 기기 간 데이터 불일치 해결 및 최신 FAQ 즉시 동기화">🔄 최신 동기화</button>
         </div>
         <div class="board-actions" style="margin-left: auto;">
         <button type="button" class="btn-write-post" id="btnWriteFaq" onclick="openWriteModal('faq')" style="display: none;">

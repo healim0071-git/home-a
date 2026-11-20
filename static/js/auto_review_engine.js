@@ -475,7 +475,7 @@
   }
   sanitizeObsoleteReviewsAndTitles();
 
-  function ensureDynamicReviewBatch() {
+  function ensureDynamicReviewBatch(forceExpand) {
     if (!window.autoReviewContentPool) window.autoReviewContentPool = [];
 
     // 1. 기존 캐시된 동적 풀 복원
@@ -498,7 +498,7 @@
     });
 
     // 3. 풀 고갈 시 신규 배치 자동 확장
-    if (!hasAvailable) {
+    if (!hasAvailable || forceExpand) {
       var added = [];
       var curPoolCount = window.autoReviewContentPool.length;
 
@@ -569,12 +569,122 @@
   }
 
   // ──────────────────────────────────────────────────────────
-  // 4. 치료후기 자동 발행 실행 엔진
+  // 4. 치료후기 결정론적(Deterministic) 글로벌 스케줄 & 수동 발행 엔진
   // ──────────────────────────────────────────────────────────
+  var DETERMINISTIC_REV_EPOCH = Date.parse('2026-11-20T00:00:00+09:00');
+  var DETERMINISTIC_REV_SEED = 2026112033;
+
+  function revMulberry32(seed) {
+    var a = seed >>> 0;
+    return function() {
+      a |= 0;
+      a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function formatKstDateOnlyRev(ts) {
+    var d = new Date(ts + 9 * 3600 * 1000);
+    return d.getUTCFullYear() + '.' + String(d.getUTCMonth() + 1).padStart(2, '0') + '.' + String(d.getUTCDate()).padStart(2, '0');
+  }
+
+  function buildDeterministicReviewSlots(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var prng = revMulberry32(DETERMINISTIC_REV_SEED);
+    var slots = [];
+    var curDayBase = DETERMINISTIC_REV_EPOCH;
+    var maxSlots = 60;
+
+    for (var i = 0; i < maxSlots; i++) {
+      var dayOffset = 20 + Math.floor(prng() * 21); // 4개월당 2~6회 (20~40일 간격)
+      curDayBase += dayOffset * 24 * 3600 * 1000;
+      var hour = 9 + Math.floor(prng() * 10);
+      var minute = Math.floor(prng() * 60);
+      var second = Math.floor(prng() * 60);
+      var views = 150 + Math.floor(prng() * 55);
+      var slotTs = curDayBase + (hour * 3600 + minute * 60 + second) * 1000;
+      slots.push({ index: i + 1, timestamp: slotTs, views: views });
+      if (slotTs > targetNow) break;
+    }
+    return slots;
+  }
+
+  function getNextDeterministicReviewSchedule(nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicReviewSlots(targetNow);
+    for (var i = 0; i < slots.length; i++) {
+      if (slots[i].timestamp > targetNow) return slots[i].timestamp;
+    }
+    return targetNow + 25 * 24 * 3600 * 1000;
+  }
+
+  function getDeterministicScheduledReviews(baseItems, nowMs) {
+    var targetNow = typeof nowMs === 'number' ? nowMs : Date.now();
+    var slots = buildDeterministicReviewSlots(targetNow);
+    var dueSlots = slots.filter(function(s) { return s.timestamp <= targetNow; });
+    if (dueSlots.length === 0) return [];
+
+    var candidates = [];
+    for (var expandAttempt = 0; expandAttempt < 3; expandAttempt++) {
+      ensureDynamicReviewBatch(true);
+      var pool = window.autoReviewContentPool || [];
+      var existingNorms = new Set();
+      if (Array.isArray(baseItems)) {
+        baseItems.forEach(function(it) {
+          if (it && it.title) existingNorms.add(normalizeReviewTitle(it.title));
+        });
+      }
+      candidates = [];
+      for (var p = 0; p < pool.length; p++) {
+        var item = pool[p];
+        if (!item || !item.title) continue;
+        var norm = normalizeReviewTitle(item.title);
+        if (!existingNorms.has(norm) && !isReviewPoolBlacklisted(item)) {
+          existingNorms.add(norm);
+          candidates.push(item);
+        }
+      }
+      if (candidates.length >= dueSlots.length) break;
+    }
+
+    var scheduledPosts = [];
+    for (var sIdx = 0; sIdx < dueSlots.length && sIdx < candidates.length; sIdx++) {
+      var slot = dueSlots[sIdx];
+      var poolItem = candidates[sIdx];
+      var imgIdx = ((sIdx) % 6) + 1;
+      scheduledPosts.push({
+        id: 'rev-sched-' + slot.index + '-' + slot.timestamp,
+        poolId: poolItem.id,
+        category: poolItem.category || '치료후기',
+        author: poolItem.author || '30대 직장인 김OO 님',
+        date: formatKstDateOnlyRev(slot.timestamp),
+        views: slot.views,
+        image: '/images/reviews/review_' + imgIdx + '.jpg',
+        title: poolItem.title,
+        content: poolItem.content,
+        hasTreatment: !!poolItem.hasTreatment,
+        treatmentType: poolItem.treatmentType || null,
+        isScheduledDeterministic: true,
+        isAutoPublished: true,
+        createdAt: slot.timestamp,
+        updatedAt: slot.timestamp
+      });
+    }
+    return scheduledPosts;
+  }
+
   function checkAndRunAutoReviewPublish(isManual) {
+    if (!isManual) {
+      var nextTs = getNextDeterministicReviewSchedule(Date.now());
+      updateAutoReviewStatusUI({ nextScheduledTime: nextTs });
+      return null;
+    }
+
     var state = getAutoReviewState();
     var now = Date.now();
-    var shouldPublish = isManual || (state.nextScheduledTime && now >= state.nextScheduledTime);
+    var shouldPublish = true;
 
     if (shouldPublish) {
       // 4. 자동발행 목록이 소진되면 기준에 맞춘 신규 자동발행 목록을 동적으로 보충
@@ -619,9 +729,8 @@
       }
 
       var poolItem = pool[chosenIndex];
-      var pubTimestamp = isManual ? now : (state.nextScheduledTime || now);
-      var pubDateObj = new Date(pubTimestamp);
-      var dateStr = pubDateObj.getFullYear() + '.' + String(pubDateObj.getMonth() + 1).padStart(2, '0') + '.' + String(pubDateObj.getDate()).padStart(2, '0');
+      var pubTimestamp = now;
+      var dateStr = formatKstDateOnlyRev(pubTimestamp);
 
       var imgIdx = (chosenIndex % 6) + 1;
       var newPost = {
@@ -636,6 +745,7 @@
         hasTreatment: !!poolItem.hasTreatment,
         treatmentType: poolItem.treatmentType || null,
         isCustom: true,
+        isManualCustom: true,
         isAutoPublished: true,
         poolId: poolItem.id,
         createdAt: pubTimestamp,
@@ -725,6 +835,8 @@
 
   // 전역 API 노출
   window.checkAndRunAutoReviewPublish = checkAndRunAutoReviewPublish;
+  window.getDeterministicScheduledReviews = getDeterministicScheduledReviews;
+  window.getNextDeterministicReviewSchedule = getNextDeterministicReviewSchedule;
   window.normalizeReviewTitle = normalizeReviewTitle;
   window.isReviewPoolBlacklisted = isReviewPoolBlacklisted;
   window.ensureDynamicReviewBatch = ensureDynamicReviewBatch;
