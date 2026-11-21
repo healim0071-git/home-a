@@ -14,6 +14,10 @@
 
 (function() {
   'use strict';
+  if (typeof window !== 'undefined') {
+    if (window.__HEALIM_AUTO_REVIEW_LOADED) return;
+    window.__HEALIM_AUTO_REVIEW_LOADED = true;
+  }
 
   // ──────────────────────────────────────────────────────────
   // 1. 자율신경실조증 30대 고품질 임상 치료후기 풀 (Content Pool)

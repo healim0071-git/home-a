@@ -467,10 +467,8 @@ const staticColHtml = buildStaticBottomColumnsHtml(dedupCols);
 
 bottomPaths.forEach(bp => {
   let html = fs.readFileSync(bp, 'utf8');
-  html = replaceJsArrayVar(html, 'defaultFaqList', dedupFaq, '      ');
-  html = replaceJsArrayVar(html, 'defaultColumnsList', dedupCols, '      ');
 
-  // Replace static pre-rendered FAQ block
+  // Replace static pre-rendered FAQ block (inline JS seed arrays are intentionally kept out of HTML to prevent ~600KB page bloat; runtime loads from /data/healim_community_hub.json)
   html = html.replace(
     /(<div id="commonBottomFaqList"[^>]*>)[\s\S]*?(<\/div>\s*<div class="text-center mt-6">\s*<a href="\/faq")/,
     `$1\n${staticFaqHtml}\n      $2`
@@ -486,3 +484,4 @@ bottomPaths.forEach(bp => {
 });
 
 console.log('✅ Updated common_bottom_sections.html (both _partials and partials)');
+

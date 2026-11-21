@@ -73,9 +73,9 @@ sections:
 
         <!-- YouTube Card Grid (Pre-rendered for AEO/SEO/GEO) -->
         <div class="youtube-grid mb-8" id="youtubeListContainer">
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-1')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증이 있는 사람이 절대 하면 안 되는 행동 3가지" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/51rIQ1T5dIU/maxresdefault.jpg" alt="자율신경실조증이 있는 사람이 절대 하면 안 되는 행동 3가지" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/51rIQ1T5dIU/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -85,16 +85,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증이 있는 사람이 절대 하면 안 되는 행동 3가지</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증이 있는 사람이 절대 하면 안 되는 행동 3가지</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">교감신경을 극도로 자극하는 카페인·자극적 음식, 불규칙한 야간 수면 패턴, 과도한 고강도 운동 등 자율신경실조증 환자가 일상에서 반드시 피해야 할 핵심 행동 3가지.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-2')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증의 종류 ; 교감신경 항진, 교감신경 저하, 기립불내성" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/9X4PapgvBWE/maxresdefault.jpg" alt="자율신경실조증의 종류 ; 교감신경 항진, 교감신경 저하, 기립불내성" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/9X4PapgvBWE/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -104,16 +104,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증의 종류 ; 교감신경 항진, 교감신경 저하, 기립불내성</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증의 종류 ; 교감신경 항진, 교감신경 저하, 기립불내성</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">교감신경 항진형, 부교감신경 저하형, 기립불내성(기립성 빈맥/어지럼) 등 자율신경실조증의 3대 아형(Subtypes) 분석과 맞춤 치료 전략.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-3')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증 뇌과학적인 해석 A Neuroscience Perspective on Dysautonomia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/1Bb6dIYtgvs/maxresdefault.jpg" alt="자율신경실조증 뇌과학적인 해석 A Neuroscience Perspective on Dysautonomia" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/1Bb6dIYtgvs/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -123,16 +123,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증 뇌과학적인 해석 A Neuroscience Perspective on Dysautonomia</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증 뇌과학적인 해석 A Neuroscience Perspective on Dysautonomia</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">뇌 시상하부와 뇌간 망상체, 편도체의 과각성이 어떻게 말초 자율신경계를 뒤흔드는지 뇌과학적 관점에서 알기 쉽게 풀어드립니다.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-4')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증 있을때 매일 기록해야할것들은?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/AqyvkiyRs6w/maxresdefault.jpg" alt="자율신경실조증 있을때 매일 기록해야할것들은?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/AqyvkiyRs6w/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -142,16 +142,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증 있을때 매일 기록해야할것들은?</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증 있을때 매일 기록해야할것들은?</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">기상 시 심박수, 기립 시 어지럼 강도, 식후 소화 반응 등 자율신경 회복 일지를 작성하여 치료 효과를 극대화하는 매일의 기록법.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-5')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증과 공황장애 불안장애와의 관계 :핵심키 교감신경!" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/xyoF0JT3-vI/maxresdefault.jpg" alt="자율신경실조증과 공황장애 불안장애와의 관계 :핵심키 교감신경!" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/xyoF0JT3-vI/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -161,16 +161,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증과 공황장애 불안장애와의 관계 :핵심키 교감신경!</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증과 공황장애 불안장애와의 관계 :핵심키 교감신경!</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">공황장애와 불안장애의 밑바탕에 깔려있는 교감신경 과흥분 메커니즘과 자율신경 안정을 통한 체계적 조절 치유의 열쇠.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-6')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="병원 다섯 군데 돌았는데도 못 잡는 증상, 자율신경 때문일까? 체크리스트 (자가진단 3가지)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/hiI_EVVdRXE/maxresdefault.jpg" alt="병원 다섯 군데 돌았는데도 못 잡는 증상, 자율신경 때문일까? 체크리스트 (자가진단 3가지)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/hiI_EVVdRXE/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -180,16 +180,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">병원 다섯 군데 돌았는데도 못 잡는 증상, 자율신경 때문일까? 체크리스트 (자가진단 3가지)</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">병원 다섯 군데 돌았는데도 못 잡는 증상, 자율신경 때문일까? 체크리스트 (자가진단 3가지)</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">내과, 이비인후과, 신경과를 다녀도 원인을 못 찾는 만성 신체화 증상! 3가지 자가진단 항목으로 자율신경실조증 여부를 확인하세요.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-7')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="자율신경실조증 원인으로 작용하는 것! 무엇을 알고 말아야 하나?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/-Y_ITeHHpCo/maxresdefault.jpg" alt="자율신경실조증 원인으로 작용하는 것! 무엇을 알고 말아야 하나?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/-Y_ITeHHpCo/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -199,16 +199,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">자율신경실조증 원인으로 작용하는 것! 무엇을 알고 말아야 하나?</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">자율신경실조증 원인으로 작용하는 것! 무엇을 알고 말아야 하나?</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">스트레스 호르몬 코르티솔 분비 장애, 경추 긴장, 위장-뇌신경 축 불균형 등 자율신경실조증을 촉발하는 핵심 유발 인자 총정리.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-8')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="어떤 증상을 보일 때 자율신경 실조증 문제로 의심해봐야할까요?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/Q-WgwlMeqhY/maxresdefault.jpg" alt="어떤 증상을 보일 때 자율신경 실조증 문제로 의심해봐야할까요?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/Q-WgwlMeqhY/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -218,16 +218,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">어떤 증상을 보일 때 자율신경 실조증 문제로 의심해봐야할까요?</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">어떤 증상을 보일 때 자율신경 실조증 문제로 의심해봐야할까요?</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">두통, 어지럼, 가슴답답, 만성 소화불량, 상열하한 등 전신에 걸쳐 동시다발적으로 나타나는 자율신경 이상의 대표 신호들.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-9')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="여러증상의 혼돈 스펙트럼= 자율신경실조증 증상!" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/Qizj3R5S0_k/maxresdefault.jpg" alt="여러증상의 혼돈 스펙트럼= 자율신경실조증 증상!" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/Qizj3R5S0_k/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -237,16 +237,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">여러증상의 혼돈 스펙트럼= 자율신경실조증 증상!</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">여러증상의 혼돈 스펙트럼= 자율신경실조증 증상!</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">한 가지 병명으로 설명되지 않고 시시각각 바뀌는 복합 증상 스펙트럼을 체계적으로 감별하고 진단하는 방법.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-10')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="이유없는 두근거림, 답답함, 어지럼, 멍함, 소화장애의 실체는 자율신경실조증" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/YbSiowFH-hM/maxresdefault.jpg" alt="이유없는 두근거림, 답답함, 어지럼, 멍함, 소화장애의 실체는 자율신경실조증" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/YbSiowFH-hM/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -256,16 +256,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">이유없는 두근거림, 답답함, 어지럼, 멍함, 소화장애의 실체는 자율신경실조증</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">이유없는 두근거림, 답답함, 어지럼, 멍함, 소화장애의 실체는 자율신경실조증</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">심장 검사나 위내시경으로 잡히지 않는 전신 신체화 증상의 실체, 자율신경 네트워크의 항상성 붕괴를 바로잡는 한방 치료 원리.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-11')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="죽을 것 같은 게 다 상상이라고요? 수천 명 환자에게 찾은 공통 패턴" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/heUp0b5CSZA/maxresdefault.jpg" alt="죽을 것 같은 게 다 상상이라고요? 수천 명 환자에게 찾은 공통 패턴" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/heUp0b5CSZA/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -275,16 +275,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">죽을 것 같은 게 다 상상이라고요? 수천 명 환자에게 찾은 공통 패턴</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">죽을 것 같은 게 다 상상이라고요? 수천 명 환자에게 찾은 공통 패턴</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">꾀병이나 마음의 병으로 오해받는 자율신경실조증 환자들의 실제 뇌신경 전달물질 및 생체 전기신호 이상 패턴 분석.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-12')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="3분이면 충분해요 – 자율신경 빠르게 안정시키는 실전 복식호흡법" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/1u_dYhD6VvE/maxresdefault.jpg" alt="3분이면 충분해요 – 자율신경 빠르게 안정시키는 실전 복식호흡법" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/1u_dYhD6VvE/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -294,16 +294,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">3분이면 충분해요 – 자율신경 빠르게 안정시키는 실전 복식호흡법</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">3분이면 충분해요 – 자율신경 빠르게 안정시키는 실전 복식호흡법</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">억지로 배를 내밀지 않고 자연스럽게 호흡을 내리며, 3분 만에 심박수를 떨어뜨리고 부교감신경을 회복하는 의학적 테크닉.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-13')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="어지럼증과 자율신경실조증 감별법: 기립성 저혈압 vs 전정신경 이상" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/HOuvS8g6Mo4/maxresdefault.jpg" alt="어지럼증과 자율신경실조증 감별법: 기립성 저혈압 vs 전정신경 이상" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/HOuvS8g6Mo4/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -313,16 +313,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">어지럼증과 자율신경실조증 감별법: 기립성 저혈압 vs 전정신경 이상</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">어지럼증과 자율신경실조증 감별법: 기립성 저혈압 vs 전정신경 이상</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">일어설 때 핑 도는 어지럼증과 머리가 멍하고 안개가 낀 듯한 브레인포그 증상이 귀의 문제가 아닌 자율신경 조절 장애인 이유.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-14')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="두개천골요법(CST)이 미주신경과 뇌척수액 순환을 개선하는 한의학적 기전" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/3kok8fUIflU/maxresdefault.jpg" alt="두개천골요법(CST)이 미주신경과 뇌척수액 순환을 개선하는 한의학적 기전" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/3kok8fUIflU/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -332,16 +332,16 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">두개천골요법(CST)이 미주신경과 뇌척수액 순환을 개선하는 한의학적 기전</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">두개천골요법(CST)이 미주신경과 뇌척수액 순환을 개선하는 한의학적 기전</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">경추와 후두골 주변의 만성 긴장을 5g의 미세한 수기 압력으로 이완시켜 자율신경 반사를 즉각 안정시키는 CST 치료의 원리.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
             </div>
           </div>
         </div>
-        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '')">
+        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', 'yt-15')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="https://img.youtube.com/vi//hqdefault.jpg" alt="몸이 쉬지 못하는 진짜 이유! 고장난 자율신경과 브레이크 신경망의 비밀" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="https://img.youtube.com/vi/nnwVnIv7mfc/maxresdefault.jpg" alt="몸이 쉬지 못하는 진짜 이유! 고장난 자율신경과 브레이크 신경망의 비밀" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='https://img.youtube.com/vi/nnwVnIv7mfc/hqdefault.jpg';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
@@ -351,7 +351,7 @@ sections:
           <div class="p-4 flex flex-col flex-grow">
             <span class="text-xs font-bold text-[#1c6e78] mb-1.5">영상</span>
             <h3 class="text-sm font-bold text-[#0d3a42] mb-1.5 line-clamp-2 leading-snug group-hover:text-[#1c6e78] transition-colors">몸이 쉬지 못하는 진짜 이유! 고장난 자율신경과 브레이크 신경망의 비밀</h3>
-            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">몸이 쉬지 못하는 진짜 이유! 고장난 자율신경과 브레이크 신경망의 비밀</p>
+            <p class="text-xs text-[#666666] line-clamp-2 leading-relaxed flex-grow">아무리 누워 있어도 피로가 풀리지 않고 몸이 계속 긴장 상태를 유지하는 이유, 부교감신경 브레이크를 다시 켜는 방법.</p>
             <div class="pt-3 mt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>해아림TV 알쓸한상</span>
               <span class="text-[#1c6e78] font-semibold">시청하기 &gt;</span>
@@ -371,7 +371,7 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <div class="healim-book-section mt-12">
         <div class="max-w-xs mx-auto mb-5">
-        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;">
+        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;" loading="lazy" decoding="async">
         </div>
         <p class="healim-book-label">해아림한의원 네트워크 원장단 저서</p>
         <h3 class="healim-book-title">불안장애·자율신경실조증·공황장애 극복지침서</h3>
@@ -469,7 +469,7 @@ sections:
         <!-- Attached Representative Image Preview Container -->
         <div id="imagePreviewContainer" style="display: none; padding: 10px 20px; background: #f8fafb; border-bottom: 1px solid #edf2f4;">
         <div class="healim-preview-card">
-        <img id="imagePreview" src="" alt="대표 이미지 미리보기" />
+        <img id="imagePreview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="대표 이미지 미리보기" decoding="async" />
         <button type="button" class="btn-remove-preview" onclick="removeSelectedImage()" title="사진 제거">&times;</button>
         <span class="preview-badge">대표 이미지</span>
         </div>
@@ -643,7 +643,7 @@ sections:
         </div>
         <div id="detailModalYoutubeArea" class="mb-4" style="display: none;"></div>
         <div id="detailModalImageArea" class="mb-4" style="display: none;">
-        <img id="detailModalImage" src="" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="this.onerror=null; this.parentElement.style.display='none';" />
+        <img id="detailModalImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="this.onerror=null; this.parentElement.style.display='none';" decoding="async" />
         </div>
         <div id="detailModalContent" class="text-sm text-[#333333] leading-relaxed py-2 min-h-[120px]">
         내용이 여기에 표시됩니다.
@@ -663,9 +663,9 @@ sections:
         <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_column_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_review_engine.js?v=20261120_ssot"></script>
-        <script src="/js/healim_cloud_db.js?v=20261120_ssot"></script>
-        <script src="/js/healim_community_engine.js?v=20261120_ssot"></script>
+        <script src="/js/auto_faq_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261121_opt" defer></script>
 ---

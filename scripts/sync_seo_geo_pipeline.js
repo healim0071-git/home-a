@@ -15,11 +15,11 @@ console.log('══════════════════════�
 console.log('  해아림한의원 자율신경 SEO / GEO / AEO 통합 동기화 파이프라인');
 console.log('════════════════════════════════════════════════════════════════\n');
 
-// 1. 데이터 허브 파일 동기화
+// 1. 데이터 허브 파일 동기화 (static/data는 네트워크 전송 최적화를 위해 compact JSON으로 저장)
 if (fs.existsSync(dataHubFile)) {
-  const dataContent = fs.readFileSync(dataHubFile, 'utf8');
-  fs.writeFileSync(staticHubFile, dataContent, 'utf8');
-  console.log('✅ 1. 데이터 허브 동기화 완료: data/ -> static/data/ (100% 일치)');
+  const parsed = JSON.parse(fs.readFileSync(dataHubFile, 'utf8'));
+  fs.writeFileSync(staticHubFile, JSON.stringify(parsed), 'utf8');
+  console.log('✅ 1. 데이터 허브 동기화 완료: data/ -> static/data/ (Compact JSON 최적화)');
 } else if (fs.existsSync(staticHubFile)) {
   const staticContent = fs.readFileSync(staticHubFile, 'utf8');
   fs.writeFileSync(dataHubFile, staticContent, 'utf8');
@@ -40,10 +40,10 @@ console.log('📝 1.5. 독립 커뮤니티 페이지 동기화 중...');
 require('./generate_independent_community_pages.js');
 console.log('✅ 1.5. 독립 커뮤니티 페이지 동기화 완료!\n');
 
-// 2. Hugo 정적 빌드 실행
-console.log('🚀 2. Hugo 정적 빌드 실행 중 (hugo --gc --minify)...');
+// 2. Hugo 정적 빌드 실행 (구형 불필요 산출물 정리 포함)
+console.log('🚀 2. Hugo 정적 빌드 실행 중 (hugo --gc --minify --cleanDestinationDir)...');
 try {
-  const hugoOut = execSync('hugo --gc --minify', { cwd: rootDir, encoding: 'utf8' });
+  const hugoOut = execSync('hugo --gc --minify --cleanDestinationDir', { cwd: rootDir, encoding: 'utf8' });
   console.log(hugoOut.trim());
   console.log('✅ Hugo 빌드 성공 완료!\n');
 } catch (err) {

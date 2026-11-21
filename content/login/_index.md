@@ -117,7 +117,7 @@ sections:
         </div>
 
         <!-- Official Naver Login SDK (Kakao removed) -->
-        <script src="https://static.nid.naver.com/js/naveridlogin_js_sdk_2.0.2.js"></script>
+        <script src="https://static.nid.naver.com/js/naveridlogin_js_sdk_2.0.2.js" defer></script>
 
         <script>
         // Parse back_url query parameter
@@ -306,7 +306,7 @@ sections:
         // Social Login Handler (Naver Official OAuth with Fixed Callback URL)
         function handleSocialLogin(provider) {
           if (provider === 'naver') {
-            const clientId = 'h2nuQi_Y9Z0DOB0j6kby';
+            const clientId = getSnsConfig().naverClientId || 'h2nuQi_Y9Z0DOB0j6kby';
 
             // 원래 돌아가고자 했던 페이지를 로컬스토리지에 안전하게 보관 (URL 파라미터 오염 방지)
             const targetBackUrl = getBackUrl();

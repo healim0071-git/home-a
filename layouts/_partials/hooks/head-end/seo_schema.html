@@ -36,8 +36,9 @@
 <meta name="twitter:description" content="{{ with .Description }}{{ . }}{{ else }}검사상 이상 없는 두근거림, 어지럼증, 불면증, 만성 소화불량. 16년 임상 노하우의 해아림한의원 자율신경클리닉.{{ end }}" />
 <meta name="twitter:image" content="https://healim-autonomic.com/media/sharing.jpg" />
 
-{{/* Google Fonts & Favicon */}}
-<link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+{{/* Fonts Preconnect, Pretendard Dynamic Subset & Favicon */}}
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css" />
 <link rel="shortcut icon" href="/favicon.ico" />
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
 <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png" />
@@ -381,7 +382,7 @@
         "@id": "https://healim-autonomic.com/#clinic"
       },
       "mainEntity": [
-        {{- $faqs := site.Data.healim_community_hub.faq -}}
+        {{- $faqs := hugo.Data.healim_community_hub.faq -}}
         {{- range $i, $item := $faqs -}}
         {{- if $i }},{{ end }}
         {
@@ -407,9 +408,9 @@
       "about": {
         "@id": "https://healim-autonomic.com/autonomic-dysfunction/#condition"
       },
-      "numberOfItems": {{ len site.Data.healim_community_hub.columns }},
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.columns }},
       "itemListElement": [
-        {{- $cols := site.Data.healim_community_hub.columns -}}
+        {{- $cols := hugo.Data.healim_community_hub.columns -}}
         {{- range $j, $col := $cols -}}
         {{- if $j }},{{ end }}
         {
@@ -441,10 +442,12 @@
       "isPartOf": {
         "@id": "https://healim-autonomic.com/#website"
       },
-      "numberOfItems": {{ len site.Data.healim_community_hub.youtube }},
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.youtube }},
       "itemListElement": [
-        {{- $yts := site.Data.healim_community_hub.youtube -}}
+        {{- $yts := hugo.Data.healim_community_hub.youtube -}}
         {{- range $k, $yt := $yts -}}
+        {{- $ytId := $yt.youtube_id | default (replaceRE `^.*/embed/([a-zA-Z0-9_-]{11}).*$` "$1" ($yt.videoEmbed | default "")) -}}
+        {{- $ytThumb := $yt.thumb | default $yt.thumbnail | default (printf "https://img.youtube.com/vi/%s/hqdefault.jpg" $ytId) -}}
         {{- if $k }},{{ end }}
         {
           "@type": "ListItem",
@@ -452,10 +455,10 @@
           "item": {
             "@type": "VideoObject",
             "name": {{ $yt.title | jsonify | safeJS }},
-            "description": {{ $yt.summary | default $yt.title | jsonify | safeJS }},
-            "thumbnailUrl": [{{ printf "https://img.youtube.com/vi/%s/hqdefault.jpg" $yt.youtube_id | jsonify | safeJS }}],
+            "description": {{ $yt.summary | default $yt.content | default $yt.title | jsonify | safeJS }},
+            "thumbnailUrl": [{{ $ytThumb | jsonify | safeJS }}],
             "uploadDate": {{ $yt.date | replaceRE "\\." "-" | jsonify | safeJS }},
-            "embedUrl": {{ printf "https://www.youtube.com/embed/%s" $yt.youtube_id | jsonify | safeJS }}
+            "embedUrl": {{ printf "https://www.youtube.com/embed/%s" $ytId | jsonify | safeJS }}
           }
         }
         {{- end }}
@@ -470,7 +473,7 @@
       "isPartOf": {
         "@id": "https://healim-autonomic.com/#website"
       },
-      "numberOfItems": {{ len site.Data.healim_community_hub.reviews }}
+      "numberOfItems": {{ len hugo.Data.healim_community_hub.reviews }}
     }
   ]
 }

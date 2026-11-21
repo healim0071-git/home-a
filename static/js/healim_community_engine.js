@@ -5,6 +5,10 @@
 
 
         (function() {
+          if (typeof window !== 'undefined') {
+            if (window.__HEALIM_COMMUNITY_ENGINE_LOADED) return;
+            window.__HEALIM_COMMUNITY_ENGINE_LOADED = true;
+          }
           var CACHE_RESET_KEY = 'healim_ssot_unified_v20261120';
 
           function isManualUserPostForCleanup(p) {
@@ -88,6 +92,10 @@
 
 
         (function() {
+        if (typeof window !== 'undefined') {
+          if (window.__HEALIM_COMMUNITY_MAIN_LOADED) return;
+          window.__HEALIM_COMMUNITY_MAIN_LOADED = true;
+        }
         // --- Seed Data ---
         var defaultFaqData = [
           {
@@ -3259,36 +3267,39 @@
         var HealimUniversalSync = (function() {
           var isLocal = (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1');
           var hubPort = '3030';
-          var hubHost = isLocal ? 'http://127.0.0.1:' + hubPort : (window.location.protocol + '//' + window.location.hostname + ':' + hubPort);
+          var hubHost = isLocal ? ('http://127.0.0.1:' + hubPort) : '';
           var sseSource = null;
           var hasConnectedHub = false;
           var inMemoryHubData = { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] };
           var isSyncing = false;
 
           function getHubUrl(p) {
-            return hubHost + p;
+            return hubHost ? (hubHost + p) : '';
           }
 
-          function pullFromHub(onDone) {
+          function pullFromHub(onDone, force) {
             if (!window.fetch) return;
-            // 1. Fetch static hub data from web server (production-ready cross-browser)
-            fetch('/data/healim_community_hub.json?t=' + Date.now(), { cache: 'no-cache' })
-              .then(function(res) {
-                if (!res.ok) throw new Error('Static hub offline');
-                return res.json();
-              })
-              .then(function(json) {
-                if (json) {
-                  var data = json.data || json;
+            // Reuse shared deduplicated fetch from HealimCloudDB (eliminates redundant 600KB downloads)
+            var hubPromise = (window.HealimCloudDB && typeof window.HealimCloudDB.getHubData === 'function')
+              ? window.HealimCloudDB.getHubData(!!force)
+              : fetch('/data/healim_community_hub.json?v=20261121_opt' + (force ? ('&t=' + Date.now()) : ''))
+                  .then(function(res) { if (!res.ok) throw new Error('Static hub offline'); return res.json(); })
+                  .then(function(json) { return json ? (json.data || json) : null; });
+
+            hubPromise
+              .then(function(data) {
+                if (data && typeof data === 'object') {
                   hasConnectedHub = true;
                   inMemoryHubData = data;
                   applyHubData(data);
                   checkAndSeedHub(data);
-                  if (onDone) onDone(true, data);
+                  if (onDone) onDone(true, data, 'static');
+                } else {
+                  throw new Error('Empty hub data');
                 }
               })
               .catch(function(err) {
-                if (isLocal) {
+                if (isLocal && hubHost) {
                   fetch(getHubUrl('/api/posts'), { mode: 'cors' })
                     .then(function(res) {
                       if (!res.ok) throw new Error('Hub offline');
@@ -3300,14 +3311,14 @@
                         inMemoryHubData = json.data;
                         applyHubData(json.data);
                         checkAndSeedHub(json.data);
-                        if (onDone) onDone(true, json.data);
+                        if (onDone) onDone(true, json.data, 'local_server');
                       }
                     })
                     .catch(function(e) {
-                      if (onDone) onDone(false, e);
+                      if (onDone) onDone(false, e, 'none');
                     });
                 } else {
-                  if (onDone) onDone(false, err);
+                  if (onDone) onDone(false, err, 'none');
                 }
               });
           }
@@ -3411,8 +3422,10 @@
                 var newMergedJson = JSON.stringify(merged);
                 var isDataChanged = (rawV !== newMergedJson);
                 if (isDataChanged) {
-                  localStorage.setItem(vKey, newMergedJson);
-                  localStorage.setItem('healim_board_' + bKey, newMergedJson);
+                  try {
+                    localStorage.setItem(vKey, newMergedJson);
+                    localStorage.setItem('healim_board_' + bKey, newMergedJson);
+                  } catch(e) {}
                   if (typeof HealimPermanentDB !== 'undefined' && HealimPermanentDB.saveVault) {
                     HealimPermanentDB.saveVault(bKey, merged);
                   }
@@ -3421,7 +3434,9 @@
 
                 // Also update custom posts tier so getCustomUserPosts has it
                 var cKey = (bKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + bKey + '_posts');
-                localStorage.setItem(cKey, JSON.stringify(merged.filter(function(p) { return p.isCustom || String(p.id).indexOf(bKey + '-') === 0; })));
+                try {
+                  localStorage.setItem(cKey, JSON.stringify(merged.filter(function(p) { return p.isCustom || String(p.id).indexOf(bKey + '-') === 0; })));
+                } catch(e) {}
 
                 if (isDataChanged) { didChange = true; }
               }
@@ -3439,7 +3454,8 @@
           }
 
           function startEventStream() {
-            if (typeof EventSource === 'undefined') return;
+            // Only connect to local dev sync server SSE when running locally (never port 3030 in production!)
+            if (!isLocal || !hubHost || typeof EventSource === 'undefined') return;
             try {
               if (sseSource) sseSource.close();
               sseSource = new EventSource(getHubUrl('/api/events'));
@@ -3453,7 +3469,9 @@
                   }
                 } catch(err) {}
               };
-              sseSource.onerror = function() {};
+              sseSource.onerror = function() {
+                try { sseSource.close(); sseSource = null; } catch(err) {}
+              };
             } catch(e) {}
           }
 
@@ -3540,8 +3558,8 @@
           }
 
           function init() {
-            pullFromHub(function(success) {
-              if (success) {
+            pullFromHub(function(success, data, source) {
+              if (success && source === 'local_server') {
                 startEventStream();
               }
             });
@@ -3555,9 +3573,6 @@
                 } catch(e) {}
               });
             }
-            setInterval(function() {
-              pullFromHub();
-            }, 10000);
           }
 
           return {
@@ -6103,95 +6118,7 @@
           });
         }
 
-        // Fetch Static Hub Data (/data/healim_community_hub.json) to synchronize latest published posts across all browsers
-        if (window.fetch) {
-          fetch('/data/healim_community_hub.json?t=' + Date.now(), { cache: 'no-cache' })
-            .then(function(res) {
-              if (!res.ok) throw new Error('Hub 404');
-              return res.json();
-            })
-            .then(function(json) {
-              var hub = json.data || json;
-              if (hub && typeof hub === 'object') {
-                var didUpdate = false;
-                if (Array.isArray(hub.deleted_ids)) {
-                  hub.deleted_ids.forEach(function(did) {
-                    ['faq', 'reviews', 'columns', 'youtube'].forEach(function(bk) {
-                      addDeletedPostId(bk, did);
-                    });
-                  });
-                }
-                ['faq', 'reviews', 'columns', 'youtube'].forEach(function(bKey) {
-                  if (Array.isArray(hub[bKey]) && hub[bKey].length > 0) {
-                    var vKey = 'healim_vault_all_posts_' + bKey;
-                    var rawV = localStorage.getItem(vKey);
-                    var localList = rawV ? (JSON.parse(rawV) || []) : [];
-                    var editedMap = getEditedPostsMap(bKey);
-                    var seen = {};
-                    var merged = [];
-
-                    // 1. Edited posts first
-                    Object.keys(editedMap).forEach(function(eid) {
-                      var ep = editedMap[eid];
-                      if (ep && !isDeletedPostId(bKey, ep.id, ep)) {
-                        seen[String(ep.id)] = true;
-                        merged.push(ep);
-                      }
-                    });
-
-                    // 2. Genuine manual local posts ONLY (never resurrect stale auto-published caches)
-                    localList.forEach(function(p) {
-                      if (p && p.id && !seen[String(p.id)] && !isDeletedPostId(bKey, p.id, p)) {
-                        var strId = String(p.id);
-                        var isManual = (p.isEdited === true || p.isManualCustom === true) ||
-                          (p.isCustom === true && !p.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId));
-                        if (isManual) {
-                          seen[strId] = true;
-                          merged.push(p);
-                        }
-                      }
-                    });
-
-                    // 3. Hub posts (Single Source of Truth - identical on PC & Mobile)
-                    hub[bKey].forEach(function(p) {
-                      if (p && p.id && !seen[String(p.id)] && !isDeletedPostId(bKey, p.id, p)) {
-                        seen[String(p.id)] = true;
-                        var finalP = editedMap[String(p.id)] ? editedMap[String(p.id)] : p;
-                        merged.push(finalP);
-                      }
-                    });
-
-                    // 4. Deterministic scheduled posts due as of now
-                    try {
-                      var detList = [];
-                      if (bKey === 'faq' && typeof window.getDeterministicScheduledFaqs === 'function') {
-                        detList = window.getDeterministicScheduledFaqs(merged);
-                      } else if (bKey === 'columns' && typeof window.getDeterministicScheduledColumns === 'function') {
-                        detList = window.getDeterministicScheduledColumns(merged);
-                      } else if (bKey === 'reviews' && typeof window.getDeterministicScheduledReviews === 'function') {
-                        detList = window.getDeterministicScheduledReviews(merged);
-                      }
-                      detList.forEach(function(p) {
-                        if (p && p.id && !seen[String(p.id)] && !isDeletedPostId(bKey, p.id, p)) {
-                          seen[String(p.id)] = true;
-                          merged.push(editedMap[String(p.id)] ? editedMap[String(p.id)] : p);
-                        }
-                      });
-                    } catch(e) {}
-
-                    merged = sortCommunityItemsByTime(merged);
-                    localStorage.setItem(vKey, JSON.stringify(merged));
-                    localStorage.setItem('healim_board_' + bKey, JSON.stringify(merged));
-                    didUpdate = true;
-                  }
-                });
-                if (didUpdate) {
-                  refreshCurrentBoard();
-                }
-              }
-            })
-            .catch(function() {});
-        }
+        // Static Hub sync is already handled cleanly via HealimCloudDB + HealimUniversalSync.init() (deduplicated single fetch)
 
         // Trigger daily channel auto-sync (runs once per day, checks at/after 00:00)
         setTimeout(function() {

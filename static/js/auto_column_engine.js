@@ -1,4 +1,4 @@
-﻿/**
+/**
  * ==============================================================================
  * HEALIM AUTONERVE - DYSAUTONOMIA CLINICAL COLUMN AUTO-PUBLISHING ENGINE
  * (자율신경실조증 한방신경정신과 치료칼럼 자동 발행 엔진 & 20대 임상 풀)
@@ -18,6 +18,10 @@
 
 (function() {
   'use strict';
+  if (typeof window !== 'undefined') {
+    if (window.__HEALIM_AUTO_COLUMN_LOADED) return;
+    window.__HEALIM_AUTO_COLUMN_LOADED = true;
+  }
 
   // ── AEO/GEO Direct Answer & E-E-A-T 검수 태그 보장 헬퍼 ──
   function ensureAeoGeoDirectAnswerCol(content, title, summary, category) {
@@ -1898,11 +1902,12 @@
     }
   }
 
-  // Periodic check every 60s
+  // Periodic check every 5 minutes (only when tab is visible)
   if (typeof setInterval !== 'undefined') {
     setInterval(function() {
+      if (typeof document !== 'undefined' && document.hidden) return;
       checkAndRunAutoColumnPublish(false);
-    }, 60000);
+    }, 300000);
   }
 
 })();

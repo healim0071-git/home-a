@@ -396,7 +396,7 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <div class="healim-book-section mt-12">
         <div class="max-w-xs mx-auto mb-5">
-        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;">
+        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;" loading="lazy" decoding="async">
         </div>
         <p class="healim-book-label">해아림한의원 네트워크 원장단 저서</p>
         <h3 class="healim-book-title">불안장애·자율신경실조증·공황장애 극복지침서</h3>
@@ -494,7 +494,7 @@ sections:
         <!-- Attached Representative Image Preview Container -->
         <div id="imagePreviewContainer" style="display: none; padding: 10px 20px; background: #f8fafb; border-bottom: 1px solid #edf2f4;">
         <div class="healim-preview-card">
-        <img id="imagePreview" src="" alt="대표 이미지 미리보기" />
+        <img id="imagePreview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="대표 이미지 미리보기" decoding="async" />
         <button type="button" class="btn-remove-preview" onclick="removeSelectedImage()" title="사진 제거">&times;</button>
         <span class="preview-badge">대표 이미지</span>
         </div>
@@ -668,7 +668,7 @@ sections:
         </div>
         <div id="detailModalYoutubeArea" class="mb-4" style="display: none;"></div>
         <div id="detailModalImageArea" class="mb-4" style="display: none;">
-        <img id="detailModalImage" src="" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="this.onerror=null; this.parentElement.style.display='none';" />
+        <img id="detailModalImage" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="첨부 사진" class="w-full max-h-[380px] object-contain rounded-xl border border-[#badfe3] bg-[#f8fafb]" onerror="this.onerror=null; this.parentElement.style.display='none';" decoding="async" />
         </div>
         <div id="detailModalContent" class="text-sm text-[#333333] leading-relaxed py-2 min-h-[120px]">
         내용이 여기에 표시됩니다.
@@ -688,9 +688,9 @@ sections:
         <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_column_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_review_engine.js?v=20261120_ssot"></script>
-        <script src="/js/healim_cloud_db.js?v=20261120_ssot"></script>
-        <script src="/js/healim_community_engine.js?v=20261120_ssot"></script>
+        <script src="/js/auto_faq_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261121_opt" defer></script>
 ---

@@ -9,17 +9,33 @@
  * 4. 최고관리자(healim0071) 전용 원클릭 전체 백업(JSON 다운로드) 및 실시간 복원 API 제공
  */
 
-(function(window) {
+(function (window) {
   'use strict';
+
+  if (window.__HEALIM_CLOUD_DB_LOADED) return;
+  window.__HEALIM_CLOUD_DB_LOADED = true;
 
   var DEFAULT_CLOUD_DB_URL = '';
   var STORAGE_KEY_CONFIG = 'healim_cloud_db_custom_url';
+  var HUB_ASSET_VERSION = '20261121_opt';
+  var HUB_TTL_MS = 60000;
 
   var callbacks = [];
   var sseSource = null;
   var isConnected = true;
   var lastLatencyMs = 0;
   var inMemoryData = { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] };
+  var hasLoadedHub = false;
+  var lastHubFetchTime = 0;
+  var inFlightHubPromise = null;
+
+  function safeSetItem(key, val) {
+    try {
+      localStorage.setItem(key, val);
+    } catch (e) {
+      // Prevent QuotaExceededError from crashing page execution
+    }
+  }
 
   function getBaseUrl() {
     try {
@@ -27,7 +43,7 @@
       if (custom && custom.trim().length > 0) {
         return custom.trim().replace(/\/+$/, '');
       }
-    } catch(e) {}
+    } catch (e) { }
     return DEFAULT_CLOUD_DB_URL;
   }
 
@@ -38,7 +54,7 @@
       } else {
         localStorage.removeItem(STORAGE_KEY_CONFIG);
       }
-    } catch(e) {}
+    } catch (e) { }
     initSSE();
   }
 
@@ -52,7 +68,7 @@
   // 1. 초기화 및 실시간 스트림 연결
   function init(options) {
     options = options || {};
-    pullFromCloudOrFallback(function(success, data) {
+    pullFromCloudOrFallback(function (success, data) {
       if (options.onReady) options.onReady(success, data);
     });
     initSSE();
@@ -60,8 +76,8 @@
 
   // 2. 클라우드에서 전체 데이터 조회 (클라우드 DB 미연동 시 정적 웹 허브 /data/healim_community_hub.json으로 100% 안전 연동)
   function fetchFromCloud() {
-    return new Promise(function(resolve) {
-      pullFromCloudOrFallback(function(success, data) {
+    return new Promise(function (resolve) {
+      pullFromCloudOrFallback(function (success, data) {
         resolve(success ? data : null);
       });
     });
@@ -79,13 +95,13 @@
     var cloudUrl = getCloudApiUrl('/community');
 
     fetch(cloudUrl, { method: 'GET', cache: 'no-cache' })
-      .then(function(res) {
+      .then(function (res) {
         if (!res.ok) throw new Error('Cloud DB HTTP ' + res.status);
         lastLatencyMs = Date.now() - startTime;
         isConnected = true;
         return res.json();
       })
-      .then(function(json) {
+      .then(function (json) {
         if (json && typeof json === 'object') {
           var normalized = normalizeCloudData(json);
           applyDataToLocal(normalized);
@@ -95,29 +111,55 @@
           pullFromStaticHub(onDone);
         }
       })
-      .catch(function(err) {
+      .catch(function (err) {
         console.warn('[HealimCloudDB] Cloud DB 접속 대기, 정적 허브로 안전 폴백:', err.message);
         pullFromStaticHub(onDone);
       });
   }
 
-  function pullFromStaticHub(onDone) {
-    fetch('/data/healim_community_hub.json?t=' + Date.now(), { cache: 'no-cache' })
-      .then(function(res) {
-        if (!res.ok) throw new Error('Static hub 404');
+  function getHubData(force) {
+    var now = Date.now();
+    if (!force && hasLoadedHub && (now - lastHubFetchTime) < HUB_TTL_MS) {
+      return Promise.resolve(inMemoryData);
+    }
+    if (!force && inFlightHubPromise) {
+      return inFlightHubPromise;
+    }
+    var url = force
+      ? ('/data/healim_community_hub.json?v=' + HUB_ASSET_VERSION + '&t=' + now)
+      : ('/data/healim_community_hub.json?v=' + HUB_ASSET_VERSION);
+    var fetchOpts = force ? { cache: 'no-cache' } : {};
+
+    inFlightHubPromise = fetch(url, fetchOpts)
+      .then(function (res) {
+        if (!res.ok) throw new Error('Static hub ' + res.status);
         return res.json();
       })
-      .then(function(data) {
+      .then(function (data) {
         var normalized = normalizeCloudData(data.data || data);
+        hasLoadedHub = true;
+        lastHubFetchTime = Date.now();
         applyDataToLocal(normalized);
         broadcastUpdate('static_hub_pull', normalized);
         isConnected = true;
-        if (onDone) onDone(true, normalized);
+        inFlightHubPromise = null;
+        return normalized;
       })
-      .catch(function(e) {
-        console.log('[HealimCloudDB] 정적 허브 접근 완료, 로컬 볼트 유지:', e);
-        if (onDone) onDone(false, null);
+      .catch(function (e) {
+        inFlightHubPromise = null;
+        return null;
       });
+    return inFlightHubPromise;
+  }
+
+  function pullFromStaticHub(onDone, force) {
+    getHubData(!!force).then(function (normalized) {
+      if (normalized) {
+        if (onDone) onDone(true, normalized);
+      } else {
+        if (onDone) onDone(false, null);
+      }
+    });
   }
 
   // 3. SSE (Server-Sent Events) 스트리밍 리스너 (사용자 커스텀 DB 설정 시만 가동)
@@ -126,7 +168,7 @@
     if (!base || typeof EventSource === 'undefined') return;
 
     if (sseSource) {
-      try { sseSource.close(); } catch(e) {}
+      try { sseSource.close(); } catch (e) { }
       sseSource = null;
     }
 
@@ -134,30 +176,30 @@
       var sseUrl = getCloudApiUrl('/community');
       sseSource = new EventSource(sseUrl);
 
-      sseSource.addEventListener('put', function(e) {
+      sseSource.addEventListener('put', function (e) {
         try {
           var payload = JSON.parse(e.data);
           if (payload && payload.path) {
             isConnected = true;
             handleRealtimePut(payload.path, payload.data);
           }
-        } catch(err) {}
+        } catch (err) { }
       });
 
-      sseSource.addEventListener('patch', function(e) {
+      sseSource.addEventListener('patch', function (e) {
         try {
           var payload = JSON.parse(e.data);
           if (payload && payload.data) {
             isConnected = true;
             handleRealtimePatch(payload.path, payload.data);
           }
-        } catch(err) {}
+        } catch (err) { }
       });
 
-      sseSource.onerror = function() {
+      sseSource.onerror = function () {
         isConnected = false;
       };
-    } catch(e) {}
+    } catch (e) { }
   }
 
   function handleRealtimePut(path, data) {
@@ -187,7 +229,7 @@
     var parts = path.replace(/^\//, '').split('/');
     var board = parts[0];
     if (board && ['faq', 'reviews', 'columns', 'youtube'].indexOf(board) !== -1) {
-      Object.keys(data).forEach(function(postId) {
+      Object.keys(data).forEach(function (postId) {
         var post = data[postId];
         if (post) savePostToLocal(board, post);
       });
@@ -213,15 +255,15 @@
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(post)
     })
-    .then(function(res) {
-      if (!res.ok) throw new Error('Cloud DB save failed HTTP ' + res.status);
-      isConnected = true;
-      if (onDone) onDone(true, post);
-    })
-    .catch(function(err) {
-      console.warn('[HealimCloudDB] 원격 클라우드 저장 지연 (로컬 볼트 안전 보존 완료):', err.message);
-      if (onDone) onDone(true, post);
-    });
+      .then(function (res) {
+        if (!res.ok) throw new Error('Cloud DB save failed HTTP ' + res.status);
+        isConnected = true;
+        if (onDone) onDone(true, post);
+      })
+      .catch(function (err) {
+        console.warn('[HealimCloudDB] 원격 클라우드 저장 지연 (로컬 볼트 안전 보존 완료):', err.message);
+        if (onDone) onDone(true, post);
+      });
   }
 
   // 5. 글 삭제 (로컬 볼트에서 즉각 영구 삭제)
@@ -240,15 +282,15 @@
 
     var targetUrl = getCloudApiUrl('/community/' + boardType + '/' + encodeURIComponent(strId));
     fetch(targetUrl, { method: 'DELETE' })
-      .then(function() {
+      .then(function () {
         var delRecordUrl = getCloudApiUrl('/community/deleted_ids/' + encodeURIComponent(strId));
         return fetch(delRecordUrl, { method: 'PUT', body: JSON.stringify(Date.now()) });
       })
-      .then(function() {
+      .then(function () {
         isConnected = true;
         if (onDone) onDone(true);
       })
-      .catch(function(err) {
+      .catch(function (err) {
         console.warn('[HealimCloudDB] 원격 삭제 지연 (로컬 영구 삭제 완료):', err);
         if (onDone) onDone(true);
       });
@@ -259,12 +301,12 @@
     var out = { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] };
     if (!raw || typeof raw !== 'object') return out;
 
-    ['faq', 'reviews', 'columns', 'youtube'].forEach(function(bKey) {
+    ['faq', 'reviews', 'columns', 'youtube'].forEach(function (bKey) {
       var val = raw[bKey];
       if (Array.isArray(val)) {
         out[bKey] = val.filter(Boolean);
       } else if (val && typeof val === 'object') {
-        out[bKey] = Object.keys(val).map(function(k) { return val[k]; }).filter(Boolean);
+        out[bKey] = Object.keys(val).map(function (k) { return val[k]; }).filter(Boolean);
       }
     });
 
@@ -284,36 +326,40 @@
     if (!data) return;
     inMemoryData = data;
 
-    ['faq', 'reviews', 'columns', 'youtube'].forEach(function(bKey) {
+    ['faq', 'reviews', 'columns', 'youtube'].forEach(function (bKey) {
       applyBoardToLocal(bKey, data[bKey] || []);
     });
 
     if (Array.isArray(data.deleted_ids) && data.deleted_ids.length > 0) {
       var curDel = [];
-      try { curDel = JSON.parse(localStorage.getItem('healim_deleted_post_ids') || '[]'); } catch(e) {}
+      try { curDel = JSON.parse(localStorage.getItem('healim_deleted_post_ids') || '[]'); } catch (e) { }
       var mergedDel = Array.from(new Set(curDel.concat(data.deleted_ids)));
-      localStorage.setItem('healim_deleted_post_ids', JSON.stringify(mergedDel));
+      safeSetItem('healim_deleted_post_ids', JSON.stringify(mergedDel));
     }
   }
 
   function applyBoardToLocal(bKey, remoteList) {
     if (!Array.isArray(remoteList)) return;
     var vKey = 'healim_vault_all_posts_' + bKey;
-    var rawV = localStorage.getItem(vKey);
-    var localList = rawV ? (JSON.parse(rawV) || []) : [];
+    var rawV = null;
+    var localList = [];
+    try {
+      rawV = localStorage.getItem(vKey);
+      localList = rawV ? (JSON.parse(rawV) || []) : [];
+    } catch (e) { localList = []; }
     var editedMap = {};
-    try { editedMap = JSON.parse(localStorage.getItem('healim_edited_posts_' + bKey) || '{}'); } catch(e) {}
+    try { editedMap = JSON.parse(localStorage.getItem('healim_edited_posts_' + bKey) || '{}'); } catch (e) { }
 
     var deletedIds = [];
     try {
       var d1 = JSON.parse(localStorage.getItem('healim_deleted_posts_' + bKey) || '[]');
       var d2 = JSON.parse(localStorage.getItem('healim_deleted_post_ids') || '[]');
       deletedIds = d1.concat(d2).map(String);
-    } catch(e) {}
+    } catch (e) { }
 
     // 1. Preserve ONLY genuinely hand-written/edited custom posts from local
     // NEVER preserve stale per-device auto-published caches (prevents PC vs Mobile drift)
-    var customLocalPosts = localList.filter(function(p) {
+    var customLocalPosts = localList.filter(function (p) {
       if (!p || !p.id) return false;
       var strId = String(p.id);
       if (deletedIds.indexOf(strId) !== -1) return false;
@@ -328,7 +374,7 @@
     var merged = [];
 
     // User-created/edited posts take top priority
-    customLocalPosts.forEach(function(p) {
+    customLocalPosts.forEach(function (p) {
       var strId = String(p.id);
       if (seenIds[strId] || deletedIds.indexOf(strId) !== -1) return;
       var finalP = editedMap[strId] ? editedMap[strId] : p;
@@ -338,7 +384,7 @@
 
     // 2. Central Static Web Hub (remoteList) is the Single Source of Truth (SSOT)
     // Ensures PC, Mobile, and all visitors share 100% identical post IDs, counts, and titles
-    remoteList.forEach(function(p) {
+    remoteList.forEach(function (p) {
       if (p && p.id && !seenIds[String(p.id)] && deletedIds.indexOf(String(p.id)) === -1) {
         var strId = String(p.id);
         var finalP = editedMap[strId] ? editedMap[strId] : p;
@@ -352,8 +398,11 @@
       merged = window.sortCommunityItemsByTime(merged);
     }
 
-    localStorage.setItem(vKey, JSON.stringify(merged));
-    localStorage.setItem('healim_board_' + bKey, JSON.stringify(merged));
+    var serialized = JSON.stringify(merged);
+    if (rawV !== serialized) {
+      safeSetItem(vKey, serialized);
+      safeSetItem('healim_board_' + bKey, serialized);
+    }
   }
 
   function savePostToLocal(bKey, post) {
@@ -386,13 +435,13 @@
         var eMap = JSON.parse(localStorage.getItem(eKey) || '{}');
         eMap[strId] = post;
         localStorage.setItem(eKey, JSON.stringify(eMap));
-      } catch(e) {}
+      } catch (e) { }
     }
 
     var cKey = (bKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + bKey + '_posts');
     var rawC = localStorage.getItem(cKey);
     var cList = rawC ? (JSON.parse(rawC) || []) : [];
-    var cIdx = cList.findIndex(function(it) { return String(it.id) === strId; });
+    var cIdx = cList.findIndex(function (it) { return String(it.id) === strId; });
     if (cIdx !== -1) cList[cIdx] = post;
     else cList.unshift(post);
     localStorage.setItem(cKey, JSON.stringify(cList));
@@ -403,7 +452,7 @@
     var vKey = 'healim_vault_all_posts_' + bKey;
     var rawV = localStorage.getItem(vKey);
     if (rawV) {
-      var list = (JSON.parse(rawV) || []).filter(function(it) { return String(it.id) !== strId; });
+      var list = (JSON.parse(rawV) || []).filter(function (it) { return String(it.id) !== strId; });
       localStorage.setItem(vKey, JSON.stringify(list));
       localStorage.setItem('healim_board_' + bKey, JSON.stringify(list));
     }
@@ -413,12 +462,12 @@
       var eMap = JSON.parse(localStorage.getItem(eKey) || '{}');
       delete eMap[strId];
       localStorage.setItem(eKey, JSON.stringify(eMap));
-    } catch(e) {}
+    } catch (e) { }
 
     var cKey = (bKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + bKey + '_posts');
     var rawC = localStorage.getItem(cKey);
     if (rawC) {
-      var cList = (JSON.parse(rawC) || []).filter(function(it) { return String(it.id) !== strId; });
+      var cList = (JSON.parse(rawC) || []).filter(function (it) { return String(it.id) !== strId; });
       localStorage.setItem(cKey, JSON.stringify(cList));
     }
   }
@@ -431,9 +480,9 @@
     try {
       var dIds = JSON.parse(localStorage.getItem('healim_deleted_post_ids') || '[]');
       result.deleted_ids = dIds.map(String);
-    } catch(e) {}
+    } catch (e) { }
 
-    boards.forEach(function(bKey) {
+    boards.forEach(function (bKey) {
       var seen = {};
       var list = [];
 
@@ -449,18 +498,18 @@
       try {
         var vRaw = localStorage.getItem('healim_vault_all_posts_' + bKey);
         if (vRaw) (JSON.parse(vRaw) || []).forEach(add);
-      } catch(e) {}
+      } catch (e) { }
 
       try {
         var bRaw = localStorage.getItem('healim_board_' + bKey);
         if (bRaw) (JSON.parse(bRaw) || []).forEach(add);
-      } catch(e) {}
+      } catch (e) { }
 
       try {
         var cKey = (bKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + bKey + '_posts');
         var cRaw = localStorage.getItem(cKey);
         if (cRaw) (JSON.parse(cRaw) || []).forEach(add);
-      } catch(e) {}
+      } catch (e) { }
 
       result[bKey] = list;
     });
@@ -470,23 +519,23 @@
 
   // 9. 일괄 동기화 및 백업 (로컬 모든 글 + 정적 허브 무결성 병합)
   function migrateLocalToCloud(onProgress, onDone) {
-    return new Promise(function(resolve) {
+    return new Promise(function (resolve) {
       var localData = gatherAllLocalCommunityData();
 
       fetch('/data/healim_community_hub.json?t=' + Date.now(), { cache: 'no-cache' })
-        .then(function(r) { return r.json(); })
-        .catch(function() { return { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] }; })
-        .then(function(fileData) {
+        .then(function (r) { return r.json(); })
+        .catch(function () { return { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] }; })
+        .then(function (fileData) {
           var hub = fileData.data || fileData;
           var merged = { faq: [], reviews: [], columns: [], youtube: [], deleted_ids: [] };
 
           var deletedSet = new Set((hub.deleted_ids || []).concat(localData.deleted_ids || []));
           merged.deleted_ids = Array.from(deletedSet);
 
-          ['faq', 'reviews', 'columns', 'youtube'].forEach(function(bKey) {
+          ['faq', 'reviews', 'columns', 'youtube'].forEach(function (bKey) {
             var seen = {};
             var combined = [];
-            var addIt = function(it) {
+            var addIt = function (it) {
               if (!it || !it.id) return;
               var sId = String(it.id);
               if (deletedSet.has(sId)) return;
@@ -513,24 +562,24 @@
               headers: { 'Content-Type': 'application/json' },
               body: JSON.stringify(merged)
             })
-            .then(function(res) {
-              if (!res.ok) throw new Error('Cloud DB PUT HTTP ' + res.status);
-              isConnected = true;
-              if (onDone) onDone(true, '클라우드 DB에 전체 ' + total + '개 게시글이 동기화되었습니다.');
-              resolve({ ok: true, data: merged, total: total, mode: 'cloud' });
-            })
-            .catch(function(err) {
-              console.warn('[HealimCloudDB] 원격 DB 전송 지연 (로컬 볼트 안전 보존 완료):', err);
-              if (onDone) onDone(true, '로컬 볼트에 전체 ' + total + '개 게시글이 안전하게 보존되었습니다.');
-              resolve({ ok: true, data: merged, total: total, mode: 'local' });
-            });
+              .then(function (res) {
+                if (!res.ok) throw new Error('Cloud DB PUT HTTP ' + res.status);
+                isConnected = true;
+                if (onDone) onDone(true, '클라우드 DB에 전체 ' + total + '개 게시글이 동기화되었습니다.');
+                resolve({ ok: true, data: merged, total: total, mode: 'cloud' });
+              })
+              .catch(function (err) {
+                console.warn('[HealimCloudDB] 원격 DB 전송 지연 (로컬 볼트 안전 보존 완료):', err);
+                if (onDone) onDone(true, '로컬 볼트에 전체 ' + total + '개 게시글이 안전하게 보존되었습니다.');
+                resolve({ ok: true, data: merged, total: total, mode: 'local' });
+              });
           } else {
             isConnected = true;
             if (onDone) onDone(true, '로컬 볼트에 전체 ' + total + '개 게시글이 안전하게 보존되었습니다.');
             resolve({ ok: true, data: merged, total: total, mode: 'local' });
           }
         })
-        .catch(function(err) {
+        .catch(function (err) {
           applyDataToLocal(localData);
           var total = (localData.faq.length + localData.reviews.length + localData.columns.length + localData.youtube.length);
           if (onDone) onDone(true, '로컬 볼트에 전체 ' + total + '개 게시글이 안전하게 보존되었습니다.');
@@ -549,7 +598,7 @@
       broadcastUpdate('data_imported', data);
       var count = (data.faq.length + data.reviews.length + data.columns.length + data.youtube.length);
       return { success: true, count: count, data: data };
-    } catch(e) {
+    } catch (e) {
       return { success: false, error: e.message };
     }
   }
@@ -560,13 +609,13 @@
   }
 
   function broadcastUpdate(reason, payload) {
-    callbacks.forEach(function(cb) {
-      try { cb(reason, payload); } catch(e) {}
+    callbacks.forEach(function (cb) {
+      try { cb(reason, payload); } catch (e) { }
     });
     try {
       window.dispatchEvent(new CustomEvent('healim-cloud-db-updated', { detail: { reason: reason, payload: payload } }));
       window.dispatchEvent(new CustomEvent('healim-community-updated', { detail: { reason: reason, payload: payload } }));
-    } catch(e) {}
+    } catch (e) { }
   }
 
   function getStatus() {
@@ -583,6 +632,7 @@
   window.HealimCloudDB = {
     init: init,
     pull: pullFromCloudOrFallback,
+    getHubData: getHubData,
     fetchFromCloud: fetchFromCloud,
     savePost: savePost,
     deletePost: deletePost,
@@ -598,7 +648,7 @@
   // Auto-init on page load
   if (typeof document !== 'undefined') {
     if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function() { init(); });
+      document.addEventListener('DOMContentLoaded', function () { init(); });
     } else {
       init();
     }

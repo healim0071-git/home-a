@@ -475,7 +475,7 @@ sections:
         </div>
         </div>
 
-        <script src="/js/healim_cloud_db.js"></script>
+        <script src="/js/healim_cloud_db.js?v=20261121_opt" defer></script>
         <script>
         (function() {
           var currentActiveTab = 'all';
@@ -760,7 +760,7 @@ sections:
               if (window.HealimCloudDB && typeof window.HealimCloudDB.deletePost === 'function') {
                 window.HealimCloudDB.deletePost(board, id);
               }
-              if (window.fetch) {
+              if (window.fetch && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')) {
                 fetch('http://127.0.0.1:3030/api/posts', {
                   method: 'DELETE',
                   headers: { 'Content-Type': 'application/json' },
@@ -889,7 +889,10 @@ sections:
           };
 
           window.addEventListener('healim-cloud-db-updated', function(e) {
-            loadAdminDashboard();
+            var mainView = document.getElementById('adminMainView');
+            if (mainView && mainView.style.display !== 'none') {
+              loadAdminDashboard();
+            }
           });
 
           window.openAdminCreateModal = function() {

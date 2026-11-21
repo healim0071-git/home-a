@@ -139,7 +139,7 @@ sections:
         </div>
 
         <!-- Official Naver Login SDK (Kakao removed) -->
-        <script src="https://static.nid.naver.com/js/naveridlogin_js_sdk_2.0.2.js"></script>
+        <script src="https://static.nid.naver.com/js/naveridlogin_js_sdk_2.0.2.js" defer></script>
 
         <script>
         function getBackUrl() {
@@ -260,7 +260,7 @@ sections:
 
         function handleSocialRegister(provider) {
           if (provider === 'naver') {
-            const clientId = 'h2nuQi_Y9Z0DOB0j6kby';
+            const clientId = getSnsConfig().naverClientId || 'h2nuQi_Y9Z0DOB0j6kby';
 
             const targetBackUrl = getBackUrl();
             localStorage.setItem('healim_naver_back_url', (targetBackUrl && targetBackUrl !== '/' && !targetBackUrl.includes('/login') && !targetBackUrl.includes('/site_join_type_choice')) ? targetBackUrl : '/reviews');

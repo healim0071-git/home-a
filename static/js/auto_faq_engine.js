@@ -15,6 +15,10 @@
 
 (function() {
   'use strict';
+  if (typeof window !== 'undefined') {
+    if (window.__HEALIM_AUTO_FAQ_LOADED) return;
+    window.__HEALIM_AUTO_FAQ_LOADED = true;
+  }
 
   // ── AEO/GEO Direct Answer & E-E-A-T 검수 태그 보장 헬퍼 ──
   function ensureAeoGeoDirectAnswerFaq(content, title, summary, category) {

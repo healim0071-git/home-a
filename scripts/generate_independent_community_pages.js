@@ -47,7 +47,7 @@ const bookSection = `        <!-- ═══════════════�
         ══════════════════════════════════════════════════════════════ -->
         <div class="healim-book-section mt-12">
         <div class="max-w-xs mx-auto mb-5">
-        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;">
+        <img src="/images/book_panic_disorder.jpg" alt="해아림한의원 네트워크 원장단 저서 - 걱정마 공황장애" class="rounded-xl shadow-lg mx-auto" style="max-height: 280px; object-fit: contain;" loading="lazy" decoding="async">
         </div>
         <p class="healim-book-label">해아림한의원 네트워크 원장단 저서</p>
         <h3 class="healim-book-title">불안장애·자율신경실조증·공황장애 극복지침서</h3>
@@ -63,15 +63,15 @@ const bookSection = `        <!-- ═══════════════�
         <a href="#branches" class="btn-healim" style="padding: 0.85rem 2.25rem; font-size: 1.05rem;">가까운 16개 지점 찾기 &gt;</a>
         </div>`;
 
-// Script tags for all independent pages (cache-busted for PC & Mobile parity)
+// Script tags for all independent pages (cache-busted & deferred for fast non-blocking render)
 const scriptTags = `        <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_column_engine.js?v=20261120_ssot"></script>
-        <script src="/js/auto_review_engine.js?v=20261120_ssot"></script>
-        <script src="/js/healim_cloud_db.js?v=20261120_ssot"></script>
-        <script src="/js/healim_community_engine.js?v=20261120_ssot"></script>`;
+        <script src="/js/auto_faq_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261121_opt" defer></script>`;
 
 function escapeHtml(str) {
   if (!str) return '';
@@ -372,17 +372,32 @@ ${scriptTags}
 // -------------------------------------------------------------
 // 4. PAGE: /youtube (자율신경실조증 유튜브)
 // -------------------------------------------------------------
+function extractYoutubeIdSafe(yt) {
+  const candidates = [yt.youtube_id, yt.videoEmbed, yt.thumb, yt.thumbnail, yt.youtubeUrl];
+  for (const c of candidates) {
+    if (!c) continue;
+    const s = String(c).trim();
+    if (/^[a-zA-Z0-9_-]{11}$/.test(s)) return s;
+    const m = s.match(/(?:embed\/|vi\/|youtu\.be\/|v=|shorts\/)([a-zA-Z0-9_-]{11})/);
+    if (m && m[1]) return m[1];
+  }
+  return '';
+}
+
 const youtubes = hubData.youtube || [];
 let youtubeCardsHtml = '';
 youtubes.forEach((yt) => {
   const safeTitle = escapeHtml(yt.title || '');
   const safeAuthor = escapeHtml(yt.author || '해아림TV 알쓸한상');
-  const safeSummary = escapeHtml(yt.summary || yt.title || '');
-  const safeYtId = escapeHtml(yt.youtube_id || '');
-  const thumb = yt.thumbnail || `https://img.youtube.com/vi/${safeYtId}/hqdefault.jpg`;
+  const safeSummary = escapeHtml(yt.summary || yt.content || yt.title || '');
+  const vid = extractYoutubeIdSafe(yt);
+  const safeYtId = escapeHtml(yt.id || vid);
+  const safeVid = escapeHtml(vid);
+  const thumb = escapeHtml(yt.thumb || yt.thumbnail || (vid ? `https://img.youtube.com/vi/${vid}/hqdefault.jpg` : '/images/youtube/yt_1.jpg'));
+  const fallbackThumb = vid ? `https://img.youtube.com/vi/${safeVid}/hqdefault.jpg` : '/images/youtube/yt_1.jpg';
   youtubeCardsHtml += `        <div class="youtube-card bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-2xs hover:shadow-md transition-all cursor-pointer flex flex-col group" onclick="openDetailModal('youtube', '${safeYtId}')">
           <div class="relative overflow-hidden h-44 bg-slate-900">
-            <img src="${thumb}" alt="${safeTitle}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+            <img src="${thumb}" alt="${safeTitle}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy" decoding="async" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${fallbackThumb}';}">
             <div class="absolute inset-0 flex items-center justify-center">
               <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                 <svg class="w-5 h-5 text-white ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
