@@ -117,7 +117,7 @@ sections:
         자율신경실조증 임상 치료 칼럼
         </h1>
         <p class="text-[#555555] text-base md:text-lg leading-relaxed max-w-none lg:whitespace-nowrap break-keep">
-        전국 16개 네트워크 해아림한의원 원장단이 집필한 자율신경실조증 심층 분석 칼럼과 임상 호전 사례를 안내합니다.
+        전국 16개 네트워크 해아림한의원 원장단이 작성한 자율신경실조증 심층 분석 칼럼입니다.
         </p>
         </div>
 
