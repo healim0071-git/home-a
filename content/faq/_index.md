@@ -10,7 +10,7 @@ sections:
       title: ""
       text: |
 
-        <div class="mb-8 text-center md:text-left">
+        <div class="community-page-header text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">Frequently Asked Questions</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-3">
         자율신경실조증 치료 FAQ (자주 묻는 질문)
@@ -30,7 +30,7 @@ sections:
         </li>
         <li>
         <a href="/reviews" class="community-tab-btn " data-tab="reviews" style="text-decoration:none;">
-        자율신경실조증 치료후기 <span class="lock-tag">🔒 회원전용</span>
+        자율신경실조증 치료후기 <span class="lock-tag">🔒</span>
         </a>
         </li>
         <li>

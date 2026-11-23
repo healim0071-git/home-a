@@ -19,7 +19,7 @@ function renderTabs(activeTab) {
         </li>
         <li>
         <a href="/reviews" class="community-tab-btn ${activeTab === 'reviews' ? 'active' : ''}" data-tab="reviews" style="text-decoration:none;">
-        자율신경실조증 치료후기 <span class="lock-tag">🔒 회원전용</span>
+        자율신경실조증 치료후기 <span class="lock-tag">🔒</span>
         </a>
         </li>
         <li>
@@ -101,7 +101,7 @@ columns.forEach((col, idx) => {
 
 const columnsPageContent = `---
 title: "자율신경실조증 임상 치료 칼럼 및 치료사례 | 해아림한의원"
-description: "16여 년 임상 노하우를 바탕으로 한방신경정신과 전문의 원장단이 집필한 자율신경실조증 원인, 기전, 동반증상(공황장애·불면증·어지럼증) 및 호전 사례 심층 분석 칼럼입니다."
+description: "16여 년 임상 노하우를 바탕으로 해아림한의원 원장단이 집필한 자율신경실조증 원인, 기전, 동반증상(공황장애·불면증·어지럼증) 및 호전 사례 심층 분석 칼럼입니다."
 keywords: ["자율신경실조증 칼럼", "자율신경 치료사례", "자율신경계이상 치료칼럼", "자율신경실조증 한의원", "해아림한의원", "한방신경정신과 칼럼"]
 canonical: "https://healim-autonomic.com/columns/"
 type: landing
@@ -111,13 +111,13 @@ sections:
       title: ""
       text: |
 
-        <div class="mb-8 text-center md:text-left">
+        <div class="community-page-header text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">Clinical Columns &amp; Insights</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-3">
         자율신경실조증 임상 치료 칼럼
         </h1>
         <p class="text-[#555555] text-base md:text-lg leading-relaxed max-w-none lg:whitespace-nowrap break-keep">
-        전국 16개 네트워크 해아림한의원 한방신경정신과 전문의 원장단이 집필한 자율신경실조증 심층 분석 칼럼과 임상 호전 사례를 안내합니다.
+        전국 16개 네트워크 해아림한의원 원장단이 집필한 자율신경실조증 심층 분석 칼럼과 임상 호전 사례를 안내합니다.
         </p>
         </div>
 
@@ -206,7 +206,7 @@ sections:
       title: ""
       text: |
 
-        <div class="mb-8 text-center md:text-left">
+        <div class="community-page-header text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">Frequently Asked Questions</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-3">
         자율신경실조증 치료 FAQ (자주 묻는 질문)
@@ -289,7 +289,7 @@ sections:
       title: ""
       text: |
 
-        <div class="mb-8 text-center md:text-left">
+        <div class="community-page-header text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">Patient Reviews &amp; Cases</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-3">
         자율신경실조증 치료후기 (의료법 제56조 준수)
@@ -428,7 +428,7 @@ sections:
       title: ""
       text: |
 
-        <div class="mb-8 text-center md:text-left">
+        <div class="community-page-header text-center md:text-left">
         <span class="inline-block px-3 py-1 bg-[#eaf3f4] text-[#1c6e78] font-bold text-xs rounded-full uppercase tracking-wider mb-2">Video Insights</span>
         <h1 class="text-3xl md:text-4xl font-extrabold text-[#0d3a42] leading-tight mb-3">
         자율신경실조증 유튜브 의학 영상

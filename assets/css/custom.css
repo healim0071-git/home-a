@@ -1400,15 +1400,31 @@ section#section-markdown:first-of-type {
 /* ══════════════════════════════════════════════════════════════════════════
    15. Community 4-Tab Boards & Interactive UI
    ══════════════════════════════════════════════════════════════════════════ */
+.community-page-header {
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .community-page-header {
+    margin-bottom: 2rem;
+  }
+}
+
 .community-tabs-container {
   width: 100%;
-  margin-bottom: 2rem;
+  margin-bottom: 1rem;
   border-bottom: 2px solid #e2e8ea;
+}
+
+@media (min-width: 768px) {
+  .community-tabs-container {
+    margin-bottom: 2rem;
+  }
 }
 
 .community-tabs-list {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 33fr 17fr 20fr 30fr;
   width: 100%;
   margin: 0;
   padding: 0;
@@ -1429,11 +1445,32 @@ section#section-markdown:first-of-type {
   margin: 0;
   padding: 0;
   display: flex;
+  min-width: 0;
 }
 
 @media (max-width: 767px) {
-  .community-tabs-list li:last-child:nth-child(odd) {
-    grid-column: span 2;
+  /* 윗줄: FAQ (50%) + 치료후기 (50%) */
+  .community-tabs-list li:nth-child(1) {
+    grid-column: 1 / 3;
+    border-bottom: 1px solid #edf2f4;
+  }
+
+  .community-tabs-list li:nth-child(2) {
+    grid-column: 3 / 5;
+    border-bottom: 1px solid #edf2f4;
+  }
+
+  /* 아랫줄: 유튜브 (33%) + 치료칼럼 (37%) + 한약과 비용고시 (30%) */
+  .community-tabs-list li:nth-child(3) {
+    grid-column: 1 / 2;
+  }
+
+  .community-tabs-list li:nth-child(4) {
+    grid-column: 2 / 4;
+  }
+
+  .community-tabs-list li:nth-child(5) {
+    grid-column: 4 / 5;
   }
 }
 
@@ -1450,25 +1487,37 @@ section#section-markdown:first-of-type {
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 0.35rem;
-  padding: 0.85rem 0.3rem;
-  font-size: 15px;
+  gap: 0.15rem;
+  padding: 0.45rem 0.15rem;
+  font-size: clamp(11px, 3.1vw, 13px);
+  line-height: 1.25;
   font-weight: 600;
   color: #555555;
   background: transparent;
   border: none;
-  border-bottom: 3.5px solid transparent;
-  margin-bottom: -2px;
+  border-bottom: 2.5px solid transparent;
+  margin-bottom: -1px;
   cursor: pointer;
   white-space: nowrap;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
   transition: all 0.2s ease;
+}
+
+@media (max-width: 767px) {
+  .community-tabs-list li:nth-child(n+3) .community-tab-btn {
+    margin-bottom: -2px;
+  }
 }
 
 @media (min-width: 768px) {
   .community-tab-btn {
+    gap: 0.35rem;
     font-size: 16.5px;
+    line-height: 1.4;
     padding: 0.95rem 0.5rem;
+    border-bottom-width: 3.5px;
+    margin-bottom: -2px;
+    letter-spacing: -0.03em;
   }
 }
 
@@ -1491,10 +1540,10 @@ section#section-markdown:first-of-type {
 }
 
 .community-tab-btn .lock-tag {
-  font-size: 0.88em;
+  font-size: 0.85em;
   font-weight: 500;
   opacity: 0.92;
-  margin-left: 2px;
+  margin-left: 1px;
 }
 
 .board-control-bar {
