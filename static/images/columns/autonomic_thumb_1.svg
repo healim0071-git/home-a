@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#072228"/>
+      <stop offset="55%" stop-color="#0d3a42"/>
+      <stop offset="100%" stop-color="#19616d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="78%" cy="46%" r="34%">
+      <stop offset="0%" stop-color="#7fe3ec" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7fe3ec" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bal1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9ce6ee"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg1)"/>
+  <rect width="800" height="450" fill="url(#glow1)"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Soft dual autonomic wave background -->
+  <path d="M24 345 C140 305, 250 375, 390 330 C520 288, 635 352, 776 312" fill="none" stroke="#8de4ec" stroke-opacity="0.18" stroke-width="2.5"/>
+  <path d="M24 365 C160 330, 270 390, 415 348 C545 310, 650 368, 776 334" fill="none" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1.5"/>
+
+  <!-- Top Pill Badge -->
+  <rect x="52" y="54" width="256" height="30" rx="15" fill="#1c6e78" fill-opacity="0.72" stroke="#8de4ec" stroke-opacity="0.35"/>
+  <text x="180" y="74" text-anchor="middle" fill="#e6f7f9" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">HEALIM AUTONOMIC COLUMN · 01</text>
+
+  <!-- Main Headline -->
+  <text x="52" y="156" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8">자율신경실조증, 원인을 바로 아는 것이</text>
+  <text x="52" y="202" fill="#9ce6ee" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8">균형 회복의 시작입니다</text>
+
+  <!-- Subtext -->
+  <text x="52" y="248" fill="#d3ebee" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="500">교감 · 부교감신경 균형과 뇌기능의 임상적 이해</text>
+
+  <!-- Right Emblem: Sympathetic / Parasympathetic Equilibrium -->
+  <g transform="translate(636, 206)">
+    <circle cx="0" cy="0" r="80" fill="#08282f" fill-opacity="0.72" stroke="#8de4ec" stroke-opacity="0.32" stroke-width="2"/>
+    <circle cx="0" cy="0" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.1" stroke-dasharray="4 6" stroke-width="1.5"/>
+    <!-- Interlocking balance curves -->
+    <path d="M-40 0 C-22 -34, 22 -34, 40 0" fill="none" stroke="url(#bal1)" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-40 0 C-22 34, 22 34, 40 0" fill="none" stroke="#fde68a" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="-44" y1="0" x2="44" y2="0" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+    <circle cx="-18" cy="-14" r="5" fill="#9ce6ee"/>
+    <circle cx="18" cy="14" r="5" fill="#fde68a"/>
+    <circle cx="0" cy="0" r="4" fill="#ffffff"/>
+  </g>
+
+  <!-- Footer Bar -->
+  <line x1="52" y1="362" x2="748" y2="362" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="52" y="395" fill="#e2f3f5" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" font-weight="700">해아림한의원 한방신경정신과 원장단</text>
+  <rect x="604" y="376" width="144" height="28" rx="14" fill="#1c6e78" stroke="#9ce6ee" stroke-opacity="0.45"/>
+  <text x="676" y="395" text-anchor="middle" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="700">자율신경 임상 칼럼</text>
+</svg>

@@ -50,7 +50,7 @@
 {
       id: 'pool-faq-1',
       title: '병원에서 온갖 검사를 다 받아도 정상이라는데, 왜 어지럽고 가슴이 답답할까요? 자율신경실조증 검사로 알 수 있나요?',
-      image: '/images/faq/faq_1_exam.svg',
+      image: '',
       summary: '구조적 파괴가 아닌 기능적 신경망 불균형을 찾는 HRV 심박변이도 및 뇌기능 정밀 검사의 원리와 필요성',
       content: `병원에서 위내시경, 심전도, 뇌 MRI, 혈액검사까지 모두 받았는데도 "아무 이상이 없으니 신경성입니다"라는 말만 듣고 답답해하시는 분들이 많습니다. 몸은 숨이 차고 어지러우며 가슴이 쿵쾅거리는데, 검사 기계에는 정상으로 나오는 이유는 무엇일까요?
 
@@ -69,7 +69,7 @@
     {
       id: 'pool-faq-2',
       title: '자율신경실조증과 공황장애의 차이점은 무엇인가요? 가슴 두근거림과 과호흡이 오면 공황인 줄 알았어요.',
-      image: '/images/faq/faq_2_panic.svg',
+      image: '',
       summary: '돌발적 급성 공포 발작과 24시간 잔잔하게 지속되는 만성 신체화 증상의 교감신경 감별 진단',
       content: `가슴이 갑자기 두근거리고 숨이 가빠지면 많은 분들이 "내가 공황장애에 걸린 것이 아닐까?" 하고 큰 불안감에 휩싸이게 됩니다. 실제로 자율신경실조증과 공황장애는 교감신경이 과도하게 흥분한다는 뿌리가 같아 증상이 상당 부분 겹치지만, 임상적인 양상과 뇌신경 반응 기전에는 명확한 차이가 존재합니다.
 
@@ -88,7 +88,7 @@
     {
       id: 'pool-faq-3',
       title: '손발이 얼음장처럼 차가운데 얼굴로는 열이 훅 올라옵니다. 상열하한도 자율신경계 이상증상인가요?',
-      image: '/images/faq/faq_3_thermal.svg',
+      image: '',
       summary: '상열하한(上熱下寒)의 자율신경 혈관 운동 조절 장애 메커니즘과 수승화강 정상화 처방',
       content: `"발은 너무 시려워서 양말을 두 켤레씩 신고 자는데, 얼굴과 머리로는 열이 훅 달아올라 창문을 열어야 해요." 이처럼 전신의 체온이 정반대로 나뉘는 **상열하한(上熱下寒)** 증상은 자율신경실조증 환자분들이 가장 빈번하게 호소하시는 대표적인 혈관 운동 조절 장애입니다.
 
@@ -107,7 +107,7 @@
     {
       id: 'pool-faq-4',
       title: '식사만 하면 소화가 안 되고 명치가 꽉 막힌 듯 답답합니다. 내시경은 깨끗한데 자율신경 문제일 수 있나요?',
-      image: '/images/faq/faq_4_vagus.svg',
+      image: '',
       summary: '뇌-장-신경 축(Gut-Brain Axis)과 제10뇌신경 미주신경 마비로 인한 신경성 기능성 소화불량',
       content: `소화제를 매일 달고 살고, 큰 병원에서 위내시경과 복부 CT를 찍어도 "위벽이 아주 깨끗하고 위염도 거의 없다"는 진단을 받으셨나요? 그럼에도 불구하고 식사만 하면 밥알이 명치에 돌처럼 얹힌 것 같고, 속이 더부룩하며 헛트림이 나오는 증상은 전형적인 **'뇌-장-신경 축(Gut-Brain Axis)의 자율신경 실조'**에 해당합니다.
 
@@ -126,7 +126,7 @@
     {
       id: 'pool-faq-5',
       title: '밤에 잠을 깊이 못 자고 자다 깨면 가슴이 심하게 뜁니다. 수면장애와 교감신경 과항진은 어떤 관계인가요?',
-      image: '/images/faq/faq_5_sleep.svg',
+      image: '',
       summary: '야간 교감신경 각성 상태와 수면 진입 장애, 서파 수면 유도 및 뇌간 망상체 안정화 기전',
       content: `낮에는 피로에 지쳐 쓰러질 것 같다가도, 밤 11시만 되어 침대에 누우면 뇌가 말똥말똥해지고 심장이 쿵쾅거려 새벽 3~4시까지 잠을 이루지 못하는 고통을 겪고 계신가요? 겨우 잠들어도 1~2시간마다 깜짝 놀라 깨고 가슴이 심하게 뛴다면, 이는 단순한 불면증이 아니라 **야간 교감신경의 과항진 상태** 때문입니다.
 
@@ -145,7 +145,7 @@
     {
       id: 'pool-faq-6',
       title: '기립성 어지럼증과 빈맥(POTS)으로 앉았다 일어설 때 핑 돌고 눈앞이 캄캄해집니다. 한방 치료로 좋아질 수 있나요?',
-      image: '/images/faq/faq_6_pots.svg',
+      image: '',
       summary: '체위성 기립빈맥 증후군(POTS)의 혈관 수축 자율신경 반사 지연과 뇌 혈류 강화 치료',
       content: `의자에 앉아 있거나 누워 있다가 일어설 때, 순간적으로 머리가 핑 돌면서 눈앞이 하얘지거나 캄캄해지고, 심장이 미친 듯이 쿵쾅거리는 증상을 겪고 계신가요? 이러한 증상을 **'체위성 기립 빈맥 증후군(POTS, Postural Orthostatic Tachycardia Syndrome)'** 또는 **'기립성 자율신경 조절 장애'**라고 부릅니다.
 
@@ -164,7 +164,7 @@
     {
       id: 'pool-faq-7',
       title: '만성 피로와 브레인포그(머리가 멍하고 집중이 안 됨)가 심합니다. 이것도 부교감신경 저하 때문인가요?',
-      image: '/images/faq/faq_7_brainfog.svg',
+      image: '',
       summary: '신경계 에너지 고갈과 부교감신경 저하, 뇌 림프 순환 및 브레인포그 회복 솔루션',
       content: `"주말 내내 하루 종일 누워 자도 피로가 전혀 풀리지 않아요.", "머릿속에 안개가 낀 것처럼 멍하고, 책이나 업무 내용을 읽어도 머리에 들어오지 않아요." 이처럼 맑지 않은 뇌 상태를 일컫는 **'브레인포그(Brain Fog)'**와 지독한 만성 피로는 자율신경계의 에너지 발전소가 고갈되었음을 알리는 명확한 신호입니다.
 
@@ -183,7 +183,7 @@
     {
       id: 'pool-faq-8',
       title: '신경안정제(자낙스, 리보트릴 등)를 수개월째 복용 중인데 끊을 수 있을까요? 한약과 병행 복용이 가능한가요?',
-      image: '/images/faq/faq_8_tapering.svg',
+      image: '',
       summary: '양약 갑작스러운 중단의 반동 현상 위험과 1~2시간 분리 복용 및 점진적 테이퍼링(감량) 플랜',
       content: `가슴 두근거림이나 불안증으로 신경정신과나 내과에서 알프라졸람(자낙스), 클로나제팜(리보트릴), 로라제팜(아티반) 같은 신경안정제(벤조디아제핀계)나 항우울제를 처방받아 복용 중이신 환자분들의 가장 큰 고민은 "이 약을 평생 먹어야 하나? 내성이 생기면 어쩌지?"라는 두려움입니다.
 
@@ -202,7 +202,7 @@
     {
       id: 'pool-faq-9',
       title: '목과 어깨가 돌처럼 굳고 뒤통수가 찌릿하면서 이명이 들립니다. 경추와 자율신경이 연결되어 있나요?',
-      image: '/images/faq/faq_9_cst.svg',
+      image: '',
       summary: '후두하근 긴장과 제10뇌신경(미주신경) 압박 메커니즘, 두개천골요법(CST)과 경추 추나 치료',
       content: `"목과 어깨가 항상 돌덩이처럼 굳어 있고, 뒤통수가 찌릿찌릿 쥐어짜듯 아프면서 귀에서 삐- 하는 이명 소리가 들려요." 자율신경실조증을 앓는 분들 중 80% 이상이 만성적인 경추 긴장과 후두부 통증, 어지럼증, 이명을 함께 호소하십니다. 척추의 구조와 신경계는 밀접하게 유기적으로 연결되어 있습니다.
 
@@ -221,7 +221,7 @@
     {
       id: 'pool-faq-10',
       title: '스트레스를 조금만 받아도 식은땀이 비 오듯 쏟아지고 손이 떨립니다. 과민한 신경계를 안정시키는 원리는 무엇인가요?',
-      image: '/images/faq/faq_10_sweat.svg',
+      image: '',
       summary: '투쟁-도피(Fight-or-Flight) 과민 반응 억제와 횡격막 자율신경 호흡법 및 한방 신경 안정 기전',
       content: `중요한 미팅에 들어가거나, 사람들 앞에서 말을 할 때, 혹은 일상에서 사소한 긴장 상황만 마주해도 손바닥과 이마에서 식은땀이 비 오듯 쏟아지고 손이 덜덜 떨려 찻잔을 들지 못하시는 분들이 계십니다. 심할 때는 숨이 가빠지는 과호흡 증상까지 나타나 일상생활과 대인관계에 큰 지장을 초래합니다.
 
@@ -240,7 +240,7 @@
     {
       id: 'pool-faq-11',
       title: '자율신경실조증 치료 기간은 보통 얼마나 걸리나요? 치료 중 호전과 악화가 반복되는데 왜 그런가요?',
-      image: '/images/faq/faq_11_period.svg',
+      image: '',
       summary: '치료 기간과 시소 반응(호전과 악화의 파동) 극복 과정 및 체계적인 항상성 완성 단계',
       content: `"한약을 먹고 2주 동안은 가슴도 안 뛰고 잠도 잘 자서 다 나은 줄 알았는데, 어제 잠을 좀 설쳤더니 다시 어지럽고 두근거려요. 치료가 잘못된 건가요?" 자율신경 치료를 시작하신 환자분들께서 가장 많이 불안해하시는 대목 중 하나입니다. 결론부터 말씀드리면, 이는 매우 정상적인 회복 과정인 **'시소 반응(Seesaw Phenomenon)'**입니다.
 
@@ -262,7 +262,7 @@
     {
       id: 'pool-faq-12',
       title: '자율신경실조증에 커피(카페인)나 고강도 운동이 독이 된다고 하던데, 일상 생활관리는 어떻게 해야 하나요?',
-      image: '/images/faq/faq_12_lifestyle.svg',
+      image: '',
       summary: '치료 효과를 2배로 극대화하는 자율신경 3대 필수 생활 수칙과 일상 케어 가이드',
       content: `자율신경계 치료는 한의원에서의 맞춤 한약과 침구 치료가 절반이라면, 환자분께서 일상에서 실천하시는 생활습관 관리가 나머지 절반을 완성합니다. 잘못된 사소한 습관 하나가 치료 효과를 반감시킬 수 있으므로, 다음의 핵심 수칙들을 꼼꼼히 확인하고 실천하시는 것이 권장됩니다.
 
@@ -284,7 +284,7 @@
     {
       id: 'pool-faq-13',
       title: '자율신경실조증 환자인데 왜 시야가 흐려지고 눈이 침침하며 건조할까요? 안과 검사는 정상입니다.',
-      image: '/images/faq/faq_13_vision.svg',
+      image: '',
       summary: '동공 괄약근과 모양체근의 자율신경 조절 장애, 안구 건조 및 시야 흐림의 한방 치료 원리',
       content: `스마트폰이나 책을 보지 않아도 눈이 뻑뻑하고 모래가 들어간 것처럼 따가우며, 사물이 겹쳐 보이거나 시야가 뿌옇게 흐려져 안과를 찾으시는 분들이 많습니다. 안과 정밀 검사상 각막염이나 녹내장, 백내장, 시신경 손상 등 아무런 기질적 병변이 없음에도 불구하고 눈이 몹시 피로하고 침침하다면 이는 **'안구 주변 자율신경망의 미세 조절 부조화'** 때문입니다.
 
@@ -303,7 +303,7 @@
     {
       id: 'pool-faq-14',
       title: '날씨가 흐리거나 비가 오면 가슴 두근거림과 어지럼증, 관절통이 심해집니다. 기상병과 자율신경의 관계는?',
-      image: '/images/faq/faq_14_weather.svg',
+      image: '',
       summary: '저기압·고습도 환경에서 내이 압력 수용체와 교감신경계의 과민 반응, 기상병 한방 처방',
       content: `"비가 오기 전날이면 어김없이 머리가 깨질 듯 아프고, 가슴이 쿵쾅거리며 몸이 물에 젖은 솜처럼 무거워져요." 일기예보보다 몸이 먼저 날씨 변화를 알아맞히는 분들이 계십니다. 이를 의학적으로 **'기상병(Weather Sensitivity / Meteoropathy)'**이라 부르며, 그 뿌리에는 외부 기압 변화에 유연하게 대처하지 못하는 자율신경계 조절 장애가 자리 잡고 있습니다.
 
@@ -322,7 +322,7 @@
     {
       id: 'pool-faq-15',
       title: '자율신경실조증 치료 중 술(알코올)이나 담배는 얼마나 위험한가요? 단 한 잔도 마시면 안 되나요?',
-      image: '/images/faq/faq_15_alcohol.svg',
+      image: '',
       summary: '알코올의 일시적 마취와 야간 반동성 교감신경 폭풍, 니코틴 혈관 수축으로 인한 자율신경 쇼크',
       content: `불안하고 가슴이 두근거릴 때 "맥주 한 캔 마시니 긴장이 풀리고 잠이 오더라"며 음주를 수면제 대신 삼으시는 분들이 계십니다. 결론부터 말씀드리면, **자율신경실조증 환자에게 술과 담배는 신경계 회복을 원점으로 되돌리는 가장 치명적인 독소**입니다.
 
@@ -341,7 +341,7 @@
     {
       id: 'pool-faq-16',
       title: '생리 전후(PMS)나 갱년기만 되면 자율신경실조증 증상이 폭발하듯 심해집니다. 호르몬과의 상관관계는?',
-      image: '/images/faq/faq_16_hormone.svg',
+      image: '',
       summary: '에스트로겐 급감과 뇌 시상하부 신경전달물질 교란, 여성 자율신경실조증 통합 치료 솔루션',
       content: `"평소에는 그럭저럭 견딜 만하다가도, 생리 시작 3~5일 전만 되면 가슴 두근거림과 불안증이 극에 달하고 불면증이 찾아와요.", "갱년기 안면홍조인 줄 알았는데 숨이 차고 어지러워서 외출을 못 하겠어요." 여성 자율신경실조증 환자분들의 대다수가 생리 주기 및 갱년기 폐경 전후로 급격한 증상 악화를 경험하십니다.
 
@@ -360,7 +360,7 @@
     {
       id: 'pool-faq-17',
       title: '자율신경실조증을 앓고 나서 살이 5~10kg 빠지거나 반대로 심하게 붓고 찝니다. 체중 변화도 신경 문제인가요?',
-      image: '/images/faq/faq_17_weight.svg',
+      image: '',
       summary: '교감신경 과항진의 극단적 이화작용(소모)과 부신 피로로 인한 수분 정체 기전',
       content: `"밥을 먹어도 살이 쑥쑥 빠져서 뼈만 남았어요.", "반대로 거의 먹지도 않는데 온몸이 퉁퉁 붓고 살이 쪄서 거울 보기가 무서워요." 자율신경실조증을 앓으시는 분들 중에는 체중이 급격히 줄어들거나, 반대로 비정상적으로 불어나는 대사 이상을 겪으시는 분들이 대단히 많습니다. 갑상선 검사나 당뇨 검사에서 정상임에도 이러한 체중 왜곡이 일어나는 이유는 무엇일까요?
 
@@ -379,7 +379,7 @@
     {
       id: 'pool-faq-18',
       title: '한약 복용이나 침 치료 후 몸이 나른하고 졸음이 쏟아집니다. 치료가 잘못된 건가요, 명현반응인가요?',
-      image: '/images/faq/faq_18_recovery.svg',
+      image: '',
       summary: '만성 과각성 교감신경 차단 후 부교감신경 이완 스위치가 켜지며 나타나는 생체 충전 회복 징후',
       content: `"한약을 먹고 침을 맞은 날부터 온몸에 힘이 쭉 빠지고 하루 종일 졸음이 쏟아져요. 치료가 저랑 안 맞는 건가요?" 자율신경 치료를 시작하신 환자분들께서 초기에 가장 많이 문의하시는 질문 중 하나입니다. 결론부터 말씀드리면, 이는 치료가 잘못된 것이 아니라 오랜 기간 비상근무 중이던 신경계가 마침내 긴장을 풀고 치유 모드로 들어섰음을 알리는 **'매우 긍정적인 부교감신경 반등 신호(Rebound Parasympathetic Activation)'**입니다.
 
@@ -399,7 +399,7 @@
       id: 'pool-faq-19',
       category: '이비인후/매핵기',
       title: '목에 뭔가 걸린 듯 답답하고 헛기침이 계속 나옵니다. 이비인후과 내시경은 정상인데 매핵기나 자율신경 이상인가요?',
-      image: '/images/faq/faq_19_globus.svg',
+      image: '',
       summary: '이비인후과 검사상 정상인 목 이물감·매핵기(梅核氣)와 자율신경 식도 괄약근 긴장 장애',
       content: `"목구멍에 솜뭉치나 매실 씨앗 같은 것이 걸려 있는 것 같아서 뱉으려 해도 나오지 않고 삼키려 해도 넘어가지 않아요. 이비인후과에서 후두 내시경을 보고 소화기내과에서 위내시경을 해도 식도에 아무 이상이 없다는데 숨쉬기까지 답답합니다."
 
@@ -421,7 +421,7 @@
       id: 'pool-faq-20',
       category: '수면/기상리듬',
       title: '아침에 눈을 뜨자마자 심장이 쿵쾅거리고 불안하며 머리가 무겁습니다. 아침 기상 시 유독 심해지는 이유는 무엇인가요?',
-      image: '/images/faq/faq_20_morning.svg',
+      image: '',
       summary: '기상 직후 코르티솔 각성 반응(CAR)의 오작동과 교감신경 급반등으로 인한 아침 두근거림 및 조기 불안',
       content: `"밤새 자고 일어났는데도 몸이 천근만근 무겁고, 눈을 뜨자마자 심장이 분당 100회 이상 미친 듯이 뛰기 시작해요. 머릿속에 안개 낀 것처럼 멍하고 정체 모를 공포와 불안이 밀려와 하루를 시작하기가 두렵습니다."
 
@@ -443,7 +443,7 @@
       id: 'pool-faq-21',
       category: '구강건조/침샘',
       title: '입안이 바짝 말라 혀가 타는 듯 아프고 물을 마셔도 갈증이 가시지 않습니다. 구강건조증도 자율신경과 연관이 있나요?',
-      image: '/images/faq/faq_21_drymouth.svg',
+      image: '',
       summary: '교감신경 과항진으로 인한 침샘 장액 분비 차단과 구강작열감 증후군의 신경학적 원인',
       content: `"하루 종일 물을 달고 사는데도 입안이 바짝바짝 마르고 혓바닥이 갈라지듯 쓰리고 아파요. 밤에는 입이 말라 잠에서 깨고 혀가 타는 듯한 작열감 때문에 음식을 먹기도 힘듭니다. 이비인후과와 치과에서는 쇼그렌 증후군은 아니라는데 왜 그럴까요?"
 
@@ -465,7 +465,7 @@
       id: 'pool-faq-22',
       category: '기립성/어지럼',
       title: '앉아 있거나 누워 있다가 일어설 때 눈앞이 캄캄해지고 핑 돕니다. 빈혈약으로 안 낫는데 자율신경 검사가 필요한가요?',
-      image: '/images/faq/faq_22_orthostatic.svg',
+      image: '',
       summary: '단순 혈액 부족(빈혈)과 압수용체 반사 실패(기립성 조절 장애)의 명확한 차이와 혈관 긴장도 회복',
       content: `"의자에서 일어나거나 아침에 침대에서 일어날 때 눈앞이 새하얘지거나 캄캄해지면서 휘청거립니다. 어지러워서 빈혈인 줄 알고 철분제를 몇 달째 사 먹었는데 피검사에서는 빈혈이 전혀 아니라고 해요."
 
@@ -487,7 +487,7 @@
       id: 'pool-faq-23',
       category: '감각과민/뇌기능',
       title: '작은 소리나 불빛, 스마트폰 화면에도 깜짝 놀라고 머리가 지끈거립니다. 감각 과민증도 자율신경 치료 대상인가요?',
-      image: '/images/faq/faq_23_sensory.svg',
+      image: '',
       summary: '시상(Thalamus)의 감각 필터링 기능 저하와 중추신경계 과각성으로 인한 감각 수용체 과민',
       content: `"식당에서 그릇 부딪히는 소리, 엘리베이터 안내음, 옆 사람의 작은 대화 소리에도 깜짝깜짝 놀라고 심장이 덜컥 내려앉아요. 스마트폰 화면이나 형광등 불빛만 봐도 눈이 시리고 편두통이 올라와 외출할 때는 선글라스와 귀마개를 챙깁니다."
 
@@ -509,7 +509,7 @@
       id: 'pool-faq-24',
       category: '배뇨/골반신경',
       title: '화장실을 다녀와도 소변이 남아있는 듯 찝찝하고 자주 마렵습니다. 비뇨기과에서는 이상 없다는데 신경성 방광인가요?',
-      image: '/images/faq/faq_24_bladder.svg',
+      image: '',
       summary: '골반 내장 자율신경총의 배뇨근 수축·괄약근 이완 조율 실패로 나타나는 과민성 신경성 방광',
       content: `"외출할 때 화장실부터 찾게 되고, 조금만 긴장하면 30분마다 소변이 마려워요. 소변을 보고 나와도 방광에 오줌이 남아있는 것 같아 찝찝하고 밤에도 3~4번씩 깨서 화장실을 갑니다. 비뇨기과에서 소변검사와 방광경을 다 했는데 균도 없고 염증도 전혀 없다고 해요."
 
@@ -531,7 +531,7 @@
       id: 'pool-faq-25',
       category: '복약안전/한약',
       title: '자율신경실조증 한약을 수개월간 장기 복용해도 간이나 신장에 무리가 없나요? 안전성 검증은 어떻게 이루어지나요?',
-      image: '/images/faq/faq_25_safety.svg',
+      image: '',
       summary: '식약처 GMP 인증 규격 의약품용 한약재 전수 검사와 장기 복용 환자의 간기능·신기능 추적 안전 데이터',
       content: `"신경 질환이라 치료 기간이 2~3개월 이상 걸린다는데, 한약을 오래 먹으면 간 수치가 올라가거나 신장이 나빠지지 않을까요? 기존에 먹고 있는 혈압약이나 위장약과 부딪히지는 않는지 걱정됩니다."
 
@@ -553,7 +553,7 @@
       id: 'pool-faq-26',
       category: '다한증/미각',
       title: '식사를 하거나 뜨거운 음식을 먹을 때마다 얼굴과 머리에서 땀이 비 오듯 쏟아집니다. 미각 다한증도 자율신경 이상인가요?',
-      image: '/images/faq/faq_26_gustatory.svg',
+      image: '',
       summary: '이개측두신경 및 교감-부교감 신경 전달 혼선으로 인한 미각성 다한증과 상체 발한 중추의 안정화',
       content: `"된장찌개나 따뜻한 밥만 한 숟가락 떠먹어도 이마와 콧등, 두피에서 땀이 비 오듯 쏟아져 손수건 없이는 밥을 못 먹어요. 매운 음식이 아닌데도 식사 자리만 가면 얼굴이 벌겋게 달아오르고 땀이 줄줄 흘러 남들과 외식하기가 너무 부끄럽습니다."
 
@@ -575,7 +575,7 @@
       id: 'pool-faq-27',
       category: '흉통/미세혈관',
       title: '가슴이 쥐어짜듯 아프고 조이는데 심장 검사는 깨끗해요. 신경성 흉통이나 자율신경 이상인가요?',
-      image: '/images/faq/faq_27_chestpain.svg',
+      image: '',
       summary: '대혈관 폐색이 없는 미세혈관 수축성 심장혈관 경련과 흉부 교감신경절 긴장 완화 한방 치료',
       content: `"가슴 한가운데가 짓눌리는 것 같고 쥐어짜듯 뻐근하게 아파서 응급실에 실려 갔습니다. 심근경색인 줄 알고 심장 초음파, 24시간 홀터 심전도, 심혈관 조영술까지 받았는데 의사 선생님은 큰 관상동맥이 아주 깨끗하다고 해요. 그런데도 통증은 계속되니 미칠 지경입니다."
 
@@ -597,7 +597,7 @@
       id: 'pool-faq-28',
       category: '근막/미세경련',
       title: '눈 밑과 입술 주변 근육이 파르르 떨려요. 마그네슘 먹어도 안 낫는데 자율신경 이상인가요?',
-      image: '/images/faq/faq_28_fasciculation.svg',
+      image: '',
       summary: '단순 전해질 결핍이 아닌 운동신경 말단 과흥분과 경추성 안면신경 주행 통로 압박의 한방 치료',
       content: `"몇 주 전부터 왼쪽 눈 밑이 파르르 떨리더니 이제는 입술 꼬리까지 씰룩거려요. 마그네슘 부족이라고 해서 영양제를 한 통 다 먹었는데도 전혀 멈추지 않습니다. 혹시 뇌졸중(중풍)이나 안면마비 전조 증상이 아닐까 너무 불안합니다."
 
@@ -619,7 +619,7 @@
       id: 'pool-faq-29',
       category: '수족냉증/레이노',
       title: '한여름에도 에어컨 바람을 쐬면 손가락 끝이 하얗게 질리고 시립니다. 레이노 증후군과 자율신경실조증은 무슨 관계인가요?',
-      image: '/images/faq/faq_29_raynaud.svg',
+      image: '',
       summary: '말초 세동맥의 비정상적 연축 반응과 알파-교감신경 수용체 과민 차단을 위한 온통경락 치료',
       content: `"날씨가 더운 여름철에도 사무실 에어컨 바람만 쐬면 손가락 끝이 시퍼렇게 질리고 얼음장처럼 차가워집니다. 찬물에 손을 넣으면 손가락이 하얗게 변했다가 파랗게 멍든 것처럼 바뀌고 찌릿찌릿 바늘로 쑤시는 통증이 와요. 레이노 증후군이라는데 안정 회복가 가능한가요?"
 
@@ -641,7 +641,7 @@
       id: 'pool-faq-30',
       category: '이명/뇌혈류',
       title: '자려고 누우면 귀에서 쿵쾅쿵쾅 심장 소리가 들려요. 이비인후과는 정상이라는데 자율신경 때문인가요?',
-      image: '/images/faq/faq_30_pulsatile.svg',
+      image: '',
       summary: '경정맥구 및 척추동맥의 혈류 속도 이상과 두개골 긴장에 따른 박동성 이명의 CST 치료 기전',
       content: `"조용한 방에 누워 베개에 귀를 대면 '쉭- 쉭-' 하거나 '쿵- 쿵-' 하고 심장 뛰는 소리가 귓속에서 그대로 울려 퍼집니다. 일반 이명처럼 삐- 소리가 아니라 맥박과 똑같이 뛰는 소리 때문에 신경이 곤두서서 잠을 잘 수가 없어요. 귀 검사에서는 아무 이상이 없다고 합니다."
 
@@ -1094,65 +1094,14 @@
   // 기준(1,000자 내외 답변, 썸네일, 6대 의료광고 원칙, 3대 링크)에 맞춰
   // 새로운 질의응답을 지속적으로 만들어 낼 수 있도록 신규 배치를 자동 공급합니다.
   // ──────────────────────────────────────────────────────────
-    // 100% Guaranteed Canonical SVG Images for FAQ (30 items)
-  var FAQ_CANONICAL_IMAGES = [
-    '/images/faq/faq_1_exam.svg',
-    '/images/faq/faq_2_panic.svg',
-    '/images/faq/faq_3_thermal.svg',
-    '/images/faq/faq_4_vagus.svg',
-    '/images/faq/faq_5_sleep.svg',
-    '/images/faq/faq_6_pots.svg',
-    '/images/faq/faq_7_brainfog.svg',
-    '/images/faq/faq_8_tapering.svg',
-    '/images/faq/faq_9_cst.svg',
-    '/images/faq/faq_10_sweat.svg',
-    '/images/faq/faq_11_period.svg',
-    '/images/faq/faq_12_lifestyle.svg',
-    '/images/faq/faq_13_vision.svg',
-    '/images/faq/faq_14_weather.svg',
-    '/images/faq/faq_15_alcohol.svg',
-    '/images/faq/faq_16_hormone.svg',
-    '/images/faq/faq_17_weight.svg',
-    '/images/faq/faq_18_recovery.svg',
-    '/images/faq/faq_19_globus.svg',
-    '/images/faq/faq_20_morning.svg',
-    '/images/faq/faq_21_drymouth.svg',
-    '/images/faq/faq_22_orthostatic.svg',
-    '/images/faq/faq_23_sensory.svg',
-    '/images/faq/faq_24_bladder.svg',
-    '/images/faq/faq_25_safety.svg',
-    '/images/faq/faq_26_gustatory.svg',
-    '/images/faq/faq_27_chestpain.svg',
-    '/images/faq/faq_28_fasciculation.svg',
-    '/images/faq/faq_29_raynaud.svg',
-    '/images/faq/faq_30_pulsatile.svg'
-  ];
+  // FAQ images disabled to prevent asset bloat (text-only FAQs)
+  var FAQ_CANONICAL_IMAGES = [];
   if (typeof window !== 'undefined') {
     window.FAQ_CANONICAL_IMAGES = FAQ_CANONICAL_IMAGES;
   }
 
-  function getSafeFaqImage(seed) {
-    if (typeof seed === 'number') {
-      return FAQ_CANONICAL_IMAGES[Math.abs(seed) % FAQ_CANONICAL_IMAGES.length];
-    }
-    if (typeof seed === 'string' && seed) {
-      if (FAQ_CANONICAL_IMAGES.indexOf(seed) !== -1) {
-        return seed;
-      }
-      var numMatch = seed.match(/faq_(d+)/i);
-      if (numMatch) {
-        var n = parseInt(numMatch[1], 10);
-        if (!isNaN(n) && n >= 1) {
-          return FAQ_CANONICAL_IMAGES[(n - 1) % FAQ_CANONICAL_IMAGES.length];
-        }
-      }
-      var hash = 0;
-      for (var i = 0; i < seed.length; i++) {
-        hash = (hash * 31 + seed.charCodeAt(i)) & 0x7FFFFFFF;
-      }
-      return FAQ_CANONICAL_IMAGES[hash % FAQ_CANONICAL_IMAGES.length];
-    }
-    return FAQ_CANONICAL_IMAGES[0];
+  function getSafeFaqImage() {
+    return '';
   }
   if (typeof window !== 'undefined') {
     window.getSafeFaqImage = getSafeFaqImage;
@@ -1173,8 +1122,8 @@
           if (Array.isArray(list)) {
             var changed = false;
             list.forEach(function(it) {
-              if (it && (!it.image || FAQ_CANONICAL_IMAGES.indexOf(it.image) === -1)) {
-                it.image = getSafeFaqImage(it.image || it.id || it.title);
+              if (it && it.image) {
+                it.image = '';
                 changed = true;
               }
             });
@@ -1192,11 +1141,9 @@
         if (Array.isArray(commList)) {
           var cChanged = false;
           commList.forEach(function(it) {
-            if (it && it.boardType === 'faq') {
-              if (!it.image || FAQ_CANONICAL_IMAGES.indexOf(it.image) === -1) {
-                it.image = getSafeFaqImage(it.image || it.id || it.title);
-                cChanged = true;
-              }
+            if (it && it.boardType === 'faq' && it.image) {
+              it.image = '';
+              cChanged = true;
             }
           });
           if (cChanged) {
@@ -1687,7 +1634,7 @@
         date: dateStr,
         views: Math.floor(Math.random() * 80) + 140,
         title: faqTitle,
-        image: poolItem.image,
+        image: '',
         content: faqContent,
         isCustom: true,
         isManualCustom: true,

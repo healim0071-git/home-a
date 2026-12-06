@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091c2e"/>
+      <stop offset="55%" stop-color="#0e3447"/>
+      <stop offset="100%" stop-color="#1b5c6e"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="76%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#60d5e6" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#60d5e6" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg2)"/>
+  <rect width="800" height="450" fill="url(#glow2)"/>
+  <rect x="24" y="24" width="752" height="402" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <!-- Subtle grid dots -->
+  <g fill="#a5e8f0" fill-opacity="0.16">
+    <circle cx="520" cy="64" r="2"/><circle cx="544" cy="64" r="2"/><circle cx="568" cy="64" r="2"/>
+    <circle cx="520" cy="88" r="2"/><circle cx="544" cy="88" r="2"/><circle cx="568" cy="88" r="2"/>
+  </g>
+
+  <!-- Top Pill Badge -->
+  <rect x="52" y="54" width="256" height="30" rx="15" fill="#17556b" fill-opacity="0.82" stroke="#7dd3fc" stroke-opacity="0.38"/>
+  <text x="180" y="74" text-anchor="middle" fill="#e0f2fe" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">HEALIM AUTONOMIC COLUMN · 02</text>
+
+  <!-- Main Headline -->
+  <text x="52" y="156" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8">검사상 이상 없는 다양한 증상,</text>
+  <text x="52" y="202" fill="#7dd3fc" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="31" font-weight="800" letter-spacing="-0.8">자율신경 조절력 회복 가이드</text>
+
+  <!-- Subtext -->
+  <text x="52" y="248" fill="#cfe6f2" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="17" font-weight="500">HRV 정밀 검사와 체질별 1:1 맞춤 한방 솔루션</text>
+
+  <!-- Right Emblem: HRV Pulse & Autonomic Rhythm -->
+  <g transform="translate(636, 206)">
+    <circle cx="0" cy="0" r="80" fill="#092133" fill-opacity="0.78" stroke="#7dd3fc" stroke-opacity="0.34" stroke-width="2"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#7dd3fc" stroke-opacity="0.16" stroke-width="1.5"/>
+    <!-- HRV Waveform -->
+    <path d="M-50 4 L-26 4 L-16 -24 L-4 28 L10 -34 L22 14 L32 4 L50 4" fill="none" stroke="#7dd3fc" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-44 26 Q0 12 44 26" fill="none" stroke="#fde68a" stroke-width="2" stroke-linecap="round" stroke-opacity="0.8"/>
+    <circle cx="10" cy="-34" r="4" fill="#fde68a"/>
+    <circle cx="-16" cy="-24" r="3.5" fill="#7dd3fc"/>
+  </g>
+
+  <!-- Footer Bar -->
+  <line x1="52" y1="362" x2="748" y2="362" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="52" y="395" fill="#e0f2fe" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="14" font-weight="700">해아림한의원 자율신경 클리닉</text>
+  <rect x="612" y="376" width="136" height="28" rx="14" fill="#17556b" stroke="#7dd3fc" stroke-opacity="0.45"/>
+  <text x="680" y="395" text-anchor="middle" fill="#ffffff" font-family="Pretendard, 'Malgun Gothic', sans-serif" font-size="12.5" font-weight="700">신경 균형 칼럼</text>
+</svg>
