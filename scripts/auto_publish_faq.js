@@ -106,6 +106,23 @@ if (faqComplianceViolations === 0) {
   console.log(`✅ All ${autoFaqContentPool.length} FAQs 100% strictly comply with all 6 medical compliance principles.`);
 } else {
   console.error(`\n❌ Found ${faqComplianceViolations} compliance violations in FAQ pool!`);
+  process.exitCode = 1;
+}
+
+// FAQ 이미지 미첨부(텍스트 전용) 정책 검증
+console.log('\n--- Checking FAQ Image-Free (Text-Only) Policy ---');
+let faqImgViolations = 0;
+autoFaqContentPool.forEach((item, idx) => {
+  if (item.image && String(item.image).trim() !== '') {
+    console.error(`[LEGACY IMAGE FOUND] FAQ #${idx + 1} should not carry an image: ${item.image}`);
+    faqImgViolations++;
+  }
+});
+if (faqImgViolations === 0) {
+  console.log(`✅ All ${autoFaqContentPool.length} FAQs follow image-free (text-only) policy! (0 violations)`);
+} else {
+  console.error(`❌ Found ${faqImgViolations} image policy violations in FAQ pool!`);
+  process.exitCode = 1;
 }
 
 /**

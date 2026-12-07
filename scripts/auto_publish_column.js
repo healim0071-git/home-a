@@ -193,28 +193,34 @@ if (colComplianceViolations === 0) {
 }
 
 console.log('====================================================');
-console.log('  4. 치료칼럼 이미지(16:9 메디컬 벡터 일러스트) 무결성 검증');
+console.log('  4. 치료칼럼 이미지 미첨부 정책 및 공용 고정 썸네일 3종 무결성 검증');
 console.log('====================================================');
 let imgViolations = 0;
 const staticDir = path.join(__dirname, '../static');
 
 columnsPool.forEach((item, idx) => {
-  if (!item.image) {
-    console.error(`[IMAGE MISSING] Column #${idx + 1} has no image defined!`);
+  if (item.image && String(item.image).trim() !== '') {
+    console.error(`[LEGACY IMAGE FOUND] Column #${idx + 1} should not carry a per-post image: ${item.image}`);
     imgViolations++;
-  } else {
-    const localImgPath = path.join(staticDir, item.image.replace(/^\//, ''));
-    if (!fs.existsSync(localImgPath)) {
-      console.error(`[IMAGE NOT FOUND ON DISK] Column #${idx + 1}: ${item.image}`);
-      imgViolations++;
-    }
+  }
+});
+
+[
+  'images/columns/autonomic_thumb_1.svg',
+  'images/columns/autonomic_thumb_2.svg',
+  'images/columns/autonomic_thumb_3.svg'
+].forEach(rel => {
+  const localImgPath = path.join(staticDir, rel);
+  if (!fs.existsSync(localImgPath)) {
+    console.error(`[FIXED THUMB MISSING] ${rel}`);
+    imgViolations++;
   }
 });
 
 if (imgViolations === 0) {
-  console.log(`✅ All ${columnsPool.length} Columns have valid 16:9 illustration images that 100% exist on disk! (0 missing)\n`);
+  console.log(`✅ All ${columnsPool.length} Columns follow image-free policy and all 3 fixed autonomic thumbnails exist on disk! (0 violations)\n`);
 } else {
-  console.error(`❌ Found ${imgViolations} image violations in Column pool!\n`);
+  console.error(`❌ Found ${imgViolations} image policy violations in Column pool!\n`);
   process.exitCode = 1;
 }
 
