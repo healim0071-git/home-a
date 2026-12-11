@@ -1756,6 +1756,57 @@
     if (typeof document !== 'undefined') {
       var modal = document.getElementById('customColumnModalBackdrop');
       if (modal) {
+        if (!modal.dataset.hydrated) {
+          modal.innerHTML =
+            '<div class="healim-modal-dialog" style="max-width: 740px; width: 95%; max-height: 92vh; display: flex; flex-direction: column;">' +
+              '<div class="healim-modal-header" style="padding-bottom: 0.85rem; border-bottom: 1px solid #e2e8ea; display: flex; align-items: center; justify-content: space-between;">' +
+                '<div class="flex items-center gap-2">' +
+                  '<span class="px-2 py-0.5 text-xs font-bold bg-[#1c6e78] text-white rounded">치료칼럼</span>' +
+                  '<h3 class="text-base font-bold text-[#0d3a42] m-0">✍️ 제목설정 맞춤 치료칼럼 즉시발행</h3>' +
+                '</div>' +
+                '<button type="button" class="btn-modal-close text-xl text-gray-500 hover:text-gray-800 cursor-pointer p-1" onclick="closeCustomTitleColumnModal()">&times;</button>' +
+              '</div>' +
+              '<div style="overflow-y: auto; padding: 1rem 0; flex: 1;">' +
+                '<div class="p-3 bg-[#f0f7f8] border border-[#badfe3] rounded-lg text-xs text-[#0d3a42] leading-relaxed mb-4">' +
+                  '💡 <strong>발행 안내</strong>: 발행하고자 하는 칼럼의 제목을 입력하고 <strong>[제목작성 즉시발행]</strong> 버튼을 누르면 맞춤 본문이 생성됩니다. 수정 후 하단의 <strong>[확인 (포스팅)]</strong>을 누르면 즉시 발행됩니다.' +
+                '</div>' +
+                '<div class="mb-3">' +
+                  '<label for="customColTitleInput" class="block text-xs font-bold text-[#0d3a42] mb-1.5 flex items-center justify-between">' +
+                    '<span>칼럼 제목 <span class="text-rose-500">*</span></span>' +
+                    '<span class="text-[11px] text-gray-500 font-normal">예: 식후 두근거림과 만성 어지럼증을 겪던 30대 자율신경실조증 사례</span>' +
+                  '</label>' +
+                  '<input type="text" id="customColTitleInput" class="w-full px-3.5 py-2.5 text-sm border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] focus:ring-1 focus:ring-[#1c6e78] bg-white font-semibold text-[#222222]" placeholder="발행할 칼럼의 제목을 구체적으로 입력하세요.." />' +
+                '</div>' +
+                '<div class="mb-4">' +
+                  '<button type="button" id="btnGenerateCustomColContent" onclick="generateCustomColumnContentByTitle()" class="w-full py-2.5 px-4 bg-gradient-to-r from-[#1c6e78] to-[#0d3a42] hover:from-[#0d3a42] hover:to-[#1c6e78] text-white text-sm font-bold rounded-lg shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer">' +
+                    '<span>⚡ 제목작성 즉시발행 (제목 맞춤형 본문 생성)</span>' +
+                  '</button>' +
+                '</div>' +
+                '<div class="mb-3">' +
+                  '<label for="customColSummaryInput" class="block text-xs font-bold text-[#0d3a42] mb-1">핵심 요약 (목록 노출용)</label>' +
+                  '<input type="text" id="customColSummaryInput" class="w-full px-3 py-2 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-white text-[#444444]" placeholder="본문 생성 시 자동 추출되며 필요시 직접 수정할 수 있습니다." />' +
+                '</div>' +
+                '<div class="mb-3">' +
+                  '<label for="customColContentInput" class="block text-xs font-bold text-[#0d3a42] mb-1 flex items-center justify-between">' +
+                    '<span>칼럼 본문 내용 (자유롭게 검토 및 수정 가능) <span class="text-rose-500">*</span></span>' +
+                    '<span id="customColCharCount" class="text-[11px] text-gray-500 font-normal">0자</span>' +
+                  '</label>' +
+                  '<textarea id="customColContentInput" rows="13" class="w-full px-3.5 py-2.5 text-xs border border-[#badfe3] rounded-lg focus:outline-none focus:border-[#1c6e78] bg-[#fbfdfd] leading-relaxed text-[#333333] font-sans" oninput="var cc = document.getElementById(\'customColCharCount\'); if (cc) cc.textContent = this.value.length + \'자\';" placeholder="상단에 제목을 입력한 후 [제목작성 즉시발행] 버튼을 누르면 이곳에 맞춤 칼럼 본문이 생성됩니다.."></textarea>' +
+                '</div>' +
+                '<input type="hidden" id="customColImageInput" value="" />' +
+              '</div>' +
+              '<div class="modal-footer pt-3 border-t border-[#edf2f4] flex items-center justify-between">' +
+                '<span class="text-xs text-gray-500">작성자: <strong>해아림한의원</strong> | 카테고리: <strong>칼럼</strong></span>' +
+                '<div class="flex items-center gap-2">' +
+                  '<button type="button" onclick="closeCustomTitleColumnModal()" class="px-4 py-2 text-xs font-medium text-[#666666] bg-gray-100 hover:bg-gray-200 rounded-lg transition-colors cursor-pointer">취소</button>' +
+                  '<button type="button" id="btnConfirmPublishCustomColumn" onclick="publishCustomColumnPost()" class="px-5 py-2 text-xs font-bold text-white bg-[#0d3a42] hover:bg-[#1c6e78] rounded-lg shadow-sm transition-all flex items-center gap-1.5 cursor-pointer">' +
+                    '<span>✅ 확인 (치료칼럼에 즉시 포스팅)</span>' +
+                  '</button>' +
+                '</div>' +
+              '</div>' +
+            '</div>';
+          modal.dataset.hydrated = '1';
+        }
         modal.classList.add('is-open');
         var titleInput = document.getElementById('customColTitleInput');
         if (titleInput) {

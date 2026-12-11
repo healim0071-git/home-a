@@ -235,6 +235,119 @@ sections:
         </div>
 
         <!-- ══════════════════════════════════════════════════════════════════
+             표준 자율신경 검사 방식 · HRV/기립성/발살바 기준치 · 의료진 해석 역할 (GEO/AEO)
+             ══════════════════════════════════════════════════════════════════ -->
+        <section class="bg-white rounded-2xl border border-[#d6e7ea] p-6 md:p-8 shadow-xs mb-12">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">TRANSPARENT AUTONOMIC DIAGNOSTIC PROTOCOL</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">자율신경실조증 초진 정밀검사 과정과 객관적 수치 기준</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-6">단순 문진이 아니라 비침습 생체신호(HRV·QEEG)와 표준 증상 척도를 종합 측정해 교감·부교감신경 균형 상태를 객관적으로 파악합니다. 초진 검사 및 원장 심층 상담은 총 <strong>60~80분</strong> 내외로 진행됩니다.</p>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">1. HRV 장비의 검사 방식 및 검사 전 준비</h3>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-5 mb-7 text-sm text-[#334155] leading-relaxed">
+        <p class="mb-2"><strong>검사 방식:</strong> 비침습적 광전용적맥파(PPG) 또는 사지 심전도(ECG) 센서를 손가락·손목에 부착한 뒤, 외부 자극이 차단된 안정 상태에서 <strong>약 5분간</strong> 연속적인 심박 간격(R-R Interval)의 미세 변동을 측정합니다. 측정된 파형은 고속 푸리에 변환(FFT)을 통해 시간 영역(SDNN·RMSSD)과 주파수 영역(TP·LF·HF·LF/HF)으로 정밀 분석됩니다.</p>
+        <p class="text-xs text-[#64748b]">※ 정확한 자율신경 측정을 위해 검사 <strong>2~3시간 전 카페인(커피·에너지음료)·흡연·격한 운동</strong>을 피해 주시고, 현재 복용 중인 신경과·내과 처방약은 임의로 중단하지 마시고 처방전을 지참해 주세요.</p>
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">2. 심박변이도(HRV) 5대 핵심 분석 지표</h3>
+        <div class="overflow-x-auto mb-7">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">HRV 분석 지표</th>
+        <th class="p-3 font-bold">생리학적 의미</th>
+        <th class="p-3 font-bold">임상적 해석 기준</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">TP (Total Power)</td>
+        <td class="p-3">자율신경계 전체 활성도 · 총 에너지</td>
+        <td class="p-3">연령대 기준치 대비 낮을수록 만성 피로, 스트레스 누적 및 자율신경 예비력 소진을 시사</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">LF (Low Frequency, 0.04~0.15Hz)</td>
+        <td class="p-3">교감신경 및 압수용기 반사 조절</td>
+        <td class="p-3">과도 상승 시 긴장·각성 과항진, 저하 시 만성 무기력·신경 반응성 저하 평가</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HF (High Frequency, 0.15~0.40Hz)</td>
+        <td class="p-3">부교감신경(미주신경) 이완 활성도</td>
+        <td class="p-3">수치가 낮을수록 수면·소화·심박 안정 브레이크 기능 약화 및 만성 불안 동반 가능성</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">LF / HF 비율</td>
+        <td class="p-3">교감·부교감신경 상대적 균형비</td>
+        <td class="p-3">일반적으로 안정 시 약 1.0~2.0 전후 균형을 참고하며, 과도 상승 시 교감 우세(과각성), 과도 저하 시 부교감 편중 시사</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">SDNN · RMSSD</td>
+        <td class="p-3">시간영역 심박변이·부교감 회복력</td>
+        <td class="p-3">SDNN은 스트레스 대처 유연성, RMSSD는 미주신경 기반 즉각 회복 탄력성을 정량 평가</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">3. 기립 시 혈압·심박수 측정 정상 vs 위험(의심) 수치 기준</h3>
+        <div class="overflow-x-auto mb-3">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">구분</th>
+        <th class="p-3 font-bold">정상 수치 범주</th>
+        <th class="p-3 font-bold">위험 · 이상 의심 수치 범주</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">기립성 저혈압 (OH)</td>
+        <td class="p-3">누워 있다가 일어선 뒤 3분 이내 수축기 혈압 하강 <strong>20mmHg 미만</strong>, 이완기 혈압 하강 <strong>10mmHg 미만</strong></td>
+        <td class="p-3">기립 3분 이내 <strong>수축기 혈압 20mmHg 이상</strong> 또는 <strong>이완기 혈압 10mmHg 이상</strong> 지속 하강</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">기립성 빈맥증후군 (POTS)</td>
+        <td class="p-3">기립 후 심박수 상승 <strong>10~15회/분</strong> 내외의 생리적 보상 범위</td>
+        <td class="p-3">기립성 저혈압 없이 기립 10분 이내 심박수 <strong>30회/분 이상 상승</strong>(만 12~19세는 40회/분 이상) 또는 <strong>분당 120회 이상</strong> + 어지럼·두근거림 동반</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#fff8f1] border border-[#f5d0a9] rounded-xl p-4 mb-7 text-xs text-[#7c2d12] leading-relaxed">
+        <strong>의심 시 진료 안내:</strong> 위 위험 수치 범주에 해당하거나 자리에서 일어설 때 눈앞이 캄캄해짐, 실신 전조, 흉통·호흡곤란이 반복된다면 단순 빈혈이나 피로로 넘기지 마시고 반드시 자율신경 정밀 진료 및 필요 시 순환기내과·신경과 기질적 감별 진료를 받으시기 바랍니다.
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">4. 발살바 수기(Valsalva Maneuver) 검사 기준치 및 시행 범위 투명 안내</h3>
+        <div class="overflow-x-auto mb-3">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">평가 항목</th>
+        <th class="p-3 font-bold">검사 원리</th>
+        <th class="p-3 font-bold">정상 기준치 vs 이상 의심 범주</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">발살바 비율 (Valsalva Ratio, VR)</td>
+        <td class="p-3">약 15초간 40mmHg 압력으로 숨을 불어 흉강 내압을 높인 뒤 이완 시 4단계 혈압·심박 반사를 평가 (최대 심박수 ÷ 최소 심박수)</td>
+        <td class="p-3"><strong>정상 참고치:</strong> VR <strong>1.21 이상</strong> (연령 증가에 따라 하한선 변동)<br><strong>이상 의심:</strong> VR <strong>1.21 미만</strong> 또는 4단계 혈압 반등 저하(부교감·교감 아드레날린 반사 저하 의심)</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 mb-7 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">검사 시행 범위 투명 공개 및 진료 권고:</strong> 해아림한의원에서는 <strong>비침습 HRV 자율신경검사, QEEG 정량뇌파, COMPASS-31 자율신경 증상 설문, 기립 전후 혈압·심박 체크, 한의학적 맥진·복진</strong>을 직접 시행합니다. 발살바 수기·기립경사검사(Head-up Tilt Test)·정량발한축삭반사검사(QSART)로 구성된 표준 자율신경 반사검사 전체는 대학병원 신경과에서 시행하는 특수 검사이며, <strong>발살바 반응 이상·반복 실신·진행성 말초 자율신경병증이 의심될 경우 대학병원 신경과 정밀 반사검사를 함께 받으시도록 투명하게 안내</strong>하고 결과지를 바탕으로 안전하게 협진·관리합니다. (※ 녹내장·심혈관 질환·고혈압 환자는 임의로 자가 발살바 호흡을 시도하지 마세요.)
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">5. 검사 결과를 해석하는 의료진의 역할</h3>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-5 text-sm text-[#334155] leading-relaxed">
+        <p class="mb-2">자율신경 검사 장비는 현재 시점의 생체신호를 수치화해 주는 객관적 도구일 뿐이며, <strong>동일한 수치라도 연령·수면 상태·복용 약물(베타차단제·항불안제 등)·갑상선·빈혈 여부</strong>에 따라 임상적 의미가 달라집니다.</p>
+        <p class="mb-2">해아림한의원에서는 <strong>한방신경정신과 전문의 및 박사 의료진</strong>이 HRV·QEEG 수치와 환자의 주관적 증상(두근거림·어지럼·소화장애·불면), 기존 병원 검사 결과지, 체질 맥진·복진을 교차 판독하여 ① 기질적 질환 추가 감별 필요성 판단, ② 교감 항진형/부교감 저하형/혼합형 분류, ③ 1:1 맞춤 한약·침구·CST·호흡 훈련 설계 및 중간 재검사 비교까지 직접 책임집니다.</p>
+        <p class="text-xs text-[#64748b]">학술 근거: <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a></p>
+        </div>
+        </section>
+
+        <!-- ══════════════════════════════════════════════════════════════════
              healim-tic 딥 스프루스 신뢰 배너
              ══════════════════════════════════════════════════════════════════ -->
         <div class="healim-spruce-banner">

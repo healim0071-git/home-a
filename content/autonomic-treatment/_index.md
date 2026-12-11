@@ -226,7 +226,7 @@ sections:
         <h3 class="text-base md:text-lg font-bold text-[#0d3a42]">치료의 목표는 '증상이 없는 하루'에서 끝나지 않습니다</h3>
         </div>
         <p class="text-xs md:text-sm text-[#555555] leading-relaxed mb-3">
-        증상이 일시적으로 줄어들었다고 해서 완치가 아닙니다. 핵심은 <strong>스트레스나 피로, 생활환경의 변화가 다시 찾아왔을 때 몸이 쉽게 무너지지 않고 스스로 안정으로 복귀하는 회복력</strong>을 갖추는 것입니다.
+        증상이 일시적으로 줄어들었다고 해서 곧바로 장기 안정에 도달하는 것은 아닙니다. 핵심은 <strong>스트레스나 피로, 생활환경의 변화가 다시 찾아왔을 때 몸이 쉽게 무너지지 않고 스스로 안정으로 복귀하는 회복력</strong>을 갖추는 것입니다.
         </p>
         <div class="bg-white p-3.5 rounded-lg border border-[#e2e8ea]">
         <div class="text-xs md:text-sm font-bold text-[#1c6e78] mb-2.5 flex items-center gap-1.5">
@@ -451,6 +451,54 @@ sections:
         </div>
         </div>
         </div>
+
+        <!-- 4-B. 치료 경과 객관화 5대 추적 지표표 (의료광고법 준수 · GEO/AEO) -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-12">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE AUTONOMIC PROGRESS TRACKING</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">자율신경 회복 경과를 객관적 수치로 확인하는 5대 추적 지표</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 컨디션 체감에만 의존하지 않고, 초진·중간 재검사·안정기 단계마다 5가지 객관 지표를 비교해 자율신경 회복 추이를 투명하게 점검합니다.</p>
+        <div class="overflow-x-auto mb-4">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#124852] text-white">
+        <tr>
+        <th class="p-3 font-bold">추적 지표</th>
+        <th class="p-3 font-bold">측정 방법</th>
+        <th class="p-3 font-bold">경과 점검 및 임상 목표</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">① COMPASS-31 자율신경 증상 점수</td>
+        <td class="p-3">초진 및 4~6주 간격 6개 영역 설문 재평가</td>
+        <td class="p-3">기립성·혈관운동·분비운동·위장관·방광·동공운동 등 계통별 증상 부담도 감소 추이 확인</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">② HRV 심박변이도 재검사 수치</td>
+        <td class="p-3">TP · LF/HF · HF · SDNN · RMSSD 재측정</td>
+        <td class="p-3">교감신경 과각성 완화 및 부교감(미주신경) 회복 탄력성의 생체신호 변화 비교</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">③ 기립 시 심박 · 어지럼 반응</td>
+        <td class="p-3">기립 전후 혈압·심박 변동 및 체감 기록</td>
+        <td class="p-3">기립 시 갑작스러운 맥박 상승·눈앞 캄캄함·피로 붕괴 빈도의 완화 여부 추적</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">④ 수면 · 소화 · 체온 동반 증상</td>
+        <td class="p-3">입면 시간·새벽 각성·식후 불편·발한 일지</td>
+        <td class="p-3">야간 부교감 전환(숙면), 미주신경 위장 운동, 상열하한·식은땀 기복의 안정화 확인</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">⑤ 기존 복용 약물 병행 · 협진 관리</td>
+        <td class="p-3">신경과·내과 처방전 확인 및 시차 복용 지도</td>
+        <td class="p-3">임의 중단 금지 원칙 하에 자율신경 예비력을 먼저 보강하고 필요 시 주치의와 단계적 조절 협의</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 text-xs text-[#475569] leading-relaxed">
+        <strong class="text-[#0d3a42]">학술 근거 및 개인차 고지:</strong> 해아림한의원 의료진 저서·논문 — <a href="https://product.kyobobook.co.kr/detail/S000212414668" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">『걱정마 공황장애 자율신경실조증』</a> · <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a> | ※ 모든 치료 경과와 회복 속도는 개인의 체질, 유병 기간, 동반 질환 및 생활환경에 따라 차이가 있을 수 있습니다.
+        </div>
+        </section>
 
         <!-- 마무리 메시지 배너 -->
         <div class="p-4 rounded-xl bg-[#edf6f7] border border-[#b8dde2] flex items-center gap-3">

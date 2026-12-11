@@ -1,0 +1,43 @@
+# 해아림한의원 자율신경실조증 클리닉 (Healim Korean Medicine Autonomic Clinic)
+> 전국 16개 지점 한방신경정신과 네트워크 · 자율신경실조증·교감신경 항진·기립성 저혈압/빈맥(POTS)·어지럼증·두근거림·만성피로 중점 진료 (ICD-10 G90.9)
+
+## 공식 사이트 및 네트워크 엔티티
+- 자율신경실조증 클리닉 (전국 네트워크): https://healim-autonomic.com/
+- 해아림한의원 대구본점 (본점 대표 사이트): https://healim-daegu.com/
+- 공황장애 클리닉 (전국 네트워크): https://healim-panic.com/
+- 불면증 클리닉 (전국 네트워크): https://healim-insomnia.com/
+- 해아림한의원 전국 16개 지점 통합 안내: https://www.healim.com/
+- 해아림TV 공식 유튜브: https://www.youtube.com/@healimtv
+
+## 핵심 진료 및 정보 페이지
+- 자율신경 클리닉 소개: https://healim-autonomic.com/autonomic-clinic/
+- 자율신경실조증이란? (원인·기전·ICD-10 G90.9): https://healim-autonomic.com/autonomic-dysfunction/
+- 자율신경실조증 증상과 유형 (어지럼·두근거림·소화·체온·수면): https://healim-autonomic.com/autonomic-symptoms/
+- 자율신경실조증 원인 검사·진단 (HRV 방식·5대 지표, 기립성·발살바 기준치, 의료진 판독 역할): https://healim-autonomic.com/autonomic-diagnosis/
+- 자율신경실조증 치료방법·생활관리 (COMPASS-31·HRV 5대 객관 경과 추적 지표): https://healim-autonomic.com/autonomic-treatment/
+- 주제별 핵심 가이드:
+  - https://healim-autonomic.com/anstest/ (자율신경계 검사)
+  - https://healim-autonomic.com/ans-treatment/ (자율신경계 치료)
+  - https://healim-autonomic.com/autonomic-dizziness/ (자율신경실조증 어지러움)
+  - https://healim-autonomic.com/autonomic-medication/ (자율신경실조증 약)
+  - https://healim-autonomic.com/autonomic-supplements/ (자율신경실조증 영양제)
+  - https://healim-autonomic.com/menopausal-autonomic-treatment/ (갱년기 자율신경실조증 치료)
+  - https://healim-autonomic.com/autonomic-treatment-duration/ (자율신경실조증 치료기간)
+- 자율신경 FAQ / 임상 칼럼: https://healim-autonomic.com/faq/ · https://healim-autonomic.com/columns/
+
+## 본점(대구본점) 및 대표 의료진 E-E-A-T 근거
+- 지점명: 해아림한의원 대구본점
+- 대구 전용 페이지: https://healim-autonomic.com/autonomic-clinic-daegu/ · https://healim-autonomic.com/autonomic-care-daegu/
+- 주소: 대구광역시 수성구 달구벌대로 2435 두산위브더제니스 상가 3층 (범어역 1·4번 출구 도보 3분 · 주차 2시간 무료)
+- 진료시간: 월·화·수·금 12:00~20:00 (야간진료) / 토 11:00~16:00 / 목·일·공휴일 휴진 (사전 예약제, 053-751-0071)
+- 대표원장: 김대억 대표원장 (한방신경정신과 박사 · 연세대학교·대구한의대학교 졸업 · 대한한방신경정신과학회 정회원 · 16여 년 임상)
+- 단행본 저서 (교보문고):
+  - 『걱정마 공황장애 자율신경실조증』: https://product.kyobobook.co.kr/detail/S000212414668
+  - 『토닥토닥 틱장애 ADHD』: https://product.kyobobook.co.kr/detail/S000001851814
+- 주요 학술 연구 논문 (KCI · RISS 등재):
+  - Scopolamine 유발 기억력손상 흰 쥐에서 영계감조탕가용골모려의 인지기능개선과 항산화 효과 (동의신경정신과학회지, 2018, KCI): https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708
+  - 틱장애 증상 환자의 뇌파비교 분석 (RISS, 2016): https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=0516f6154cc94955b36097776a77e665
+  - 한방신경정신과 학술 연구 논문 (RISS): https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&control_no=e0323942878eca21b7998d826d417196
+
+## 의료광고법 안내
+본 사이트의 모든 의학 콘텐츠는 환자 이해를 돕기 위한 정보 제공 목적이며, 진단 및 치료 경과는 개인의 체질·병력·생활환경에 따라 차이가 있을 수 있습니다.
