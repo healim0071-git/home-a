@@ -56,7 +56,7 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <div id="tab-pane-faq" class="tab-pane-content">
         <div id="faq" class="scroll-mt-28"></div>
-        <!-- Control Bar with Auto-Publishing Status (healim0071 Admin Only) -->
+        
         <div class="board-control-bar" style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 0.75rem;">
         <div id="autoFaqStatusBadge" class="flex items-center gap-2 text-xs text-[#0d3a42] bg-[#f0f7f8] border border-[#badfe3] px-3.5 py-2 rounded-lg" style="display: none;"></div>
         <div class="board-actions" style="margin-left: auto;">
@@ -405,177 +405,9 @@ sections:
         <a href="#branches" class="btn-healim" style="padding: 0.85rem 2.25rem; font-size: 1.05rem;">가까운 16개 지점 찾기 &gt;</a>
         </div>
 
-        <!-- ══════════════════════════════════════════════════════════════
-        UNIVERSAL WRITE MODAL (healim-tic 1:1 Spec)
-        ══════════════════════════════════════════════════════════════ -->
-        <div class="healim-modal-backdrop" id="writeModalBackdrop">
-        <div class="healim-modal-dialog healim-write-dialog">
-        <!-- Top Bar: Left < (Back), Center Dynamic Title, Right 작성 Submit Button -->
-        <div class="healim-write-header">
-        <button type="button" class="healim-write-back-btn" onclick="closeWriteModal()" title="뒤로가기">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-        <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
-        </button>
-        <h3 class="healim-write-title" id="writeModalTitle">FAQ</h3>
-        <button type="submit" form="writePostForm" class="healim-write-submit-btn">작성</button>
-        </div>
+        
+        <div class="healim-modal-backdrop" id="writeModalBackdrop"></div>
 
-        <form id="writePostForm" onsubmit="handlePostSubmit(event)" class="healim-write-form">
-        <input type="hidden" id="postBoardType" value="faq" />
-        <input type="hidden" id="postEditId" value="" />
-
-        <!-- Category Pills Row (Hidden for all boards) -->
-        <div id="categoryFormGroup" class="healim-write-cat-row" style="display: none;">
-        <span class="cat-label">분류:</span>
-        <div id="categoryPillsWrapper" class="cat-pills-wrapper">
-        <!-- Dynamically populated pills -->
-        </div>
-        <input type="hidden" id="postCategory" value="" />
-        </div>
-
-        <!-- Row 1: Split 2 columns: 작성자 이름 | 비밀번호 -->
-        <div class="healim-write-row-split">
-        <div class="healim-write-col">
-        <input type="text" id="postAuthor" value="해아림한의원" placeholder="해아림한의원" required />
-        </div>
-        <div class="healim-write-col">
-        <input type="password" id="postPassword" placeholder="비밀번호" oninput="checkAdminPassword(this.value)" />
-        </div>
-        </div>
-
-        <!-- Row 2: Full-width 제목 -->
-        <div class="healim-write-row-title">
-        <input type="text" id="postTitle" placeholder="제목" required />
-        </div>
-
-        <!-- Youtube Video URL (Only for Youtube board) -->
-        <div id="youtubeUrlGroup" class="healim-write-youtube-group" style="display: none;">
-        <label for="postYoutubeUrl">유튜브 영상 URL 또는 영상 ID</label>
-        <input type="text" id="postYoutubeUrl" class="modal-input" placeholder="예: https://www.youtube.com/watch?v=51rIQ1T5dIU" />
-        </div>
-
-        <!-- Row 3: Left [대표 이미지 설정] & Chip | Right [🔒] Secret Post Toggle -->
-        <div id="imageUploadGroup" class="healim-write-row-meta">
-        <div class="healim-write-meta-left">
-        <input type="file" id="postImageInput" accept="image/*" style="display: none;" onchange="handleImageSelect(event)" />
-        <input type="file" id="postInlineImageInput" accept="image/*" multiple style="display: none;" onchange="handleInlineImageSelect(event)" />
-        <button type="button" class="btn-set-featured-img" onclick="document.getElementById('postImageInput').click()" title="대표 이미지 파일 첨부">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
-        <circle cx="8.5" cy="8.5" r="1.5"></circle>
-        <polyline points="21 15 16 10 5 21"></polyline>
-        </svg>
-        <span>대표 이미지 설정</span>
-        </button>
-        <div id="selectedImageChip" class="selected-img-chip" style="display: none;">
-        <span id="selectedImageName">선택된 사진 없음</span>
-        <button type="button" id="btnRemoveImage" onclick="removeSelectedImage()" title="삭제">&times;</button>
-        </div>
-        </div>
-        <div id="secretFormGroup" class="healim-write-meta-right">
-        <input type="checkbox" id="postIsSecret" style="display: none;" onchange="updateSecretLockState()" />
-        <button type="button" id="btnToggleSecret" onclick="toggleSecretPost()" title="비밀글 설정 (클릭하여 켜기/끄기)">
-        <svg id="secretLockIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-        <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-        </svg>
-        </button>
-        </div>
-        </div>
-
-        <!-- Attached Representative Image Preview Container -->
-        <div id="imagePreviewContainer" style="display: none; padding: 10px 20px; background: #f8fafb; border-bottom: 1px solid #edf2f4;">
-        <div class="healim-preview-card">
-        <img id="imagePreview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==" alt="대표 이미지 미리보기" decoding="async" />
-        <button type="button" class="btn-remove-preview" onclick="removeSelectedImage()" title="사진 제거">&times;</button>
-        <span class="preview-badge">대표 이미지</span>
-        </div>
-        </div>
-
-        <!-- Row 4: healim-tic Rich Text Editor Icon Toolbar -->
-        <div class="healim-toolbar-row">
-        <button type="button" class="healim-tool-btn" title="본문 사진 첨부 (커서 위치에 삽입)" onmousedown="event.preventDefault()" onclick="triggerInlineImageUpload()">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="영상 링크" onmousedown="event.preventDefault()" onclick="insertEditorFormat('video')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="링크 삽입" onmousedown="event.preventDefault()" onclick="insertEditorFormat('link')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="자료/문서 서식" onmousedown="event.preventDefault()" onclick="insertEditorFormat('doc')">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-        </button>
-        <span class="healim-tool-sep">|</span>
-        <button type="button" class="healim-tool-btn" title="글자 크기 / 제목" onmousedown="event.preventDefault()" onclick="insertEditorFormat('heading')">
-        <span style="display:inline-flex;align-items:center;gap:1px;font-size:13px;font-weight:700;font-family:sans-serif;">T<span style="font-size:10px;">T</span><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="굵게 (Bold)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('bold')">
-        <strong style="font-size: 13.5px; font-weight: 800;">B</strong>
-        </button>
-        <button type="button" class="healim-tool-btn" title="기울임 (Italic)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('italic')">
-        <em style="font-size: 13.5px; font-family: serif; font-weight: bold;">I</em>
-        </button>
-        <button type="button" class="healim-tool-btn" title="밑줄 (Underline)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('underline')">
-        <u style="font-size: 13.5px; font-weight: 600;">U</u>
-        </button>
-        <button type="button" class="healim-tool-btn" title="취소선 (Strike)" onmousedown="event.preventDefault()" onclick="insertEditorFormat('strike')">
-        <s style="font-size: 13.5px; font-weight: 600;">S</s>
-        </button>
-        <button type="button" class="healim-tool-btn" title="가운데 정렬" onmousedown="event.preventDefault()" onclick="insertEditorFormat('align')">
-        <span style="display:inline-flex;align-items:center;gap:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="21" y1="6" x2="3" y2="6"/><line x1="17" y1="12" x2="7" y2="12"/><line x1="19" y1="18" x2="5" y2="18"/></svg><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="글자색" onmousedown="event.preventDefault()" onclick="insertEditorFormat('color')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="서식 지우기" onmousedown="event.preventDefault()" onclick="insertEditorFormat('clear')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2l4 4"/><path d="M14.5 5.5l4 4"/><path d="M2.5 17.5l9.5-9.5 4 4-9.5 9.5H2.5v-4z"/></svg>
-        </button>
-        <span class="healim-tool-sep">|</span>
-        <button type="button" class="healim-tool-btn" title="인용구" onmousedown="event.preventDefault()" onclick="insertEditorFormat('quote')">
-        <span style="font-size: 15px; font-weight: bold; line-height: 1;">❝</span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="구분선" onmousedown="event.preventDefault()" onclick="insertEditorFormat('hr')">
-        <span style="font-size: 14px; font-weight: bold; line-height: 1;">―</span>
-        </button>
-        <button type="button" class="healim-tool-btn" title="글머리 기호 목록" onmousedown="event.preventDefault()" onclick="insertEditorFormat('ul')">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="9" y1="6" x2="20" y2="6"/><line x1="9" y1="12" x2="20" y2="12"/><line x1="9" y1="18" x2="20" y2="18"/><circle cx="4" cy="6" r="2" fill="currentColor"/><circle cx="4" cy="12" r="2" fill="currentColor"/><circle cx="4" cy="18" r="2" fill="currentColor"/></svg>
-        </button>
-        <button type="button" class="healim-tool-btn" title="번호 목록" onmousedown="event.preventDefault()" onclick="insertEditorFormat('ol')">
-        <span style="display:inline-flex;align-items:center;gap:1px;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="10" y1="6" x2="21" y2="6"/><line x1="10" y1="12" x2="21" y2="12"/><line x1="10" y1="18" x2="21" y2="18"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg><svg width="7" height="7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" style="margin-left:1px;"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-        </button>
-        </div>
-
-        <!-- Row 5: Content Area with Rich Visual WYSIWYG Editor -->
-        <div class="healim-write-row-content">
-        <div id="postContentEditor" class="healim-content-editor" contenteditable="true" data-placeholder="내용을 입력해주세요. (사진 아이콘 클릭 또는 사진 복사 붙여넣기(Ctrl+V)로 본문에 사진을 넣을 수 있습니다)"></div>
-        <textarea id="postContent" style="display: none !important;" tabindex="-1" aria-hidden="true" disabled></textarea>
-        </div>
-
-        <!-- Admin-only Custom Date & Views Override (healim0071 / Super Admin) -->
-        <div id="adminCustomOptionsGroup" class="healim-admin-override-box" style="display: none;">
-        <div class="override-title">
-        <span>👑 최고관리자 권한: 작성일자 및 조회수 임의 지정</span>
-        </div>
-        <div class="override-inputs">
-        <div>
-        <label for="postCustomDate">작성일자 지정 (선택)</label>
-        <input type="text" id="postCustomDate" class="modal-input" placeholder="예: 2026.08.15 (미입력시 오늘)" />
-        </div>
-        <div>
-        <label for="postCustomViews">초기 조회수 설정 (선택)</label>
-        <input type="number" id="postCustomViews" class="modal-input" placeholder="예: 1250 (미입력시 1)" />
-        </div>
-        </div>
-        </div>
-        </form>
-        </div>
-        </div>
-
-        <!-- ══════════════════════════════════════════════════════════════
-        UNIVERSAL DETAIL VIEW MODAL
-        ══════════════════════════════════════════════════════════════ -->
         <div class="healim-modal-backdrop" id="customColumnModalBackdrop" style="z-index: 100050;"></div>
 
         <div class="healim-modal-backdrop" id="detailModalBackdrop">
@@ -605,10 +437,7 @@ sections:
         내용이 여기에 표시됩니다.
         </div>
         <div class="modal-footer" style="display: flex; justify-content: space-between; align-items: center;">
-        <div class="flex items-center gap-2">
-        <button type="button" id="btnDetailModalEdit" style="display:none; background:#1c6e78; color:white; padding:8px 14px; border-radius:6px; font-size:12px; font-weight:600; border:none; cursor:pointer;" onclick="handleEditCurrentPost()">✏️ 수정</button>
-        <button type="button" id="btnDetailModalDelete" style="display:none; background:#dc2626; color:white; padding:8px 14px; border-radius:6px; font-size:12px; font-weight:600; border:none; cursor:pointer;" onclick="handleDeleteCurrentPost()">🗑️ 최고관리자 권한 삭제</button>
-        </div>
+        <div id="detailModalAdminBtns" class="flex items-center gap-2"></div>
         <div>
         <button type="button" class="btn-modal-cancel" onclick="closeDetailModal()">닫기</button>
         </div>
@@ -623,5 +452,6 @@ sections:
         <script src="/js/auto_column_engine.js?v=20261206_noimg" defer></script>
         <script src="/js/auto_review_engine.js?v=20261206_noimg" defer></script>
         <script src="/js/healim_cloud_db.js?v=20261206_noimg" defer></script>
+        <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
         <script src="/js/healim_community_engine.js?v=20261206_noimg" defer></script>
 ---
