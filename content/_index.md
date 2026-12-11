@@ -120,7 +120,7 @@ sections:
           <div class="healim-grid-2">
             <div class="healim-card white-bg">
               <div class="healim-card-title">자율신경 조절 한약</div>
-              <div class="healim-card-sub">과항진된 교감신경 안정 및 부교감 강화</div>
+              <div class="healim-card-sub">체질 변증 기반 심신 긴장 완화 및 회복 탄력성 지원</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">생기능 자기조절훈련 (HRV/Neurofeedback)</div>
@@ -128,11 +128,11 @@ sections:
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">CST 두개천골요법</div>
-              <div class="healim-card-sub">두개골 미세 리듬 정상화 &amp; 뇌척수액 순환</div>
+              <div class="healim-card-sub">두경부·후두하근 근막 이완 및 심신 긴장 완화 보조</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">경추추나 및 경락 이완</div>
-              <div class="healim-card-sub">상부 경추 교정 및 뇌간 신경 압박 완화</div>
+              <div class="healim-card-sub">상부 경추·목·어깨 근골격 긴장 및 자세 불균형 완화</div>
             </div>
             <div class="healim-card white-bg">
               <div class="healim-card-title">전침·약침 요법</div>

@@ -69,9 +69,9 @@ sections:
         <div class="bg-white p-5 rounded-xl border border-[#badfe3] shadow-xs hover:border-[#1c6e78] transition-colors">
           <h3 class="font-bold text-[#0d3a42] text-base mb-2 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
-            <span>자율신경 균형도 평가 (HRV LF/HF)</span>
+            <span>HRV 심박변이도 보조 평가</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">HRV 검사를 통해 저주파(LF: 교감신경 반영)와 고주파(HF: 부교감신경 반영)의 비율을 수치화하여 객관적 균형 상태를 진단합니다.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">안정 상태에서 측정한 RMSSD·HF(부교감 이완 탄력성)와 Total Power를 임상 문진과 함께 보조 해석하며, 2026 국제 가이드라인에 따라 LF/HF 비율만으로 교감·부교감 균형을 단정하지 않습니다.</p>
         </div>
           </div>
 

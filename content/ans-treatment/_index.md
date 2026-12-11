@@ -1,8 +1,8 @@
 ---
-title: "자율신경계 치료 원리·4축 통합 프로그램·생활 관리 | 해아림한의원"
+title: "자율신경계 증상군별 4축 회복 원리 및 일상 관리 가이드 | 해아림한의원"
 seo:
-  title: "자율신경계 치료 원리·4축 통합 프로그램·생활 관리 | 해아림한의원"
-description: "두근거림·어지럼·소화불량·불면을 따로 떼어 억제하지 않고 시상하부-뇌간-미주신경 조절 축을 되살리는 해아림한의원 자율신경계 치료 4축 프로그램을 안내합니다."
+  title: "자율신경계 증상군별 4축 회복 원리 및 일상 관리 가이드 | 해아림한의원"
+description: "두근거림·어지럼·소화불량·불면 등 흩어진 자율신경 증상을 체질 한약·침구·두경부 근막 이완·호흡 생활 관리의 4축 원리로 이해하고 일상에서 실천하는 회복 가이드입니다."
 keywords: ["자율신경계 치료","자율신경실조증 치료방법","교감신경 안정 치료","부교감신경 활성화 치료","자율신경 한방치료","해아림한의원"]
 canonical: "https://healim-autonomic.com/ans-treatment/"
 type: landing
@@ -11,7 +11,7 @@ sections:
     content:
       title: ""
       text: |
-        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"해아림한의원 자율신경클리닉","item":"https://healim-autonomic.com/"},{"@type":"ListItem","position":2,"name":"자율신경계 치료","item":"https://healim-autonomic.com/ans-treatment/"}]},{"@type":"MedicalWebPage","@id":"https://healim-autonomic.com/ans-treatment/#webpage","url":"https://healim-autonomic.com/ans-treatment/","name":"자율신경계 치료 원리·4축 통합 프로그램·생활 관리 | 해아림한의원","description":"두근거림·어지럼·소화불량·불면을 따로 떼어 억제하지 않고 시상하부-뇌간-미주신경 조절 축을 되살리는 해아림한의원 자율신경계 치료 4축 프로그램을 안내합니다.","inLanguage":"ko-KR","about":{"@type":"MedicalCondition","name":"자율신경계 기능 회복 통합 치료"},"author":{"@type":"Organization","name":"해아림한의원 한방신경정신과 원장단","url":"https://healim-autonomic.com/autonomic-clinic/"},"reviewedBy":{"@type":"Person","name":"김대억 대표원장","jobTitle":"한방신경정신과 전문의 · 한의학 박사","affiliation":{"@type":"MedicalClinic","name":"해아림한의원"}},"publisher":{"@type":"Organization","name":"해아림한의원 자율신경클리닉","url":"https://healim-autonomic.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"증상이 5~6가지나 겹쳐 있는데 한 번에 다 치료할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"심계항진, 어지럼, 소화불량, 불면, 식은땀은 각기 다른 병이 아니라 하나의 자율신경 조절 축에서 파생된 증상들입니다. 가장 고통스러운 주 증상부터 우선 진정시키되, 전신 조절 균형을 함께 다루므로 연관 증상들이 순차적으로 같이 완화됩니다."}},{"@type":"Question","name":"침 치료가 무섭거나 아플까 봐 걱정되는데 괜찮을까요?","acceptedAnswer":{"@type":"Answer","text":"자율신경이 예민한 환자에게는 자극이 강하면 오히려 긴장할 수 있으므로 매우 가는 일회용 멸균 호침으로 부드럽게 시술합니다. 시술 중 편안하게 잠들 정도로 이완되는 분들이 많습니다."}},{"@type":"Question","name":"타 병원에서 처방받은 약을 먹으면서 자율신경계 한방 치료를 시작해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"네, 복용 중인 약품을 확인해 상호작용 없이 안전하게 병행하며, 자율신경 안정이 확인되면 처방 주치의와 상의해 단계적으로 조절해 나갑니다."}},{"@type":"Question","name":"치료 비용과 건강보험 적용 여부는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"침구·부항·온열 물리요법 등 기본 한방 시술과 일부 추나요법·첩약 건강보험 시범사업 해당 항목은 기준에 따라 건강보험 또는 실손보험(약관 확인 필요) 적용이 가능하며, 초진 상담 시 투명하게 안내해 드립니다."}}]}]}</script>
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"해아림한의원 자율신경클리닉","item":"https://healim-autonomic.com/"},{"@type":"ListItem","position":2,"name":"자율신경계 치료","item":"https://healim-autonomic.com/ans-treatment/"}]},{"@type":"MedicalWebPage","@id":"https://healim-autonomic.com/ans-treatment/#webpage","url":"https://healim-autonomic.com/ans-treatment/","name":"자율신경계 증상군별 4축 회복 원리 및 일상 관리 가이드 | 해아림한의원","description":"두근거림·어지럼·소화불량·불면 등 흩어진 자율신경 증상을 체질 한약·침구·두경부 근막 이완·호흡 생활 관리의 4축 원리로 이해하고 일상에서 실천하는 회복 가이드입니다.","inLanguage":"ko-KR","about":{"@type":"MedicalCondition","name":"자율신경계 기능 회복 통합 치료"},"author":{"@type":"Organization","name":"해아림한의원 한방신경정신과 원장단","url":"https://healim-autonomic.com/autonomic-clinic/"},"reviewedBy":{"@type":"Person","name":"김대억 대표원장","jobTitle":"한방신경정신과 전문의 · 한의학 박사","affiliation":{"@type":"MedicalClinic","name":"해아림한의원"}},"publisher":{"@type":"Organization","name":"해아림한의원 자율신경클리닉","url":"https://healim-autonomic.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"증상이 5~6가지나 겹쳐 있는데 한 번에 다 치료할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"심계항진, 어지럼, 소화불량, 불면, 식은땀은 각기 다른 병이 아니라 하나의 자율신경 조절 축에서 파생된 증상들입니다. 가장 고통스러운 주 증상부터 우선 진정시키되, 전신 조절 균형을 함께 다루므로 연관 증상들이 순차적으로 같이 완화됩니다."}},{"@type":"Question","name":"침 치료가 무섭거나 아플까 봐 걱정되는데 괜찮을까요?","acceptedAnswer":{"@type":"Answer","text":"자율신경이 예민한 환자에게는 자극이 강하면 오히려 긴장할 수 있으므로 매우 가는 일회용 멸균 호침으로 부드럽게 시술합니다. 시술 중 편안하게 잠들 정도로 이완되는 분들이 많습니다."}},{"@type":"Question","name":"타 병원에서 처방받은 약을 먹으면서 자율신경계 한방 치료를 시작해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"복용 중인 약물 성분과 간·신장 대사 및 상호작용 가능성을 의료진이 먼저 검토한 뒤 복용 간격을 조율해 신중히 병행하며, 기존 양약은 임의로 중단하지 않고 처방 주치의와 상의해 단계적으로 조절합니다."}},{"@type":"Question","name":"치료 비용과 건강보험 적용 여부는 어떻게 되나요?","acceptedAnswer":{"@type":"Answer","text":"침구·부항·온열 물리요법 등 기본 한방 시술과 일부 추나요법·첩약 건강보험 시범사업 해당 항목은 기준에 따라 건강보험 또는 실손보험(약관 확인 필요) 적용이 가능하며, 초진 상담 시 투명하게 안내해 드립니다."}}]}]}</script>
         <nav aria-label="breadcrumb" class="text-xs text-[#64748b] mb-4 flex items-center gap-1.5">
         <a href="/" class="hover:text-[#1c6e78] font-medium">홈</a>
         <span>&gt;</span>
@@ -23,7 +23,7 @@ sections:
         <p class="text-[#444444] text-base md:text-lg leading-relaxed max-w-4xl mb-5">두근거리면 심장약, 속이 막히면 소화제, 잠이 안 오면 수면제를 따로 챙겨 먹어도 한쪽이 가라앉으면 다른 쪽 증상이 고개를 드는 악순환을 겪곤 합니다. 자율신경계 치료는 말단 장기의 증상만 덮는 것이 아니라 전신을 지휘하는 조절 중추의 항상성을 되살리는 과정입니다.</p>
         <div class="bg-[#edf7f8] border-l-4 border-[#1c6e78] rounded-r-xl p-5 shadow-2xs">
         <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1.5">자율신경계 치료 핵심 요약</div>
-        <p class="text-sm md:text-base text-[#0d3a42] font-medium leading-relaxed">자율신경계 치료의 목표는 과열된 교감신경의 흥분을 진정시키고 저하된 부교감(미주)신경의 회복 탄력성을 높여, 심박·혈압·체온·소화·수면이 스스로 균형을 잡도록 돕는 것입니다. 해아림한의원은 ① 체질 맞춤 한약, ② 자율신경 침구·약침, ③ 경추·두개천골(CST) 이완, ④ 호흡·수면 리듬 교정의 4축 통합 치료로 전신 증상을 체계적으로 관리합니다.</p>
+        <p class="text-sm md:text-base text-[#0d3a42] font-medium leading-relaxed">자율신경 증상 관리는 심박·혈압·체온·소화·수면이 과도하게 흔들리지 않도록 신체 과긴장을 완화하고 회복 탄력성을 돕는 과정입니다. 이 페이지에서는 ① 체질 맞춤 한약, ② 자율신경 침구·약침, ③ 두경부·경추 근막 이완 보조 수기, ④ 호흡·수면 리듬 교정의 4축 회복 원리와 일상 실천법을 정리하며, 실제 바이오피드백 시행 단계·한약 안전성 평가 절차·치료법별 근거와 한계는 <a href="/autonomic-treatment/" class="underline font-bold text-[#1c6e78]">자율신경실조증 맞춤 치료·안전성 안내 페이지</a>에서 상세히 확인하실 수 있습니다.</p>
         </div>
         </div>
         <section class="mb-12">
@@ -76,7 +76,7 @@ sections:
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">3축 · 경추·두개천골 이완</td>
         <td class="p-3.5">상부 경추(C1~C2)·후두하근·흉곽 이완 수기 및 추나 요법</td>
-        <td class="p-3.5">미주신경 주행 압박 해소 및 뇌척수액·뇌혈류 흐름 원활화</td>
+        <td class="p-3.5">후두하근·상부 경추 근막 긴장 완화를 통한 두경부 불편감 및 심신 이완 보조</td>
         <td class="p-3.5">거북목 동반 어지럼, 이명, 브레인포그, 턱관절 긴장</td>
         </tr>
         <tr>
@@ -128,7 +128,7 @@ sections:
         <span class="flex items-start gap-2"><span class="text-[#1c6e78] font-extrabold shrink-0">Q.</span><span>타 병원에서 처방받은 약을 먹으면서 자율신경계 한방 치료를 시작해도 되나요?</span></span>
         <span class="text-[#1c6e78] text-sm shrink-0">▾</span>
         </summary>
-        <p class="mt-3 pt-3 border-t border-[#eef5f6] text-sm text-[#444444] leading-relaxed">네, 복용 중인 약품을 확인해 상호작용 없이 안전하게 병행하며, 자율신경 안정이 확인되면 처방 주치의와 상의해 단계적으로 조절해 나갑니다.</p>
+        <p class="mt-3 pt-3 border-t border-[#eef5f6] text-sm text-[#444444] leading-relaxed">복용 중인 약물 성분과 간·신장 대사 및 상호작용 가능성을 의료진이 먼저 검토한 뒤 복용 간격을 조율해 신중히 병행하며, 기존 양약은 임의로 중단하지 않고 처방 주치의와 상의해 단계적으로 조절합니다.</p>
         </details>
         <details class="bg-white rounded-xl border border-[#d6e7ea] p-4 shadow-2xs">
         <summary class="font-bold text-[#0d3a42] cursor-pointer list-none flex items-center justify-between gap-3">

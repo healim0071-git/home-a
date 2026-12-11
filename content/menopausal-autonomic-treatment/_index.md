@@ -64,7 +64,7 @@ sections:
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">신음허·상열하한형</td>
         <td class="p-3.5">얼굴·목 화끈거림, 야간 도한(식은땀), 입 마름, 손발 시림, 입면 지연</td>
-        <td class="p-3.5">교감신경 우세(LF/HF 상승), 수면 분절 뚜렷</td>
+        <td class="p-3.5">RMSSD·HF 저하 경향, 야간 열감·수면 분절 뚜렷</td>
         <td class="p-3.5">고갈된 음혈·진액 보충 및 상부 허열 진정 한약 + 족부·경추 순환 침구</td>
         </tr>
         <tr>

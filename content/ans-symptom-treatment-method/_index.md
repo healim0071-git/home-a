@@ -63,7 +63,7 @@ sections:
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
             <span>2. 자율신경 조절 중추 균형기</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">뉴로피드백 및 CST 치료를 병행하여 시상하부-뇌간의 항상성 피드백 회로를 복원하고 척추 신경 압박 해소.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">바이오피드백 훈련과 두경부 근막 이완 보조 수기요법(CST·경추추나)을 병행해 긴장된 신체 반응을 낮추고 자율 조절력 회복을 돕습니다.</p>
         </div>
 
         <div class="bg-white p-5 rounded-xl border border-[#badfe3] shadow-xs hover:border-[#1c6e78] transition-colors">

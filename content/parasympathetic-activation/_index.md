@@ -53,25 +53,25 @@ sections:
         <div class="bg-white p-5 rounded-xl border border-[#badfe3] shadow-xs hover:border-[#1c6e78] transition-colors">
           <h3 class="font-bold text-[#0d3a42] text-base mb-2 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
-            <span>부교감신경 강화 1:1 맞춤 한약</span>
+            <span>체질 맞춤 이완·회복 1:1 한약</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">심포(心包)와 간(肝)의 음혈(陰血)을 보충하고 기혈 순환을 촉진하여 자연스럽게 미주신경의 활성화를 유도하는 처방.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">개인의 체질과 변증 소견(음허·기혈허약·심열 등)에 맞춰 신체 과긴장을 완화하고 자율신경 회복 탄력성을 돕도록 설계하는 맞춤 처방입니다.</p>
         </div>
 
         <div class="bg-white p-5 rounded-xl border border-[#badfe3] shadow-xs hover:border-[#1c6e78] transition-colors">
           <h3 class="font-bold text-[#0d3a42] text-base mb-2 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
-            <span>미주신경 자극 및 CST(두개천골요법)</span>
+            <span>두경부·경추 근막 이완 보조 수기요법 (CST)</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">두개골 저부와 경추 부위의 긴장을 완화하여 뇌간에서 뻗어 나오는 미주신경의 압박을 해소하고 신체 이완 반응을 촉진합니다.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">후두하근과 목·어깨 부위의 만성 근골격 긴장을 부드럽게 풀어 긴장성 두통과 신체 과각성 완화를 돕는 보조 수기 요법입니다.</p>
         </div>
 
         <div class="bg-white p-5 rounded-xl border border-[#badfe3] shadow-xs hover:border-[#1c6e78] transition-colors">
           <h3 class="font-bold text-[#0d3a42] text-base mb-2 flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
-            <span>과학적 횡격막 호흡 및 바이오피드백</span>
+            <span>호흡 동조 바이오피드백 훈련</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">날숨을 길게 쉬는 복식호흡 훈련을 통해 심박수를 낮추고 심박변이도(HRV)의 고주파(HF) 파워를 직접 상승시킵니다.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">날숨을 천천히 길게 내쉬는 느린 복식호흡(분당 약 5~6회)을 반복 훈련해 심박 안정과 자율신경 이완 반응 회복을 돕습니다.</p>
         </div>
           </div>
 

@@ -63,7 +63,7 @@ sections:
         <tbody class="divide-y divide-[#e2eef0] text-[#333333]">
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">교감신경 과항진형</td>
-        <td class="p-3.5">LF 상승, LF/HF 비율 과도 상승</td>
+        <td class="p-3.5">RMSSD·HF 저하, 안정 시 심박 상승 경향 (문진 종합 해석)</td>
         <td class="p-3.5">가슴 두근거림, 얼굴 열감, 입면 지연, 예민함, 식은땀</td>
         <td class="p-3.5">과열된 심열·교감 진정, 카페인 차단, 느린 날숨 호흡</td>
         </tr>

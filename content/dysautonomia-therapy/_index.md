@@ -71,7 +71,7 @@ sections:
             <span class="w-2 h-2 rounded-full bg-[#1c6e78]"></span>
             <span>두개천골요법(CST) 및 자율신경 약침</span>
           </h3>
-          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">후두하근과 상부 경추의 긴장을 풀어 미주신경과 뇌척수액 순환을 원활히 하고 자율신경 반응점을 조율합니다.</p>
+          <p class="text-xs sm:text-sm text-[#555555] leading-relaxed">후두하근과 상부 경추 주변의 만성 근막 긴장을 부드럽게 풀어 두경부 이완을 돕고 침구·약침으로 심신 안정을 지원합니다.</p>
         </div>
           </div>
 

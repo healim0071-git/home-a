@@ -1,8 +1,8 @@
 ---
-title: "자율신경계 검사 종류·HRV 지표 해석·검사 전 주의사항 | 해아림한의원"
+title: "자율신경계 검사 종류 비교·준비 수칙·HRV 지표 읽는 법 | 해아림한의원"
 seo:
-  title: "자율신경계 검사 종류·HRV 지표 해석·검사 전 주의사항 | 해아림한의원"
-description: "내과·심장 검사가 정상인데 전신 증상이 계속될 때 필요한 자율신경계 검사(HRV 심박변이도, 뇌기능 스트레스, 기립 반응)의 원리와 결과 수치 해석법, 검사 전 준비사항을 안내합니다."
+  title: "자율신경계 검사 종류 비교·준비 수칙·HRV 지표 읽는 법 | 해아림한의원"
+description: "대학병원 표준 자율신경 반사검사(기립경사·발살바·QSART)와 한의원 보조 기능평가(HRV·QEEG)의 차이, 2026 국제 기준 기반 HRV 지표 읽는 법 및 검사 전 준비 수칙을 안내합니다."
 keywords: ["자율신경계 검사","자율신경검사","HRV 심박변이도 검사","자율신경계 검사 항목","자율신경실조증 진단","해아림한의원"]
 canonical: "https://healim-autonomic.com/anstest/"
 type: landing
@@ -11,7 +11,7 @@ sections:
     content:
       title: ""
       text: |
-        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"해아림한의원 자율신경클리닉","item":"https://healim-autonomic.com/"},{"@type":"ListItem","position":2,"name":"자율신경계 검사","item":"https://healim-autonomic.com/anstest/"}]},{"@type":"MedicalWebPage","@id":"https://healim-autonomic.com/anstest/#webpage","url":"https://healim-autonomic.com/anstest/","name":"자율신경계 검사 종류·HRV 지표 해석·검사 전 주의사항 | 해아림한의원","description":"내과·심장 검사가 정상인데 전신 증상이 계속될 때 필요한 자율신경계 검사(HRV 심박변이도, 뇌기능 스트레스, 기립 반응)의 원리와 결과 수치 해석법, 검사 전 준비사항을 안내합니다.","inLanguage":"ko-KR","about":{"@type":"MedicalCondition","name":"자율신경계 기능 정밀 검사 및 진단"},"author":{"@type":"Organization","name":"해아림한의원 한방신경정신과 원장단","url":"https://healim-autonomic.com/autonomic-clinic/"},"reviewedBy":{"@type":"Person","name":"김대억 대표원장","jobTitle":"한방신경정신과 전문의 · 한의학 박사","affiliation":{"@type":"MedicalClinic","name":"해아림한의원"}},"publisher":{"@type":"Organization","name":"해아림한의원 자율신경클리닉","url":"https://healim-autonomic.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"자율신경계 검사(HRV)는 아프거나 주사를 맞아야 하나요?","acceptedAnswer":{"@type":"Answer","text":"전혀 아프지 않은 비침습 검사입니다. 편안히 앉은 상태에서 손가락이나 양 손목·발목에 가벼운 센서를 부착해 5분 내외로 심박 신호를 측정하므로 고령자나 예민한 분도 부담 없이 받으실 수 있습니다."}},{"@type":"Question","name":"생리 기간이나 감기 기운이 있을 때 검사를 받아도 괜찮나요?","acceptedAnswer":{"@type":"Answer","text":"심한 발열·급성 감염이나 극심한 생리통이 있는 날에는 일시적으로 교감신경이 높게 찍힐 수 있습니다. 급성 발열이 가라앉은 뒤 측정하거나, 불가피할 경우 당일 컨디션을 의료진에게 미리 알려 판독에 반영하도록 합니다."}},{"@type":"Question","name":"대학병원 기립경사검사와 한의원 HRV 검사는 어떤 차이가 있나요?","acceptedAnswer":{"@type":"Answer","text":"기립경사검사는 침대를 기울여 실신 유발 여부와 기립성 저혈압·POTS를 감별하는 검사이고, HRV 검사는 휴식 중 교감·부교감 활성도와 누적 스트레스·회복 탄력성을 정량 평가해 치료 경과를 추적하는 데 특화되어 있습니다."}},{"@type":"Question","name":"검사만 먼저 받고 치료 여부는 상담 후 결정해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"물론입니다. 정밀 검사와 원장 심층 상담을 통해 현재 자율신경 상태와 예상 회복 방향을 충분히 확인하신 뒤 본인에게 맞는 치료 계획을 신중히 결정하실 수 있습니다."}}]}]}</script>
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"해아림한의원 자율신경클리닉","item":"https://healim-autonomic.com/"},{"@type":"ListItem","position":2,"name":"자율신경계 검사","item":"https://healim-autonomic.com/anstest/"}]},{"@type":"MedicalWebPage","@id":"https://healim-autonomic.com/anstest/#webpage","url":"https://healim-autonomic.com/anstest/","name":"자율신경계 검사 종류 비교·준비 수칙·HRV 지표 읽는 법 | 해아림한의원","description":"대학병원 표준 자율신경 반사검사(기립경사·발살바·QSART)와 한의원 보조 기능평가(HRV·QEEG)의 차이, 2026 국제 기준 기반 HRV 지표 읽는 법 및 검사 전 준비 수칙을 안내합니다.","inLanguage":"ko-KR","about":{"@type":"MedicalCondition","name":"자율신경계 기능 정밀 검사 및 진단"},"author":{"@type":"Organization","name":"해아림한의원 한방신경정신과 원장단","url":"https://healim-autonomic.com/autonomic-clinic/"},"reviewedBy":{"@type":"Person","name":"김대억 대표원장","jobTitle":"한방신경정신과 전문의 · 한의학 박사","affiliation":{"@type":"MedicalClinic","name":"해아림한의원"}},"publisher":{"@type":"Organization","name":"해아림한의원 자율신경클리닉","url":"https://healim-autonomic.com/"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"자율신경계 검사(HRV)는 아프거나 주사를 맞아야 하나요?","acceptedAnswer":{"@type":"Answer","text":"전혀 아프지 않은 비침습 검사입니다. 편안히 앉은 상태에서 손가락이나 양 손목·발목에 가벼운 센서를 부착해 5분 내외로 심박 신호를 측정하므로 고령자나 예민한 분도 부담 없이 받으실 수 있습니다."}},{"@type":"Question","name":"생리 기간이나 감기 기운이 있을 때 검사를 받아도 괜찮나요?","acceptedAnswer":{"@type":"Answer","text":"심한 발열·급성 감염이나 극심한 생리통이 있는 날에는 일시적으로 교감신경이 높게 찍힐 수 있습니다. 급성 발열이 가라앉은 뒤 측정하거나, 불가피할 경우 당일 컨디션을 의료진에게 미리 알려 판독에 반영하도록 합니다."}},{"@type":"Question","name":"대학병원 기립경사검사와 한의원 HRV 검사는 어떤 차이가 있나요?","acceptedAnswer":{"@type":"Answer","text":"기립경사검사는 침대를 기울여 실신 유발 여부와 기립성 저혈압·POTS를 감별하는 검사이고, HRV 검사는 휴식 중 교감·부교감 활성도와 누적 스트레스·회복 탄력성을 정량 평가해 치료 경과를 추적하는 데 특화되어 있습니다."}},{"@type":"Question","name":"검사만 먼저 받고 치료 여부는 상담 후 결정해도 되나요?","acceptedAnswer":{"@type":"Answer","text":"물론입니다. 정밀 검사와 원장 심층 상담을 통해 현재 자율신경 상태와 예상 회복 방향을 충분히 확인하신 뒤 본인에게 맞는 치료 계획을 신중히 결정하실 수 있습니다."}}]}]}</script>
         <nav aria-label="breadcrumb" class="text-xs text-[#64748b] mb-4 flex items-center gap-1.5">
         <a href="/" class="hover:text-[#1c6e78] font-medium">홈</a>
         <span>&gt;</span>
@@ -23,7 +23,7 @@ sections:
         <p class="text-[#444444] text-base md:text-lg leading-relaxed max-w-4xl mb-5">심전도, 위내시경, 혈액검사, 뇌 MRI까지 모두 정상 판정을 받았는데도 매일 가슴이 두근거리고 어지럽다면, 장기의 모양이 아니라 장기를 지휘하는 신경계의 작동 리듬을 측정하는 자율신경계 검사가 필요한 시점입니다.</p>
         <div class="bg-[#edf7f8] border-l-4 border-[#1c6e78] rounded-r-xl p-5 shadow-2xs">
         <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1.5">자율신경계 검사 핵심 요약</div>
-        <p class="text-sm md:text-base text-[#0d3a42] font-medium leading-relaxed">자율신경계 검사는 심장 박동 간격의 미세한 변동(HRV, 심박변이도)을 정밀 분석해 교감신경과 부교감신경의 활성도(LF·HF), 균형 비율(LF/HF), 전체 신경 에너지(Total Power), 스트레스 저항도를 수치와 그래프로 객관화하는 기능 검사입니다. 통증이나 방사선 노출 없이 5~10분 내 측정 가능하며, 뇌기능 스트레스 검사·기립 반응 평가와 결합해 맞춤 치료의 기준점을 설정합니다.</p>
+        <p class="text-sm md:text-base text-[#0d3a42] font-medium leading-relaxed">자율신경계 평가에는 대학병원 신경과에서 시행하는 <strong>표준 자율신경 반사검사(기립경사검사·발살바 수기·QSART)</strong>와, 한의원에서 증상 경과와 이완 탄력성을 보조적으로 확인하는 <strong>비침습 HRV 심박변이도·QEEG·10분 능동 기립 평가</strong>가 있습니다. HRV는 단독으로 자율신경 질환을 확진하는 검사가 아니므로 임상 문진과 함께 종합 해석해야 하며, 해아림의 실제 초진 검사 절차와 국제 기준별 감별·의뢰 기준은 <a href="/autonomic-diagnosis/" class="underline font-bold text-[#1c6e78]">자율신경실조증 원인검사·진단 페이지</a>에서 자세히 확인하실 수 있습니다.</p>
         </div>
         </div>
         <section class="mb-12">
@@ -67,18 +67,18 @@ sections:
         </tr>
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">LF (저주파 대역)</td>
-        <td class="p-3.5">주로 교감신경 활성 및 혈압 반사 조절 반영</td>
-        <td class="p-3.5">과도 상승 시 두근거림·긴장·열감, 과도 저하 시 무기력</td>
+        <td class="p-3.5">압수용기 반사·호흡 리듬 등 복합 요인 반영</td>
+        <td class="p-3.5">단독으로 교감신경 항진을 단정하지 않으며 전체 지표·임상 문진과 함께 참고</td>
         </tr>
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">HF (고주파 대역)</td>
         <td class="p-3.5">호흡과 연동된 부교감(미주)신경 회복력</td>
-        <td class="p-3.5">낮을수록 깊은 휴식·수면·소화 기능 저하 및 회복 지연</td>
+        <td class="p-3.5">낮을수록 심박 안정·이완 탄력성 저하 경향을 시사 (호흡 속도·연령 함께 고려)</td>
         </tr>
         <tr>
-        <td class="p-3.5 font-bold text-[#0d3a42]">LF / HF 비율</td>
-        <td class="p-3.5">교감신경과 부교감신경의 상대적 균형</td>
-        <td class="p-3.5">표준 범위 초과 시 교감 과항진(과각성), 미달 시 부교감 편중·무력감</td>
+        <td class="p-3.5 font-bold text-[#0d3a42]">LF / HF 비율 (제한적 참고)</td>
+        <td class="p-3.5">압수용기 반사·호흡 영향이 섞인 주파수 비율</td>
+        <td class="p-3.5">2026 국제 HRV 가이드라인에 따라 교감·부교감 균형비의 단독 직접 지표로 단정하지 않고 보조 참고값으로만 해석</td>
         </tr>
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">RMSSD · SDNN</td>

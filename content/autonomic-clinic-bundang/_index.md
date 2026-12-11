@@ -52,7 +52,7 @@ sections:
         <h2 class="text-xl font-extrabold text-[#0d3a42] mb-3">분당 자율신경실조증 병원 선택 시 확인할 4가지 기준</h2>
         <p class="text-sm text-[#444444] leading-relaxed mb-4">데이터를 중시하는 분당·판교 내원객일수록 정량 지표와 명확한 단계별 목표가 중요합니다.</p>
         <ul class="grid grid-cols-1 md:grid-cols-2 gap-3">
-        <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• HRV 심박변이도 지표(LF/HF·Total Power·RMSSD)를 치료 전후로 수치 비교해 주는가</li>
+        <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• HRV 심박변이도 보조 지표(Total Power·RMSSD·HF)와 COMPASS-31 증상 점수를 치료 전후로 비교해 주는가</li>
         <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• 약물 병행 여부와 섭취 중인 영양제·카페인 습관까지 꼼꼼히 정리해 주는가</li>
         <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• 수인분당선·신분당선 정자역 인근 입지로 판교·서현·미금·수지·광주에서 접근이 편한가</li>
         <li class="bg-white px-4 py-3 rounded-lg border border-[#e2eef0] text-sm text-[#333333] leading-relaxed">• 증상 억제에 그치지 않고 재발을 줄이는 존2 운동·수면·호흡 루틴을 함께 설계하는가</li>

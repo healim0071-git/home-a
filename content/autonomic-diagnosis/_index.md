@@ -239,89 +239,92 @@ sections:
              ══════════════════════════════════════════════════════════════════ -->
         <section class="bg-white rounded-2xl border border-[#d6e7ea] p-6 md:p-8 shadow-xs mb-12">
         <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">TRANSPARENT AUTONOMIC DIAGNOSTIC PROTOCOL</div>
-        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">자율신경실조증 초진 정밀검사 과정과 객관적 수치 기준</h2>
-        <p class="text-sm text-[#475569] leading-relaxed mb-6">단순 문진이 아니라 비침습 생체신호(HRV·QEEG)와 표준 증상 척도를 종합 측정해 교감·부교감신경 균형 상태를 객관적으로 파악합니다. 초진 검사 및 원장 심층 상담은 총 <strong>60~80분</strong> 내외로 진행됩니다.</p>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">자율신경실조증 초진 정밀검사 과정과 국제 기준 기반 수치 해석</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-6">단순 문진에만 의존하지 않고, 표준 증상 척도(COMPASS-31), 10분 능동 기립 반응 체크, 비침습 생체신호(HRV·QEEG) 보조 평가를 종합하여 자율신경 증상 양상과 타 질환 감별 필요성을 체계적으로 확인합니다. 초진 검사 및 원장 심층 상담은 총 <strong>60~80분</strong> 내외로 진행됩니다. (※ HRV·QEEG는 자율신경 질환을 단독 확진하는 검사가 아니라 임상 문진과 함께 참고하는 보조 기능 평가 도구입니다.)</p>
 
-        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">1. HRV 장비의 검사 방식 및 검사 전 준비</h3>
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">1. HRV · QEEG 장비의 표준화 검사 방식 및 검사 전 준비</h3>
         <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-5 mb-7 text-sm text-[#334155] leading-relaxed">
-        <p class="mb-2"><strong>검사 방식:</strong> 비침습적 광전용적맥파(PPG) 또는 사지 심전도(ECG) 센서를 손가락·손목에 부착한 뒤, 외부 자극이 차단된 안정 상태에서 <strong>약 5분간</strong> 연속적인 심박 간격(R-R Interval)의 미세 변동을 측정합니다. 측정된 파형은 고속 푸리에 변환(FFT)을 통해 시간 영역(SDNN·RMSSD)과 주파수 영역(TP·LF·HF·LF/HF)으로 정밀 분석됩니다.</p>
-        <p class="text-xs text-[#64748b]">※ 정확한 자율신경 측정을 위해 검사 <strong>2~3시간 전 카페인(커피·에너지음료)·흡연·격한 운동</strong>을 피해 주시고, 현재 복용 중인 신경과·내과 처방약은 임의로 중단하지 마시고 처방전을 지참해 주세요.</p>
+        <p class="mb-2"><strong>검사 방식 및 재현성 통제:</strong> 비침습적 광전용적맥파(PPG) 또는 사지 심전도(ECG) 센서를 손가락·손목에 부착해 외부 자극이 차단된 조용한 환경에서 5분 이상 충분히 안정을 취한 뒤, <strong>약 5분간</strong> 연속적인 심박 간격(R-R Interval)의 미세 변동을 측정하고 잡음(아티팩트)을 보정합니다. 정량 뇌파(QEEG) 역시 폐안 안정 상태에서 각성 경향과 이완 전환 패턴을 보조적으로 확인합니다.</p>
+        <p class="text-xs text-[#64748b]">※ 검사 재현성을 높이기 위해 검사 <strong>3~4시간 전 카페인(커피·에너지음료)·니코틴·격한 운동</strong>을 피해 주시고, 현재 복용 중인 신경과·순환기내과 처방약(베타차단제·혈압약·항불안제 등)은 임의로 중단하지 마시고 처방전을 지참해 주세요.</p>
         </div>
 
-        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">2. 심박변이도(HRV) 5대 핵심 분석 지표</h3>
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">2. 심박변이도(HRV) 주요 분석 지표 및 2026 국제 가이드라인 해석 원칙</h3>
         <div class="overflow-x-auto mb-7">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#124852] text-white">
         <tr>
         <th class="p-3 font-bold">HRV 분석 지표</th>
         <th class="p-3 font-bold">생리학적 의미</th>
-        <th class="p-3 font-bold">임상적 해석 기준</th>
+        <th class="p-3 font-bold">임상적 해석 기준 및 한계 (의료진 종합 판독)</th>
         </tr>
         </thead>
         <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
         <tr>
         <td class="p-3 font-bold text-[#0d3a42]">TP (Total Power)</td>
-        <td class="p-3">자율신경계 전체 활성도 · 총 에너지</td>
-        <td class="p-3">연령대 기준치 대비 낮을수록 만성 피로, 스트레스 누적 및 자율신경 예비력 소진을 시사</td>
+        <td class="p-3">자율신경계 전반적 심박 변동성 총량</td>
+        <td class="p-3">연령대 참고치 대비 낮을수록 만성 피로, 스트레스 누적 및 자율신경 적응 예비력 저하 가능성을 보조적으로 참고</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">LF (Low Frequency, 0.04~0.15Hz)</td>
-        <td class="p-3">교감신경 및 압수용기 반사 조절</td>
-        <td class="p-3">과도 상승 시 긴장·각성 과항진, 저하 시 만성 무기력·신경 반응성 저하 평가</td>
+        <td class="p-3 font-bold text-[#0d3a42]">RMSSD · HF (0.15~0.40Hz)</td>
+        <td class="p-3">호흡 연동 부교감(미주신경) 이완 탄력성</td>
+        <td class="p-3">수치가 낮을수록 심박 안정·이완 회복 탄력성 저하 경향을 시사하며, 4~6주 간격 치료 경과 비교의 핵심 보조 지표로 활용</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">HF (High Frequency, 0.15~0.40Hz)</td>
-        <td class="p-3">부교감신경(미주신경) 이완 활성도</td>
-        <td class="p-3">수치가 낮을수록 수면·소화·심박 안정 브레이크 기능 약화 및 만성 불안 동반 가능성</td>
+        <td class="p-3 font-bold text-[#0d3a42]">SDNN</td>
+        <td class="p-3">전체 시간영역 심박 변동 유연성</td>
+        <td class="p-3">외부 자극과 스트레스에 대한 전반적 심박 적응 폭을 반영 (연령·호흡·약물 영향을 함께 고려)</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">LF / HF 비율</td>
-        <td class="p-3">교감·부교감신경 상대적 균형비</td>
-        <td class="p-3">일반적으로 안정 시 약 1.0~2.0 전후 균형을 참고하며, 과도 상승 시 교감 우세(과각성), 과도 저하 시 부교감 편중 시사</td>
-        </tr>
-        <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">SDNN · RMSSD</td>
-        <td class="p-3">시간영역 심박변이·부교감 회복력</td>
-        <td class="p-3">SDNN은 스트레스 대처 유연성, RMSSD는 미주신경 기반 즉각 회복 탄력성을 정량 평가</td>
+        <td class="p-3 font-bold text-[#0d3a42]">LF · LF/HF 비율 (참고 지표)</td>
+        <td class="p-3">압수용기 반사·호흡 리듬 등이 복합 반영된 주파수 지표</td>
+        <td class="p-3"><strong>2026 국제 HRV 가이드라인</strong>에 따라 <strong>LF/HF 비율을 단독으로 교감신경 과항진이나 교감·부교감 균형비의 직접 지표로 단정하지 않으며</strong>, 호흡 패턴·연령·RMSSD·임상 문진과 함께 제한적 보조 참고값으로만 해석</td>
         </tr>
         </tbody>
         </table>
         </div>
 
-        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">3. 기립 시 혈압·심박수 측정 정상 vs 위험(의심) 수치 기준</h3>
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">3. 10분 능동 기립성 검사 프로토콜 및 기립성 저혈압 · POTS · 실신 분리 감별 기준</h3>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 mb-4 text-xs sm:text-sm text-[#334155] leading-relaxed">
+        <strong class="text-[#0d3a42]">능동 기립 검사(Active Stand Test) 시행 절차:</strong> ① 5~10분간 편안히 누워 안정 시 기저 혈압·심박수를 측정한 뒤, ② 천천히 일어나 벽에 기대지 않고 서 있는 상태에서 <strong>기립 1분 · 3분 · 5분 · 10분</strong> 시점의 혈압·심박수 변화와 동반 증상(어지럼·시야 흐림·두근거림)을 기록합니다.
+        </div>
         <div class="overflow-x-auto mb-3">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#124852] text-white">
         <tr>
-        <th class="p-3 font-bold">구분</th>
+        <th class="p-3 font-bold">감별 질환 (분리 평가)</th>
         <th class="p-3 font-bold">정상 수치 범주</th>
-        <th class="p-3 font-bold">위험 · 이상 의심 수치 범주</th>
+        <th class="p-3 font-bold">이상 의심 기준 및 핵심 감별점</th>
         </tr>
         </thead>
         <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">기립성 저혈압 (OH)</td>
-        <td class="p-3">누워 있다가 일어선 뒤 3분 이내 수축기 혈압 하강 <strong>20mmHg 미만</strong>, 이완기 혈압 하강 <strong>10mmHg 미만</strong></td>
-        <td class="p-3">기립 3분 이내 <strong>수축기 혈압 20mmHg 이상</strong> 또는 <strong>이완기 혈압 10mmHg 이상</strong> 지속 하강</td>
+        <td class="p-3 font-bold text-[#0d3a42]">기립성 저혈압 (OH)<br><span class="text-xs font-normal text-[#64748b]">혈압 하강형</span></td>
+        <td class="p-3">기립 3분 이내 수축기 혈압 하강 <strong>20mmHg 미만</strong>, 이완기 혈압 하강 <strong>10mmHg 미만</strong></td>
+        <td class="p-3">기립 3분 이내 <strong>수축기 혈압 20mmHg 이상</strong> 또는 <strong>이완기 혈압 10mmHg 이상</strong> 지속 하강 (신경원성·탈수·약물성 원인 감별 필수)</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">기립성 빈맥증후군 (POTS)</td>
+        <td class="p-3 font-bold text-[#0d3a42]">기립성 빈맥증후군 (POTS)<br><span class="text-xs font-normal text-[#64748b]">혈압 유지 + 심박 과상승형</span></td>
         <td class="p-3">기립 후 심박수 상승 <strong>10~15회/분</strong> 내외의 생리적 보상 범위</td>
-        <td class="p-3">기립성 저혈압 없이 기립 10분 이내 심박수 <strong>30회/분 이상 상승</strong>(만 12~19세는 40회/분 이상) 또는 <strong>분당 120회 이상</strong> + 어지럼·두근거림 동반</td>
+        <td class="p-3"><strong>기립성 저혈압이 없으면서</strong> 기립 10분 이내 심박수 <strong>30회/분 이상 상승</strong>(만 12~19세는 40회/분 이상) + 기립 불내성 증상이 3개월 이상 지속 (OH와 진단 기준이 다름)</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">미주신경성 실신<br><span class="text-xs font-normal text-[#64748b]">반사성 실신</span></td>
+        <td class="p-3">기립 유지 중 의식·혈압·심박 안정 유지</td>
+        <td class="p-3">오래 서 있거나 통증·긴장 시 갑작스런 서맥·저혈압과 창백·식은땀·일시적 의식 소실 동반 → 심장성 실신(부정맥 등) 배제를 위한 순환기내과·신경과 정밀 평가 우선</td>
         </tr>
         </tbody>
         </table>
         </div>
         <div class="bg-[#fff8f1] border border-[#f5d0a9] rounded-xl p-4 mb-7 text-xs text-[#7c2d12] leading-relaxed">
-        <strong>의심 시 진료 안내:</strong> 위 위험 수치 범주에 해당하거나 자리에서 일어설 때 눈앞이 캄캄해짐, 실신 전조, 흉통·호흡곤란이 반복된다면 단순 빈혈이나 피로로 넘기지 마시고 반드시 자율신경 정밀 진료 및 필요 시 순환기내과·신경과 기질적 감별 진료를 받으시기 바랍니다.
+        <strong>의심 시 진료 및 상급병원 협진 안내:</strong> 위 이상 의심 범주에 해당하거나 반복 실신, 흉통, 운동 시 호흡곤란, 신경학적 마비 증상이 동반된다면 단순 피로나 빈혈로 넘기지 마시고 반드시 순환기내과·신경과의 기질적 감별 검사(심전도·심장초음파·기립경사검사 등)를 우선 받으시기 바랍니다.
         </div>
 
-        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">4. 발살바 수기(Valsalva Maneuver) 검사 기준치 및 시행 범위 투명 안내</h3>
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">4. 발살바 수기(Valsalva Maneuver) 기준치 및 대학병원 표준 반사검사 의뢰 범위</h3>
         <div class="overflow-x-auto mb-3">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#124852] text-white">
         <tr>
-        <th class="p-3 font-bold">평가 항목</th>
+        <th class="p-3 font-bold">표준 반사검사 항목</th>
         <th class="p-3 font-bold">검사 원리</th>
         <th class="p-3 font-bold">정상 기준치 vs 이상 의심 범주</th>
         </tr>
@@ -330,20 +333,55 @@ sections:
         <tr>
         <td class="p-3 font-bold text-[#0d3a42]">발살바 비율 (Valsalva Ratio, VR)</td>
         <td class="p-3">약 15초간 40mmHg 압력으로 숨을 불어 흉강 내압을 높인 뒤 이완 시 4단계 혈압·심박 반사를 평가 (최대 심박수 ÷ 최소 심박수)</td>
-        <td class="p-3"><strong>정상 참고치:</strong> VR <strong>1.21 이상</strong> (연령 증가에 따라 하한선 변동)<br><strong>이상 의심:</strong> VR <strong>1.21 미만</strong> 또는 4단계 혈압 반등 저하(부교감·교감 아드레날린 반사 저하 의심)</td>
+        <td class="p-3"><strong>정상 참고치:</strong> VR <strong>1.21 이상</strong> (연령 증가에 따라 하한선 변동)<br><strong>이상 의심:</strong> VR <strong>1.21 미만</strong> 또는 4단계 혈압 반등 저하 (부교감·교감 아드레날린 반사 이상 의심)</td>
         </tr>
         </tbody>
         </table>
         </div>
         <div class="bg-[#f4f9fa] border border-[#cde3e6] rounded-xl p-4 mb-7 text-xs text-[#475569] leading-relaxed">
-        <strong class="text-[#0d3a42]">검사 시행 범위 투명 공개 및 진료 권고:</strong> 해아림한의원에서는 <strong>비침습 HRV 자율신경검사, QEEG 정량뇌파, COMPASS-31 자율신경 증상 설문, 기립 전후 혈압·심박 체크, 한의학적 맥진·복진</strong>을 직접 시행합니다. 발살바 수기·기립경사검사(Head-up Tilt Test)·정량발한축삭반사검사(QSART)로 구성된 표준 자율신경 반사검사 전체는 대학병원 신경과에서 시행하는 특수 검사이며, <strong>발살바 반응 이상·반복 실신·진행성 말초 자율신경병증이 의심될 경우 대학병원 신경과 정밀 반사검사를 함께 받으시도록 투명하게 안내</strong>하고 결과지를 바탕으로 안전하게 협진·관리합니다. (※ 녹내장·심혈관 질환·고혈압 환자는 임의로 자가 발살바 호흡을 시도하지 마세요.)
+        <strong class="text-[#0d3a42]">검사 시행 범위 투명 공개:</strong> 해아림한의원에서는 <strong>COMPASS-31 자율신경 증상 설문, 10분 능동 기립 혈압·심박 체크, 비침습 HRV 심박변이도·QEEG 보조 평가, 한의학적 맥진·복진</strong>을 직접 시행합니다. 심호흡 심박수 반응·발살바 수기·기립경사검사(Head-up Tilt Test)·정량발한축삭반사검사(QSART)로 구성된 표준 자율신경 반사검사 전체는 대학병원 신경과에서 시행하는 특수 검사이며, <strong>반복 실신·신경원성 기립성 저혈압·진행성 소섬유/말초 자율신경병증이 의심되는 경우 대학병원 신경과 표준 반사검사를 우선 받으시도록 투명하게 안내</strong>하고 결과지를 바탕으로 안전하게 협진·관리합니다. (※ 녹내장·심혈관 질환·고혈압 환자는 임의로 자가 발살바 호흡을 시도하지 마세요.)
         </div>
 
         <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">5. 검사 결과를 해석하는 의료진의 역할</h3>
-        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-5 text-sm text-[#334155] leading-relaxed">
-        <p class="mb-2">자율신경 검사 장비는 현재 시점의 생체신호를 수치화해 주는 객관적 도구일 뿐이며, <strong>동일한 수치라도 연령·수면 상태·복용 약물(베타차단제·항불안제 등)·갑상선·빈혈 여부</strong>에 따라 임상적 의미가 달라집니다.</p>
-        <p class="mb-2">해아림한의원에서는 <strong>한방신경정신과 전문의 및 박사 의료진</strong>이 HRV·QEEG 수치와 환자의 주관적 증상(두근거림·어지럼·소화장애·불면), 기존 병원 검사 결과지, 체질 맥진·복진을 교차 판독하여 ① 기질적 질환 추가 감별 필요성 판단, ② 교감 항진형/부교감 저하형/혼합형 분류, ③ 1:1 맞춤 한약·침구·CST·호흡 훈련 설계 및 중간 재검사 비교까지 직접 책임집니다.</p>
-        <p class="text-xs text-[#64748b]">학술 근거: <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a></p>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-5 mb-7 text-sm text-[#334155] leading-relaxed">
+        <p class="mb-2">자율신경 검사 장비는 현재 시점의 생체신호를 기록해 주는 보조 도구일 뿐이며, <strong>동일한 수치라도 연령·수면 상태·호흡 속도·복용 약물(베타차단제·항불안제 등)·갑상선·빈혈 여부</strong>에 따라 임상적 의미가 달라집니다.</p>
+        <p class="mb-2">해아림한의원에서는 <strong>한방신경정신과 전문의 및 박사 의료진</strong>이 기계 출력값만 단편적으로 판단하지 않고, 대면 문진·기립 반응·기존 병원 검사 결과지·체질 맥진·복진을 교차 판독하여 ① 기질적 질환 및 대학병원 반사검사 추가 의뢰 필요성 판단, ② 개인별 증상 패턴 및 한의학적 변증 분류, ③ 한약 안전성 검토·바이오피드백·생활 관리 설계 및 주기적 경과 추적까지 직접 책임집니다.</p>
+        <p class="text-xs text-[#64748b]">해아림 의료진 학술 논문: <a href="https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART002390708" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">KCI 등재 논문(동의신경정신과학회지, 2018)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=0516f6154cc94955b36097776a77e665" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 뇌파 비교 분석 논문(2016)</a> · <a href="https://www.riss.kr/search/detail/DetailView.do?p_mat_type=1a0202e37d52c72d&amp;control_no=e0323942878eca21b7998d826d417196" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline">RISS 한방신경정신과 연구 논문</a></p>
+        </div>
+
+        <h3 class="text-lg font-extrabold text-[#0d3a42] mb-3">6. 해아림 자율신경 클리닉이 준수하고자 노력하는 3대 국제 의학 기준</h3>
+        <p class="text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">해아림한의원은 자율신경 검사의 정확성과 임상적 한계를 투명하게 구분하기 위해, 아래의 국제 학회 공식 합의문과 권고 기준을 진료·검사 해석·협진 의뢰 원칙에 충실히 반영하고자 노력하고 있습니다.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STANDARD 01 · AAS · AANEM (2026)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">미국자율신경학회(AAS)·AANEM 자율신경 기능검사 공동 합의문</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">표준 자율신경 반사검사(심혈관 미주신경·아드레날린성 혈관운동·발한 기능 평가)는 임상적 근거가 확립된 진단 도구이며, 엄격한 검사실 표준화·품질 관리와 숙련된 의료진의 임상 맥락 해석이 필수임을 명시합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 한의원 보조 평가(HRV·QEEG·능동 기립)와 대학병원 표준 자율신경 반사검사의 역할을 명확히 구분하고, 정밀 반사검사가 필요한 경우 적시에 상급병원 의뢰를 안내합니다.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 text-xs font-bold">
+        <a href="https://link.springer.com/article/10.1007/s10286-026-01238-9" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline hover:text-[#0d3a42]">Springer 원문 ↗</a>
+        <a href="https://pubmed.ncbi.nlm.nih.gov/42766240/" target="_blank" rel="noopener noreferrer" class="text-[#1c6e78] underline hover:text-[#0d3a42]">PubMed (PMID 42766240) ↗</a>
+        </div>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STANDARD 02 · AANEM Position Statement</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">AANEM 자율신경 기능검사 적정 수행 권고사항</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">자율신경 기능검사는 소섬유 신경병증·기립성 불내성(POTS·기립성 저혈압)·중추 자율신경 이상 평가에 활용되며, 반드시 자격을 갖춘 의료진이 대면 병력 청취·신체 진찰과 함께 실시간 감독·해석해야 한다고 권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> 장비 출력값만으로 진단하지 않으며, 담당 원장이 직접 문진·복약 이력·기존 검사 결과와 대조해 해석하고 기질적 질환 배제를 우선합니다.</p>
+        </div>
+        <a href="https://www.aanem.org/docs/default-source/documents/aanem/advocacy/proper-performance-of-autonomic-function-testing_final.pdf" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">AANEM 공식 권고문 (PDF) ↗</a>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-5 flex flex-col justify-between">
+        <div>
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STANDARD 03 · AJP-Heart (2026)</div>
+        <h4 class="font-bold text-sm text-[#0d3a42] mb-2">2026 HRV 측정·해석 엄격성 및 재현성 가이드라인</h4>
+        <p class="text-xs text-[#444444] leading-relaxed mb-3">HRV 측정 시 안정 조건·카페인·호흡·약물·잡음 통제를 표준화해야 하며, 특히 <strong>LF/HF 비율을 교감신경 활성이나 교감·부교감 균형비의 단독 직접 지표로 단정해서는 안 된다</strong>고 명확히 권고합니다.</p>
+        <p class="text-xs text-[#0d3a42] font-medium leading-relaxed mb-3"><strong>해아림 적용 원칙:</strong> LF/HF 단정 표현을 지양하고, 표준 안정 조건에서 측정한 RMSSD·HF·Total Power와 COMPASS-31 증상 변화를 함께 추적합니다.</p>
+        </div>
+        <a href="https://journals.physiology.org/doi/full/10.1152/ajpheart.00041.2026" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-[#1c6e78] underline hover:text-[#0d3a42]">AJP-Heart 원문 ↗</a>
+        </div>
         </div>
         </section>
 

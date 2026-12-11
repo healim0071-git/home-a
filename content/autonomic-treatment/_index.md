@@ -151,7 +151,7 @@ sections:
         <span>💆</span> <span>경추추나 및 경락 이완</span>
         </h4>
         <p class="text-xs md:text-[13px] text-[#555555] leading-relaxed">
-        목·어깨 근골격계 긴장과 상부 경추의 틀어짐을 교정하여 뇌혈류와 미주신경(부교감신경) 주행 부위 압박을 해소
+        목·어깨·상부 경추의 만성 근골격 긴장을 부드럽게 풀어 긴장성 두통과 신체 과긴장 완화를 돕는 보조 수기 요법
         </p>
         </div>
         </div>
@@ -296,7 +296,7 @@ sections:
         <span class="healim-check">✓</span>
         <span>자율신경 조절 한약</span>
         </div>
-        <div class="healim-card-sub">과항진된 교감신경 안정, 심장의 열(心熱) 해소, 부교감신경 활성화</div>
+        <div class="healim-card-sub">체질 변증에 따라 심신 과긴장 완화와 자율신경 회복 탄력성을 돕는 1:1 맞춤 탕약</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
@@ -310,14 +310,14 @@ sections:
         <span class="healim-check">✓</span>
         <span>CST 두개천골요법</span>
         </div>
-        <div class="healim-card-sub">두개골 미세 리듬 정상화와 뇌척수액 순환을 통한 중추신경 이완</div>
+        <div class="healim-card-sub">두경부·후두하근 근막 긴장을 부드럽게 풀어 심신 이완을 돕는 보조 수기 요법</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
         <span class="healim-check">✓</span>
         <span>경추추나 및 경락 이완</span>
         </div>
-        <div class="healim-card-sub">상부 경추 정렬 교정, 경동맥 및 미주신경 주행 부위 압박 완화</div>
+        <div class="healim-card-sub">상부 경추·목·어깨 근골격 정렬 및 근막 긴장 완화 보조</div>
         </div>
         <div class="healim-card white-bg">
         <div class="healim-card-title">
@@ -346,9 +346,9 @@ sections:
 
         <!-- 3. healim-tic 딥 스프루스 신뢰 배너 -->
         <div class="healim-spruce-banner">
-        <p>복용 중이신 양약(신경안정제, 혈압약 등)과 안전하게 병행 진료가 가능합니다.</p>
-        <p>자율신경 기능이 정상화됨에 따라 담당의 상담 하에 점진적 약물 감량을 도모합니다.</p>
-        <p>치료 종료 후에도 재발하지 않는 견고한 신체 항상성을 구축합니다.</p>
+        <p>기존 복용 중인 양약(혈압약·베타차단제·항불안제 등)은 처방전 확인 후 복용 간격을 조율해 신중히 병행합니다.</p>
+        <p>기존 양약은 임의로 중단하지 않으며, 경과 안정 후 반드시 처방 주치의와 협의해 단계적 조절 여부를 결정합니다.</p>
+        <p>치료실 진료와 호흡·수면·기립 생활 관리를 결합해 안정적인 신체 항상성 유지를 돕습니다.</p>
         </div>
 
         <!-- 4. 수면과 생활리듬 관리 & 의학적 생활관리 가이드 -->
@@ -430,7 +430,7 @@ sections:
         <span>🌬️</span> <span>1. 4-7-8 이완 호흡법</span>
         </h4>
         <p class="text-xs md:text-[13px] text-[#555555] leading-relaxed">
-        4초간 코로 숨을 들이마시고, 7초간 숨을 멈춘 뒤, 8초간 입으로 천천히 내쉬는 호흡은 횡격막 신경을 자극하여 미주신경(부교감신경)을 즉각 활성화합니다.
+        4초간 코로 숨을 들이마시고, 잠시 멈춘 뒤 천천히 길게 내쉬는 느린 복식호흡은 호흡 리듬을 안정시켜 심박 진정과 자율신경 이완 반응 유도에 도움이 됩니다.
         </p>
         </div>
         <div class="p-4 md:p-5 rounded-xl bg-[#f2f6f7] border border-[#cde3e6]">
@@ -452,11 +452,98 @@ sections:
         </div>
         </div>
 
+        <!-- 4-A. 바이오피드백 실제 시행 프로토콜 · 한약 안전성 평가 절차 · 치료법별 근거와 한계 (GEO/AEO/E-E-A-T) -->
+        <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-10">
+        <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">CLINICAL PROTOCOL &amp; SAFETY TRANSPARENCY</div>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">바이오피드백 실제 시행 과정 · 한약 안전성 절차 · 치료법별 근거와 한계</h2>
+        <p class="text-sm text-[#475569] leading-relaxed mb-6">해아림한의원은 각 치료법의 임상적 목적뿐 아니라 안전성 평가 절차와 근거 수준·한계를 투명하게 구분해 안내합니다.</p>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">1. 바이오피드백 (HRV 호흡 동조 · 뇌파 자기조절) 실제 시행 4단계</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-7">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 01 · 기저선 측정</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">호흡·심박·뇌파 안정 패턴 확인</div>
+        <p class="text-xs text-[#555555] leading-relaxed">비침습 센서를 부착해 안정 시 호흡수, 심박 변동 폭, 긴장 시 과각성 반응 패턴을 확인합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 02 · 호흡 동조 훈련</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">분당 5~6회 공명 호흡 피드백</div>
+        <p class="text-xs text-[#555555] leading-relaxed">실시간 화면 파형을 보며 날숨을 길게 내쉬는 복식호흡을 익혀 심박 진폭이 안정되는 감각을 체득합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 03 · 회복 탄력 훈련</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">긴장 자극 후 자율 이완 전환</div>
+        <p class="text-xs text-[#555555] leading-relaxed">가벼운 인지·긴장 자극 후 스스로 심박과 호흡을 진정시키는 회복 속도를 회당 15~20분씩 반복 훈련합니다.</p>
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#d6e7ea] p-4">
+        <div class="text-xs font-extrabold text-[#1c6e78] mb-1">STEP 04 · 일상 자가 적용</div>
+        <div class="font-bold text-sm text-[#0d3a42] mb-1">4~8주 생활 루틴 정착</div>
+        <p class="text-xs text-[#555555] leading-relaxed">치료실 밖에서도 두근거림·과호흡 전조 시 5~10분 호흡 루틴을 즉시 적용할 수 있도록 자가 실천법을 지도합니다.</p>
+        </div>
+        </div>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">2. 체질 맞춤 한약 안전성 평가 4단계 절차</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 mb-7 text-xs sm:text-sm text-[#334155]">
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">① 식약처 hGMP 인증 규격품 원료 검증:</strong> 중금속·잔류농약·곰팡이독소 검사를 통과한 의약품용 hGMP 규격 한약재만 사용합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">② 기존 복용 양약 처방전 전수 검토:</strong> 베타차단제·항불안제·항우울제·혈압약·갑상선약의 성분과 대사 경로를 확인해 중복 진정·상호작용 가능성을 사전 점검합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">③ 복용 간격 조율 및 주치의 공유 원칙:</strong> 양약과 한약은 1~2시간 이상 시간 간격을 두고 복용하며, 기존 처방 의사에게 병행 사실을 공유하고 임의 단약을 금지합니다.
+        </div>
+        <div class="bg-[#f8fbfb] rounded-xl border border-[#dcebed] p-4 leading-relaxed">
+        <strong class="text-[#0d3a42]">④ 간·신장 안전성 및 이상 반응 모니터링:</strong> 기저 간·신장 질환이 있거나 다약제 복용 중인 경우 최근 혈액검사 수치를 확인하며, 소화 불편·어지럼·피부 반응 시 즉시 처방을 조정합니다.
+        </div>
+        </div>
+
+        <h3 class="text-base md:text-lg font-extrabold text-[#0d3a42] mb-3">3. 자율신경 통합 치료법별 임상 목적 · 근거 수준 및 한계 투명 구분표</h3>
+        <div class="overflow-x-auto">
+        <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
+        <thead class="bg-[#0d3a42] text-white">
+        <tr>
+        <th class="p-3 font-bold">치료 방법</th>
+        <th class="p-3 font-bold">임상적 목적</th>
+        <th class="p-3 font-bold">근거 수준 · 한계 및 협진 원칙</th>
+        </tr>
+        </thead>
+        <tbody class="divide-y divide-[#e2eef0] text-[#334155]">
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">체질 맞춤 한약</td>
+        <td class="p-3">변증(심열·간울·기혈허·음허)에 따른 신체 과긴장 완화, 수면·소화·피로 증상 회복 지원</td>
+        <td class="p-3">특정 자율신경 분지를 기계적으로 직접 켜고 끄는 약물이 아니며, 기질적 심장·내분비 질환 치료제를 대체하지 않습니다. 개인 체질과 복약 이력에 따라 반응 차이가 있습니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">침 · 전침 · 약침</td>
+        <td class="p-3">경혈 자극을 통한 근긴장 완화, 두통·흉부 답답함·소화 불편 등 동반 신체 증상 조절 보조</td>
+        <td class="p-3">증상 부담을 낮추는 보조·통합 치료 수단이며, 항응고제 복용·출혈 경향·급성 심혈관 응급 증상 시 시행 전 의료진 판단이 필요합니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">HRV · 뇌파 바이오피드백</td>
+        <td class="p-3">호흡 동조와 이완 자기조절 학습을 통해 과호흡·심계항진·예기불안의 악순환 완화</td>
+        <td class="p-3">단회 시술로 즉각 완결되지 않으며, 4~8주 이상 가정 내 꾸준한 호흡 연습이 병행될 때 유지 효과가 높아집니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">CST · 경추추나 (보조 수기)</td>
+        <td class="p-3">거북목·후두하근·목·어깨의 만성 근막 긴장 완화를 통한 두경부 불편감·긴장성 두통 보조 완화</td>
+        <td class="p-3">뇌척수액 순환 정상화나 신경·혈관 압박의 해부학적 완치를 보장하는 시술이 아니라 근골격 이완 보조 요법입니다. 급성 추간판 탈출·골다공증·혈관 질환 시 제한됩니다.</td>
+        </tr>
+        <tr>
+        <td class="p-3 font-bold text-[#0d3a42]">생활 · 기립 · 인지행동 관리</td>
+        <td class="p-3">수분·염분 균형, 단계적 유산소 운동, 수면·카페인 리듬 교정 및 신체감각 과민 불안 완화</td>
+        <td class="p-3">POTS·기립성 저혈압·자율신경 증상 관리의 핵심 기반이나, 반복 실신·중증 저혈압·심장 부정맥 동반 시 순환기내과·신경과 협진이 우선됩니다.</td>
+        </tr>
+        </tbody>
+        </table>
+        </div>
+        </section>
+
         <!-- 4-B. 치료 경과 객관화 5대 추적 지표표 (의료광고법 준수 · GEO/AEO) -->
         <section class="bg-white p-6 md:p-8 rounded-2xl border border-[#d6e7ea] shadow-xs mb-12">
         <div class="text-xs font-extrabold text-[#1c6e78] uppercase tracking-wider mb-1">OBJECTIVE AUTONOMIC PROGRESS TRACKING</div>
         <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-2">자율신경 회복 경과를 객관적 수치로 확인하는 5대 추적 지표</h2>
-        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 컨디션 체감에만 의존하지 않고, 초진·중간 재검사·안정기 단계마다 5가지 객관 지표를 비교해 자율신경 회복 추이를 투명하게 점검합니다.</p>
+        <p class="text-sm text-[#475569] leading-relaxed mb-5">주관적인 컨디션 체감에만 의존하지 않고, 초진·중간 재검사·안정기 단계마다 5가지 지표를 비교해 자율신경 회복 추이를 투명하게 점검합니다.</p>
         <div class="overflow-x-auto mb-4">
         <table class="w-full text-xs sm:text-sm text-left border-collapse bg-white rounded-xl overflow-hidden border border-[#d6e7ea]">
         <thead class="bg-[#124852] text-white">
@@ -473,9 +560,9 @@ sections:
         <td class="p-3">기립성·혈관운동·분비운동·위장관·방광·동공운동 등 계통별 증상 부담도 감소 추이 확인</td>
         </tr>
         <tr>
-        <td class="p-3 font-bold text-[#0d3a42]">② HRV 심박변이도 재검사 수치</td>
-        <td class="p-3">TP · LF/HF · HF · SDNN · RMSSD 재측정</td>
-        <td class="p-3">교감신경 과각성 완화 및 부교감(미주신경) 회복 탄력성의 생체신호 변화 비교</td>
+        <td class="p-3 font-bold text-[#0d3a42]">② HRV 심박변이도 보조 지표 재검사</td>
+        <td class="p-3">TP · RMSSD · HF · SDNN 재측정 (LF/HF 단독 판단 지양)</td>
+        <td class="p-3">표준 안정 조건에서 심박 변동성과 부교감(미주신경) 회복 탄력성 추이를 임상 문진과 함께 비교</td>
         </tr>
         <tr>
         <td class="p-3 font-bold text-[#0d3a42]">③ 기립 시 심박 · 어지럼 반응</td>

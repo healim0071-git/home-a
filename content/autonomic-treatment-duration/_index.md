@@ -92,7 +92,7 @@ sections:
         <li class="bg-white p-3.5 rounded-lg border border-[#e2eef0] leading-relaxed">• 치료 3~5주 차에 피곤하거나 비 오는 날 증상이 살짝 되살아나더라도 회복 곡선상의 일시적 파동인 경우가 흔합니다.</li>
         <li class="bg-white p-3.5 rounded-lg border border-[#e2eef0] leading-relaxed">• 발작·어지럼 빈도가 주 5회에서 주 1~2회로 줄어들면 외출과 업무 자신감이 함께 회복되기 시작합니다.</li>
         <li class="bg-white p-3.5 rounded-lg border border-[#e2eef0] leading-relaxed">• 증상이 70~80% 가라앉았다고 곧장 치료와 생활 관리를 중단하면 과로 시 재연되기 쉬워 4주 내외 안정 다지기가 중요합니다.</li>
-        <li class="bg-white p-3.5 rounded-lg border border-[#e2eef0] leading-relaxed">• HRV 재검사에서 LF/HF 균형과 부교감 지표(HF·RMSSD)가 함께 개선되는지 객관적으로 확인합니다.</li>
+        <li class="bg-white p-3.5 rounded-lg border border-[#e2eef0] leading-relaxed">• 주기적 HRV 재검사(Total Power·RMSSD·HF)와 COMPASS-31 증상 점수 변화를 함께 점검하며 경과를 추적합니다.</li>
         </ul>
         </section>
         <section class="mb-12 bg-white rounded-2xl border border-[#d6e7ea] p-6 shadow-2xs">

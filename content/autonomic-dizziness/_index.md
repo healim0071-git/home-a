@@ -27,21 +27,26 @@ sections:
         </div>
         </div>
         <section class="mb-12">
-        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-4">1. 자율신경성 어지러움을 일으키는 3가지 생리 기전</h2>
+        <h2 class="text-xl md:text-2xl font-extrabold text-[#0d3a42] mb-4">1. 자율신경성 어지러움을 일으키는 4가지 주요 기전 (기립성 저혈압·POTS 분리 감별)</h2>
         <p class="text-sm md:text-base text-[#444444] leading-relaxed mb-4">같은 어지러움이라도 발생하는 순간(기상 직후, 식사 후, 인파 속)을 살피면 지배적인 원인이 선명히 드러납니다.</p>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
         <div class="bg-white rounded-xl border border-[#d6e7ea] p-5 shadow-2xs">
-        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 01 · 혈류 반사 지연</div>
-        <h3 class="text-lg font-bold text-[#0d3a42] mb-2">기립성 저혈압 및 체위성 빈맥(POTS)</h3>
-        <p class="text-sm text-[#444444] leading-relaxed">앉거나 누웠다가 일어설 때 중력으로 하체에 몰린 혈액을 심장과 뇌로 밀어 올리는 혈관 수축 반사가 느려집니다. 부족한 혈류를 만회하려 심박수가 분당 30회 이상 급상승하며 핑 도는 현기증과 가슴 두근거림이 동반됩니다.</p>
+        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 01 · 혈압 하강형</div>
+        <h3 class="text-lg font-bold text-[#0d3a42] mb-2">기립성 저혈압 (OH)</h3>
+        <p class="text-sm text-[#444444] leading-relaxed">일어선 뒤 <strong>3분 이내에 수축기 혈압이 20mmHg 이상 또는 이완기 혈압이 10mmHg 이상</strong> 떨어지는 상태입니다. 하체 혈관 수축 반사가 지연되어 일시적으로 뇌혈류가 줄며 눈앞이 캄캄해지고 실신 전조가 나타날 수 있습니다.</p>
         </div>
         <div class="bg-white rounded-xl border border-[#d6e7ea] p-5 shadow-2xs">
-        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 02 · 호흡-뇌혈관 수축</div>
+        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 02 · 심박 과상승형 (혈압 유지)</div>
+        <h3 class="text-lg font-bold text-[#0d3a42] mb-2">체위성 기립성 빈맥증후군 (POTS)</h3>
+        <p class="text-sm text-[#444444] leading-relaxed">기립성 저혈압은 <strong>없으면서</strong> 기립 10분 이내 심박수가 <strong>분당 30회 이상(청소년 40회 이상) 상승</strong>하고 두근거림·현기증·피로가 3개월 이상 동반되는 증후군입니다. 기립성 저혈압과는 진단 기준과 관리 전략이 구분됩니다.</p>
+        </div>
+        <div class="bg-white rounded-xl border border-[#d6e7ea] p-5 shadow-2xs">
+        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 03 · 호흡-뇌혈관 수축</div>
         <h3 class="text-lg font-bold text-[#0d3a42] mb-2">미세 과호흡과 이산화탄소 저하</h3>
         <p class="text-sm text-[#444444] leading-relaxed">긴장 상태에서 본인도 모르게 얕고 빠른 흉식호흡을 반복하면 혈중 이산화탄소 농도가 낮아지고, 이에 반응해 뇌 미세혈관이 수축하면서 아찔함·시야 흐림·손끝 저림이 나타납니다.</p>
         </div>
         <div class="bg-white rounded-xl border border-[#d6e7ea] p-5 shadow-2xs">
-        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 03 · 경추·전정 과민</div>
+        <div class="text-xs font-bold text-[#c16e1f] mb-1">기전 04 · 경추·전정 과민</div>
         <h3 class="text-lg font-bold text-[#0d3a42] mb-2">상부 경추 경직과 시각-평형 불일치</h3>
         <p class="text-sm text-[#444444] leading-relaxed">목 뒤 후두하근이 만성적으로 굳으면 머리의 위치 감각 신호가 왜곡되어, 마트 진열대나 에스컬레이터처럼 시각 자극이 많은 공간에서 바닥이 출렁이는 듯한 부동성 어지럼이 심해집니다.</p>
         </div>

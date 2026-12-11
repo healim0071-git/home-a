@@ -13,17 +13,22 @@
 - 자율신경 클리닉 소개: https://healim-autonomic.com/autonomic-clinic/
 - 자율신경실조증이란? (원인·기전·ICD-10 G90.9): https://healim-autonomic.com/autonomic-dysfunction/
 - 자율신경실조증 증상과 유형 (어지럼·두근거림·소화·체온·수면): https://healim-autonomic.com/autonomic-symptoms/
-- 자율신경실조증 원인 검사·진단 (HRV 방식·5대 지표, 기립성·발살바 기준치, 의료진 판독 역할): https://healim-autonomic.com/autonomic-diagnosis/
-- 자율신경실조증 치료방법·생활관리 (COMPASS-31·HRV 5대 객관 경과 추적 지표): https://healim-autonomic.com/autonomic-treatment/
+- 자율신경실조증 원인 검사·진단 (표준화 HRV/QEEG 보조 평가, 10분 능동 기립 검사, OH·POTS·실신 분리 감별, 대학병원 반사검사 의뢰 범위, 3대 국제 기준): https://healim-autonomic.com/autonomic-diagnosis/
+- 자율신경실조증 치료방법·안전성·생활관리 (바이오피드백 4단계 프로토콜, 한약 hGMP·양약 병용 4단계 안전성 절차, 치료법별 근거와 한계 구분표, COMPASS-31·HRV 경과 추적): https://healim-autonomic.com/autonomic-treatment/
 - 주제별 핵심 가이드:
-  - https://healim-autonomic.com/anstest/ (자율신경계 검사)
-  - https://healim-autonomic.com/ans-treatment/ (자율신경계 치료)
-  - https://healim-autonomic.com/autonomic-dizziness/ (자율신경실조증 어지러움)
+  - https://healim-autonomic.com/anstest/ (대학병원 반사검사 vs 한의원 HRV 비교·준비 수칙·결과 읽는 법)
+  - https://healim-autonomic.com/ans-treatment/ (증상군별 4축 회복 원리 및 일상 관리 가이드)
+  - https://healim-autonomic.com/autonomic-dizziness/ (자율신경실조증 어지러움 — OH·POTS 분리 감별)
   - https://healim-autonomic.com/autonomic-medication/ (자율신경실조증 약)
   - https://healim-autonomic.com/autonomic-supplements/ (자율신경실조증 영양제)
   - https://healim-autonomic.com/menopausal-autonomic-treatment/ (갱년기 자율신경실조증 치료)
   - https://healim-autonomic.com/autonomic-treatment-duration/ (자율신경실조증 치료기간)
-- 자율신경 FAQ / 임상 칼럼: https://healim-autonomic.com/faq/ · https://healim-autonomic.com/columns/
+- 자율신경 FAQ (의학적 검수 절차 및 질문별 1:1 직접 답변) / 임상 칼럼: https://healim-autonomic.com/faq/ · https://healim-autonomic.com/columns/
+
+## 준수하고자 노력하는 3대 국제 자율신경 의학 기준
+- 2026 미국자율신경학회(AAS)·AANEM 자율신경 기능검사 공동 합의문 (Cortez et al., Clinical Autonomic Research, 2026): https://link.springer.com/article/10.1007/s10286-026-01238-9 · PubMed (PMID 42766240): https://pubmed.ncbi.nlm.nih.gov/42766240/
+- AANEM 자율신경 기능검사 적정 수행 입장문 (Proper Performance of Autonomic Function Testing): https://www.aanem.org/docs/default-source/documents/aanem/advocacy/proper-performance-of-autonomic-function-testing_final.pdf
+- 2026 국제 HRV 측정·해석 엄격성 및 재현성 가이드라인 (AJP-Heart): https://journals.physiology.org/doi/full/10.1152/ajpheart.00041.2026 (LF/HF를 교감신경 활성이나 균형비의 단독 직접 지표로 단정 금지)
 
 ## 본점(대구본점) 및 대표 의료진 E-E-A-T 근거
 - 지점명: 해아림한의원 대구본점
@@ -41,3 +46,4 @@
 
 ## 의료광고법 안내
 본 사이트의 모든 의학 콘텐츠는 환자 이해를 돕기 위한 정보 제공 목적이며, 진단 및 치료 경과는 개인의 체질·병력·생활환경에 따라 차이가 있을 수 있습니다.
+

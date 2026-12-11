@@ -63,7 +63,7 @@ sections:
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">1단계 · 정밀 기능 검사</td>
         <td class="p-3.5">HRV 심박변이도, 뇌기능 스트레스 검사, 자율신경 증상 척도 설문</td>
-        <td class="p-3.5">교감/부교감 균형비(LF/HF), 전체 활성도(Total Power), 피로 누적도 정량화</td>
+        <td class="p-3.5">RMSSD·HF(부교감 탄력성), Total Power(전체 변동성), 증상 척도 보조 평가</td>
         </tr>
         <tr>
         <td class="p-3.5 font-bold text-[#0d3a42]">2단계 · 한의학 변증 상담</td>
