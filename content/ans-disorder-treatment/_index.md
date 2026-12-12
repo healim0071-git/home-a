@@ -108,7 +108,7 @@ sections:
               해아림한의원의 1:1 맞춤 자율신경계이상치료 치료 체계
             </h2>
             <p class="text-slate-100 text-sm md:text-base leading-relaxed mb-6" style="color: #f1f5f9 !important;">
-              해아림한의원은 16년 임상 노하우와 전국 16개 네트워크를 바탕으로 한방신경정신과 전문의와 한의학 박사 등이 심도 있는 자율신경계이상치료를 펼칩니다. 재발 가능성을 낮추고 환자의 삶의 질을 온전히 회복시키는 데 전력을 다합니다.
+              해아림한의원은 16년 임상 노하우와 전국 16개 네트워크를 바탕으로 한방신경정신과 전문의 및 한방신경정신과 박사 등이 심도 있는 자율신경계이상치료를 펼칩니다. 재발 가능성을 낮추고 환자의 삶의 질을 온전히 회복시키는 데 전력을 다합니다.
             </p>
             <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
               <div class="bg-white/10 backdrop-blur-xs p-3 rounded-lg border border-white/10">
