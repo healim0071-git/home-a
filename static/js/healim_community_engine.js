@@ -9,7 +9,7 @@
             if (window.__HEALIM_COMMUNITY_ENGINE_LOADED) return;
             window.__HEALIM_COMMUNITY_ENGINE_LOADED = true;
           }
-          var CACHE_RESET_KEY = 'healim_ssot_unified_v20261215_rev3';
+          var CACHE_RESET_KEY = 'healim_ssot_unified_v20261215_col7';
 
           function isManualUserPostForCleanup(p) {
             if (!p || !p.id) return false;

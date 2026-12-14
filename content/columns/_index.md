@@ -79,6 +79,55 @@ sections:
         </tr>
         </thead>
         <tbody id="columnListContainer">
+        <tr onclick="openDetailModal('columns', 'col-hub-85-1797211200000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">85</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">자율신경실조증 검사 중 기립 혈압·심박 검사와 HRV 검사는 어떤 차이가 있나요?</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.14</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">218</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-84-1796952000000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">84</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">기립성 저혈압과 기립성 빈맥증후군(POTS), 증상은 비슷한데 어떻게 구분하나요?</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.11</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">234</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-83-1796865600000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">83</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">식사 후마다 명치 답답함과 어지럼증이 반복되던 40대 자율신경성 소화불량·기립성 어지럼 사례</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.10</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">249</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-82-1796779200000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">82</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">자율신경실조증이 있을 때 유산소 운동을 하면 오히려 어지럽고 가슴이 뛰는 이유는 무엇인가요?</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.09</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">261</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-81-1796520000000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">81</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">갱년기 안면홍조와 식은땀, 단순 호르몬 변화인가요 자율신경실조증인가요?</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.06</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">274</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-80-1796433600000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">80</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">오후만 되면 손발은 차갑고 얼굴로 열이 치솟던 30대 직장인 체온조절 실조 관리 사례</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.05</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">289</td>
+        </tr>
+        <tr onclick="openDetailModal('columns', 'col-hub-79-1796260800000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
+          <td class="col-th-num" style="text-align: center; color: #888;">79</td>
+          <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">자율신경실조증 한약 복용 시 기존에 먹던 혈압약·신경안정제와 병행해도 괜찮을까요?</td>
+          <td class="col-desktop-only" style="text-align: center; color: #555;">해아림한의원</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">2026.12.03</td>
+          <td class="col-desktop-only" style="text-align: center; color: #888;">304</td>
+        </tr>
         <tr onclick="openDetailModal('columns', 'col-hub-78-1795048285000')" class="cursor-pointer hover:bg-[#f6fafb] transition-colors">
           <td class="col-th-num" style="text-align: center; color: #888;">78</td>
           <td class="col-th-title font-medium text-[#0d3a42] hover:text-[#1c6e78]">7시간 이상 푹 자도 아침에 개운하지 않고 온종일 몽롱한데 이것도 불면증 증상일까요?</td>
@@ -696,9 +745,9 @@ sections:
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
         <script src="/js/auto_faq_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/auto_column_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/auto_review_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/healim_cloud_db.js?v=20261206_noimg" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261215_col7" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261215_col7" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261215_col7" defer></script>
         <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
-        <script src="/js/healim_community_engine.js?v=20261206_noimg" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261215_col7" defer></script>
 ---
