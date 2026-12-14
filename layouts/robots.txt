@@ -1,4 +1,4 @@
-﻿# -----------------------------------------------------------------------------
+# -----------------------------------------------------------------------------
 # Healim Autonomic Clinic Robots.txt
 # Optimized for Google, Naver, and Generative AI Search Engines (GEO & AEO)
 # -----------------------------------------------------------------------------
@@ -60,5 +60,5 @@ Allow: /
 
 # Sitemaps, RSS Feeds & LLMs Entity Summary
 Sitemap: https://healim-autonomic.com/sitemap.xml
-Sitemap: https://healim-autonomic.com/rss.xml
+# RSS Feed: https://healim-autonomic.com/index.xml
 # LLMs Entity Summary: https://healim-autonomic.com/llms.txt
