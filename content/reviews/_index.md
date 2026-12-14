@@ -110,6 +110,39 @@ sections:
               <span>2026.12.02</span>
             </div>
           </div>
+          <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-20261119-1795072200000')">
+            <div class="flex items-center gap-3">
+              <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">오후만 되면 맥박이 빨라지고 가슴이 답답해 숨을 몰아쉬던 자율신경 실조 회복 후기</h4>
+            </div>
+            <div class="text-xs text-[#888888] flex items-center gap-2">
+              <span>30대 직장인 조OO 님</span>
+              <span>·</span>
+              <span>2026.11.19</span>
+            </div>
+          </div>
+          <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-20261023-1792733700000')">
+            <div class="flex items-center gap-3">
+              <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">오한과 얼굴 열감이 번갈아 찾아오고 머리가 무겁던 자율신경 체온 이상 호전 후기</h4>
+            </div>
+            <div class="text-xs text-[#888888] flex items-center gap-2">
+              <span>40대 자영업 윤OO 님</span>
+              <span>·</span>
+              <span>2026.10.23</span>
+            </div>
+          </div>
+          <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-20261011-1791685200000')">
+            <div class="flex items-center gap-3">
+              <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">식후 울렁거림과 일어설 때 눈앞이 아찔하던 자율신경 불균형, 일상이 편안해졌습니다</h4>
+            </div>
+            <div class="text-xs text-[#888888] flex items-center gap-2">
+              <span>50대 주부 임OO 님</span>
+              <span>·</span>
+              <span>2026.10.11</span>
+            </div>
+          </div>
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-1-1788860000000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
@@ -897,8 +930,8 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <script src="/js/auto_faq_engine.js?v=20261206_noimg" defer></script>
         <script src="/js/auto_column_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/auto_review_engine.js?v=20261215_ans" defer></script>
-        <script src="/js/healim_cloud_db.js?v=20261215_ans" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261215_rev3" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261215_rev3" defer></script>
         <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
-        <script src="/js/healim_community_engine.js?v=20261215_ans" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261215_rev3" defer></script>
 ---

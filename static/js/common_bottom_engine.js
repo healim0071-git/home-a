@@ -8,7 +8,7 @@
 
       // One-time SSOT cache cleanup across PC & Mobile (v20261120)
       try {
-        var BOTTOM_RESET_KEY = 'healim_ssot_unified_v20261215_ans';
+        var BOTTOM_RESET_KEY = 'healim_ssot_unified_v20261215_rev3';
         if (!localStorage.getItem(BOTTOM_RESET_KEY)) {
           ['faq', 'columns', 'reviews'].forEach(function(bk) {
             localStorage.removeItem('healim_board_' + bk);
