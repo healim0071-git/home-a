@@ -194,6 +194,29 @@
       <!-- 6-Review Grid -->
       <div id="commonBottomReviewsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mb-8">
         <!-- Review 1 -->
+        <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-0-1796173200000')">
+          <div class="relative overflow-hidden h-44 bg-slate-100">
+            <img src="/images/reviews/review_3.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
+            <div class="absolute top-3 left-3 bg-[#0d3a42]/80 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">
+              🔒 의료법 보호 흐림처리
+            </div>
+          </div>
+          <div class="p-5 flex flex-col flex-grow">
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">위장장애 &amp; 미주신경</span>
+            <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
+              신경성 위염으로 밥 한 숟가락 넘기기 힘들던 소화불량 회복 후기
+            </h3>
+            <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
+              조금만 스트레스를 받으면 명치가 돌처럼 굳고 헛구역질이 났습니다. 위내시경은 깨끗한데 살이 7kg이나 빠져 기력이 바닥이었습니다. 해아림에서 위장과 뇌를 잇는 미주신경 조절 치...
+            </p>
+            <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
+              <span>20대 취준생 박OO 님 · 2026.12.02</span>
+              <a href="/reviews/?id=rev-0-1796173200000" onclick="event.preventDefault(); event.stopPropagation(); openCommonBottomDetail('reviews', 'rev-0-1796173200000')" class="text-[#1c6e78] font-semibold hover:underline">상세보기 &gt;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-1-1788860000000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_1.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -202,12 +225,12 @@
             </div>
           </div>
           <div class="p-5 flex flex-col flex-grow">
-            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">가슴두근거림 & 공황</span>
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">가슴두근거림 &amp; 공황</span>
             <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
               응급실만 세 번 갔는데 한약과 훈련으로 완전히 회복되었습니다
             </h3>
             <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              출근길 지하철에서 가슴이 터질 듯 뛰고 숨이 막혀 응급실을 세 번이나 반복해 실려갔습니다. 심장내과와 뇌 검사상 "이상 없다", "신경성이다"라는 말만 들어 하루하루가 생지옥 같았습니다. 해아림 맞...
+              출근길 지하철에서 가슴이 터질 듯 뛰고 숨이 막혀 응급실을 세 번이나 반복해 실려갔습니다. 심장내과와 뇌 검사상 &quot;이상 없다&quot;, &quot;신경성이다&quot;라는 말만 들어 하루하루가 생지옥 ...
             </p>
             <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>30대 직장인 김OO 님 · 2026.09.04</span>
@@ -216,7 +239,7 @@
           </div>
         </div>
 
-        <!-- Review 2 -->
+        <!-- Review 3 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-2-1788850000000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_2.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -225,12 +248,12 @@
             </div>
           </div>
           <div class="p-5 flex flex-col flex-grow">
-            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">만성 어지럼증 & 불면</span>
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">만성 어지럼증 &amp; 자율신경</span>
             <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
-              배를 탄 듯 흔들리던 머리가 맑아지고 밤에 푹 잡니다
+              배를 탄 듯 흔들리던 머리가 맑아지고 야간 가슴 두근거림도 가라앉았습니다
             </h3>
             <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              1년 넘게 머리가 멍하고 땅이 푹 꺼지듯 흔들려 외출조차 두려웠습니다. 밤에도 교감신경이 가라앉지 않아 1~2시간 간격으로 깼습니다. 이비인후과 이석증 검사도 정상이어서 자율신경 클리닉을 찾게 되었...
+              1년 넘게 머리가 멍하고 땅이 푹 꺼지듯 흔들려 외출조차 두려웠습니다. 조금만 피곤해도 교감신경이 과민해져 가슴이 두근거리고 머리가 멍했습니다. 이비인후과 이석증 검사도 정상이...
             </p>
             <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>50대 주부 박OO 님 · 2026.09.01</span>
@@ -239,7 +262,7 @@
           </div>
         </div>
 
-        <!-- Review 3 -->
+        <!-- Review 4 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-3-1788840000000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_3.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -248,12 +271,12 @@
             </div>
           </div>
           <div class="p-5 flex flex-col flex-grow">
-            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">위장장애 & 담적</span>
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">위장장애 &amp; 담적</span>
             <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
               신경성 위염, 소화불량으로 10kg 빠졌는데 자율신경 치료 후 밥을 맛있게 먹습니다
             </h3>
             <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              조금만 스트레스를 받으면 체하고 명치가 돌처럼 굳었습니다. 위내시경을 해도 가벼운 위염뿐이라는데 살이 10kg이나 빠져 기력이 바닥이었습니다. 위장의 연동 운동을 조절하는 미주신경 기능이 떨어져 있...
+              조금만 스트레스를 받으면 체하고 명치가 돌처럼 굳었습니다. 위내시경을 해도 가벼운 위염뿐이라는데 살이 10kg이나 빠져 기력이 바닥이었습니다. 위장의 연동 운동을 조절하는 미주...
             </p>
             <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>40대 자영업 이OO 님 · 2026.08.27</span>
@@ -262,7 +285,7 @@
           </div>
         </div>
 
-        <!-- Review 4 -->
+        <!-- Review 5 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-4-1788830000000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_4.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -276,7 +299,7 @@
               머리 열감, 손발 시림, 숨막힘... 온몸이 아팠는데 체질 한약 복용 후 안정을 찾았습니다
             </h3>
             <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              시험 준비 스트레스로 머리로는 열이 뻗치는데 손발은 얼음장처럼 차갑고, 숨을 깊게 들이쉬지 못해 얕은 숨만 쉬었습니다. 온몸에 감각 이상이 와서 우울증까지 왔었습니다. 해아림 원장님께서 자율신경 불...
+              시험 준비 스트레스로 머리로는 열이 뻗치는데 손발은 얼음장처럼 차갑고, 숨을 깊게 들이쉬지 못해 얕은 숨만 쉬었습니다. 온몸에 감각 이상이 와서 우울증까지 왔었습니다. 해아림 ...
             </p>
             <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>20대 취준생 최OO 님 · 2026.08.22</span>
@@ -285,7 +308,7 @@
           </div>
         </div>
 
-        <!-- Review 5 -->
+        <!-- Review 6 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-5-1788820000000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_5.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -294,12 +317,12 @@
             </div>
           </div>
           <div class="p-5 flex flex-col flex-grow">
-            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">만성피로 & 기립성저혈압</span>
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">만성피로 &amp; 기립성저혈압</span>
             <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
               기립성 어지럼증과 지독한 만성피로, 해아림 맞춤 한약으로 활력 회복
             </h3>
             <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              아침마다 일어나기 힘들고 자리에서 일어설 때마다 눈앞이 캄캄해지는 기립성 빈맥과 어지럼증에 시달렸습니다. 만성피로로 인해 회사 업무 집중이 불가능할 정도였습니다. 해아림에서 자율신경 검사와 체질 진...
+              아침마다 일어나기 힘들고 자리에서 일어설 때마다 눈앞이 캄캄해지는 기립성 빈맥과 어지럼증에 시달렸습니다. 만성피로로 인해 회사 업무 집중이 불가능할 정도였습니다. 해아림에서 자...
             </p>
             <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
               <span>30대 연구원 정OO 님 · 2026.08.16</span>
@@ -307,30 +330,6 @@
             </div>
           </div>
         </div>
-
-        <!-- Review 6 -->
-        <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-6-1788810000000')">
-          <div class="relative overflow-hidden h-44 bg-slate-100">
-            <img src="/images/reviews/review_6.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
-            <div class="absolute top-3 left-3 bg-[#0d3a42]/80 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">
-              🔒 의료법 보호 흐림처리
-            </div>
-          </div>
-          <div class="p-5 flex flex-col flex-grow">
-            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">두통 & 이명 & 긴장</span>
-            <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
-              신경성 두통과 귀에서 나던 이명 소리가 맑아졌습니다
-            </h3>
-            <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
-              목과 어깨가 돌덩이처럼 굳으면서 뒤통수가 찌릿찌릿 쑤시는 신경성 긴장성 두통과 삐- 소리의 이명이 끊이지 않았습니다. 진통제를 아무리 먹어도 낫지 않았습니다. 해아림 원장님께서 후두하근 긴장과 뇌척...
-            </p>
-            <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
-              <span>40대 교사 강OO 님 · 2026.08.10</span>
-              <a href="/reviews/?id=rev-6-1788810000000" onclick="event.preventDefault(); event.stopPropagation(); openCommonBottomDetail('reviews', 'rev-6-1788810000000')" class="text-[#1c6e78] font-semibold hover:underline">상세보기 &gt;</a>
-            </div>
-          </div>
-        </div>
-
       </div>
       <div class="text-center">
         <a href="/reviews/" onclick="handleBottomMoreClick(event, 'reviews')" class="btn-healim">
@@ -554,8 +553,9 @@
 {{- $isCommunityPage := in (slice "/columns/" "/faq/" "/reviews/" "/youtube/") .RelPermalink -}}
 {{- $isAdminPage := eq .RelPermalink "/admin/" -}}
 {{- if and (not $isCommunityPage) (not $isAdminPage) -}}
-    <script src="/js/healim_cloud_db.js?v=20261206_noimg" defer></script>
+    <script src="/js/auto_review_engine.js?v=20261215_ans" defer></script>
+    <script src="/js/healim_cloud_db.js?v=20261215_ans" defer></script>
 {{- end -}}
-    <script src="/js/common_bottom_engine.js?v=20261211" defer></script>
+    <script src="/js/common_bottom_engine.js?v=20261215_ans" defer></script>
   </div>
 </div>

@@ -86,10 +86,10 @@ sections:
         간편 로그인 또는 회원가입 후 진솔한 실제 치료후기를 확인하세요.
         </p>
         <div class="gate-actions">
-        <a href="/login/?back_url=L3Jldmlld3M=" id="btnGateLogin" class="btn-gate-login">
+        <a href="/login/?back_url=L3Jldmlld3M=" rel="nofollow" id="btnGateLogin" class="btn-gate-login">
         🔑 로그인하기
         </a>
-        <a href="/site_join_type_choice/?back_url=L3Jldmlld3M=" id="btnGateJoin" class="btn-gate-join">
+        <a href="/site_join_type_choice/?back_url=L3Jldmlld3M=" rel="nofollow" id="btnGateJoin" class="btn-gate-join">
         회원가입
         </a>
         </div>
@@ -99,6 +99,17 @@ sections:
         <!-- Review Rows Table & Pagination (Blurred when locked) -->
         <div class="review-blurred-content bg-white" style="min-height: 480px;">
         <div id="reviewListContainer" class="healim-reviews-table">
+          <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-0-1796173200000')">
+            <div class="flex items-center gap-3">
+              <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">신경성 위염으로 밥 한 숟가락 넘기기 힘들던 소화불량 회복 후기</h4>
+            </div>
+            <div class="text-xs text-[#888888] flex items-center gap-2">
+              <span>20대 취준생 박OO 님</span>
+              <span>·</span>
+              <span>2026.12.02</span>
+            </div>
+          </div>
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-1-1788860000000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
@@ -113,7 +124,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-2-1788850000000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">배를 탄 듯 흔들리던 머리가 맑아지고 밤에 푹 잡니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">배를 탄 듯 흔들리던 머리가 맑아지고 야간 가슴 두근거림도 가라앉았습니다</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>50대 주부 박OO 님</span>
@@ -212,7 +223,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-clinical-2-1763942400000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">배를 탄 듯 붕 뜨고 흔들리는 어지럼증과 불면증, 한약과 약침으로 10년 만에 숙면을 취합니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">배를 탄 듯 붕 뜨고 흔들리던 만성 어지럼증과 두중감, 한약과 약침으로 중심을 되찾았습니다</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>40대 전문직 이OO 님</span>
@@ -278,7 +289,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-auto-hist-5-1730635440000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">수면제 없이는 1시간도 못 자던 5년 불면증, 자연 수면 리듬을 회복했습니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">검사상 이상 없는데 하루에도 몇 번씩 혈압이 출렁이고 어지럽던 자율신경실조증 회복기</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>50대 자영업 윤OO 님</span>
@@ -465,7 +476,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-add-8-1650153600000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">밤새 뒤척이고 1시간마다 깨어나 퀭하던 3년 불면증, 교감신경 안정 한약 복용 2주 만에 숙면을 취합니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">식사하거나 조금만 움직여도 머리와 등에서 식은땀이 쏟아지던 자율신경 발한이상 호전 후기</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>40대 교사 조OO 님</span>
@@ -641,7 +652,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-auto-hist-20-1524226740000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">밤새 30분 간격으로 깨며 시계만 보던 악몽 같은 불면증에서 해방되었습니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">한여름에도 손발이 얼음장처럼 시리고 오후만 되면 기력이 뚝 떨어지던 자율신경 회복기</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>40대 자영업 문OO 님</span>
@@ -762,7 +773,7 @@ sections:
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-clinical-14-1376870400000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
-              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">엘리베이터도 못 탈 만큼 심각했던 회전성 어지럼증과 3년 불면증, 한방 치료로 안정적으로 회복했습니다</h4>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">엘리베이터도 못 탈 만큼 심각했던 회전성 어지럼증과 자율신경 실조, 안정적으로 회복했습니다</h4>
             </div>
             <div class="text-xs text-[#888888] flex items-center gap-2">
               <span>40대 주부 권OO 님</span>
@@ -886,8 +897,8 @@ sections:
         ══════════════════════════════════════════════════════════════ -->
         <script src="/js/auto_faq_engine.js?v=20261206_noimg" defer></script>
         <script src="/js/auto_column_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/auto_review_engine.js?v=20261206_noimg" defer></script>
-        <script src="/js/healim_cloud_db.js?v=20261206_noimg" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261215_ans" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261215_ans" defer></script>
         <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
-        <script src="/js/healim_community_engine.js?v=20261206_noimg" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261215_ans" defer></script>
 ---

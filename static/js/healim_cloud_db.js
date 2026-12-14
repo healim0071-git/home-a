@@ -17,7 +17,7 @@
 
   var DEFAULT_CLOUD_DB_URL = '';
   var STORAGE_KEY_CONFIG = 'healim_cloud_db_custom_url';
-  var HUB_ASSET_VERSION = '20261206_noimg';
+  var HUB_ASSET_VERSION = '20261215_ans';
   var HUB_TTL_MS = 60000;
 
   var callbacks = [];

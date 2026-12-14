@@ -9,11 +9,17 @@
             if (window.__HEALIM_COMMUNITY_ENGINE_LOADED) return;
             window.__HEALIM_COMMUNITY_ENGINE_LOADED = true;
           }
-          var CACHE_RESET_KEY = 'healim_ssot_unified_v20261120';
+          var CACHE_RESET_KEY = 'healim_ssot_unified_v20261215_ans';
 
           function isManualUserPostForCleanup(p) {
             if (!p || !p.id) return false;
             var strId = String(p.id);
+            if (p.isAutoPublished === true || p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
+              return false;
+            }
+            if (p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) {
+              return false;
+            }
             if (p.isEdited === true || p.isManualCustom === true) return true;
             if (p.isCustom === true && !p.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
               return true;
@@ -46,6 +52,7 @@
               localStorage.removeItem('healim_auto_faq_state');
               localStorage.removeItem('healim_auto_column_state');
               localStorage.removeItem('healim_auto_review_state');
+              localStorage.removeItem('healim_auto_reviews_state');
               localStorage.removeItem('healim_dynamic_faq_pool');
               localStorage.removeItem('healim_dynamic_column_pool');
               localStorage.removeItem('healim_dynamic_review_pool');
