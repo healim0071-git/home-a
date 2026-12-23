@@ -461,7 +461,7 @@ sections:
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
         <script src="/js/auto_faq_engine.js?v=20261215_ssot2" defer></script>
-        <script src="/js/auto_column_engine.js?v=20261215_ssot2" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261223_story" defer></script>
         <script src="/js/auto_review_engine.js?v=20261215_ssot2" defer></script>
         <script src="/js/healim_cloud_db.js?v=20261215_ssot2" defer></script>
         <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
