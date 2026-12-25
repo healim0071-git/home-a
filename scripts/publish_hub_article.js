@@ -18,6 +18,7 @@ const ROOT_DIR = path.join(__dirname, '..');
 const DATA_HUB_PATH = path.join(ROOT_DIR, 'data', 'healim_community_hub.json');
 const STATIC_HUB_PATH = path.join(ROOT_DIR, 'static', 'data', 'healim_community_hub.json');
 const CLOUD_DB_PATH = path.join(ROOT_DIR, 'static', 'js', 'healim_cloud_db.js');
+const COMMUNITY_ENGINE_PATH = path.join(ROOT_DIR, 'static', 'js', 'healim_community_engine.js');
 const BOTTOM_ENGINE_PATH = path.join(ROOT_DIR, 'static', 'js', 'common_bottom_engine.js');
 
 const KST_OFFSET_MS = 9 * 60 * 60 * 1000;
@@ -83,6 +84,11 @@ function bumpCacheStamp(nowTs) {
     btm = btm.replace(/healim_community_hub\.json\?v=[A-Za-z0-9_]+/g, `healim_community_hub.json?v=${stamp}`);
     fs.writeFileSync(BOTTOM_ENGINE_PATH, btm, 'utf8');
   }
+  if (fs.existsSync(COMMUNITY_ENGINE_PATH)) {
+    let cm = fs.readFileSync(COMMUNITY_ENGINE_PATH, 'utf8');
+    cm = cm.replace(/healim_community_hub\.json\?v=[A-Za-z0-9_]+/g, `healim_community_hub.json?v=${stamp}`);
+    fs.writeFileSync(COMMUNITY_ENGINE_PATH, cm, 'utf8');
+  }
 }
 
 function main() {
@@ -99,7 +105,7 @@ function main() {
     if (!post) throw new Error('발행 가능한 미중복 자율신경 치료후기가 없습니다.');
     const finalPost = {
       id: `rev-hub-${(hub.reviews || []).length + 1}-${nowTs}`,
-      poolId: post.poolId,
+      sourcePoolId: post.sourcePoolId || post.poolId,
       category: post.category || '자율신경 치료후기',
       author: post.author,
       date: dateStr,
@@ -142,7 +148,7 @@ function main() {
       if (!raw) throw new Error('발행 가능한 미중복 자율신경 칼럼이 없습니다.');
       post = {
         id: `col-hub-${(hub.columns || []).length + 1}-${nowTs}`,
-        poolId: raw.poolId,
+        sourcePoolId: raw.sourcePoolId || raw.poolId,
         category: '칼럼',
         author: '해아림한의원',
         date: dateStr,
@@ -166,7 +172,7 @@ function main() {
     if (!raw) throw new Error('발행 가능한 미중복 자율신경 FAQ가 없습니다.');
     const post = {
       id: `faq-hub-${(hub.faq || []).length + 1}-${nowTs}`,
-      poolId: raw.poolId,
+      sourcePoolId: raw.sourcePoolId || raw.poolId,
       category: raw.category || '자율신경FAQ',
       author: '해아림한의원',
       date: dateStr,
@@ -199,3 +205,4 @@ function main() {
 }
 
 main();
+

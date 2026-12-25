@@ -99,6 +99,17 @@ sections:
         <!-- Review Rows Table & Pagination (Blurred when locked) -->
         <div class="review-blurred-content bg-white" style="min-height: 480px;">
         <div id="reviewListContainer" class="healim-reviews-table">
+          <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-hub-70-1798194101496')">
+            <div class="flex items-center gap-3">
+              <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
+              <h4 class="text-sm font-bold text-[#0d3a42] hover:text-[#1c6e78]">누우면 심장이 쿵쿵 울리고 숨이 가쁘던 야간 교감신경 항진, 평온을 찾았습니다</h4>
+            </div>
+            <div class="text-xs text-[#888888] flex items-center gap-2">
+              <span>40대 주부 이OO 님</span>
+              <span>·</span>
+              <span>2026.12.25</span>
+            </div>
+          </div>
           <div class="review-row-item p-4 border-b border-[#f0f4f5] hover:bg-[#fafcfc] transition-colors flex items-center justify-between cursor-pointer" onclick="openDetailModal('reviews', 'rev-0-1796173200000')">
             <div class="flex items-center gap-3">
               <span class="text-xs px-2 py-0.5 rounded bg-[#f2f6f7] text-[#1c6e78] font-semibold">치료후기</span>
@@ -928,10 +939,10 @@ sections:
         <!-- ══════════════════════════════════════════════════════════════
         COMMUNITY ENGINES & REAL-TIME SYNCHRONIZATION
         ══════════════════════════════════════════════════════════════ -->
-        <script src="/js/auto_faq_engine.js?v=20261225_instant2" defer></script>
-        <script src="/js/auto_column_engine.js?v=20261225_instant2" defer></script>
-        <script src="/js/auto_review_engine.js?v=20261225_instant2" defer></script>
-        <script src="/js/healim_cloud_db.js?v=20261225_instant2" defer></script>
+        <script src="/js/auto_faq_engine.js?v=20261225_rev71" defer></script>
+        <script src="/js/auto_column_engine.js?v=20261225_rev71" defer></script>
+        <script src="/js/auto_review_engine.js?v=20261225_rev71" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261225_rev71" defer></script>
         <script src="/js/healim_admin_modals.js?v=20261212" defer></script>
-        <script src="/js/healim_community_engine.js?v=20261225_instant2" defer></script>
+        <script src="/js/healim_community_engine.js?v=20261225_rev71" defer></script>
 ---

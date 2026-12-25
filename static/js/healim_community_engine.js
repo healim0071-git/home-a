@@ -557,6 +557,18 @@
 
         var defaultReviewsData = [
   {
+    "id": "rev-hub-70-1798194101496",
+    "sourcePoolId": "pool-rev-2",
+    "category": "야간 심계항진/교감신경",
+    "author": "40대 주부 이OO 님",
+    "date": "2026.12.25",
+    "views": 187,
+    "image": "/images/reviews/review_2.jpg",
+    "title": "누우면 심장이 쿵쿵 울리고 숨이 가쁘던 야간 교감신경 항진, 평온을 찾았습니다",
+    "summary": "조용히 자리에 누우면 가슴속에서 심장이 쿵쿵 울리며 맥박이 빨라지고, 숨이 얕아지며 식은땀이 났습니다. 심장내과 검사에서는 정상이었으나 해아림한의원의 자율신경 치료 후 밤에도 맥박이 차분하게 안정되었습니다.",
+    "content": "조용히 자리에 누우면 가슴속에서 심장이 쿵쿵 울리며 맥박이 빨라지고, 숨이 얕아지며 식은땀이 났습니다. 심장내과 24시간 홀터 검사와 심초음파에서는 정상이라는 말뿐이었고, 검사상 이상이 없는데도 반복되는 두근거림 때문에 매일이 불안했습니다.\n\n해아림한의원에서 과민해진 교감신경의 야간 흥분 반응을 진정시키는 자율신경 치료를 받았습니다. 원장님의 세심한 문진과 체계적인 신경 안정 관리를 받으며, 가슴을 짓누르던 두근거림과 답답함이 서서히 가라앉았습니다. 이제는 밤에 누워도 맥박이 차분하게 유지되고 온 가족과 평온한 일상을 보내고 있습니다. 진심으로 감사드립니다."
+  },
+  {
     "id": "rev-0-1796173200000",
     "category": "위장장애 & 미주신경",
     "author": "20대 취준생 박OO 님",
@@ -2266,19 +2278,6 @@
     "image": "",
     "title": "술 마신 날이면 새벽에 심장이 터질 듯 뛰어 잠에서 깨던 40대 직장인 치료사례",
     "summary": "음주 후 잠들었다가 새벽에 심장이 요동치며 식은땀과 공포감으로 깨어나는 야간 교감신경 반동 현상의 생리학적 원인과 대처법을 설명합니다.",
-    "content": "안녕하세요. 해아림한의원입니다.\n\n\"잠이 안 오고 가슴이 답답해서 맥주 한 캔을 마셨더니 기분도 나른해지고 금방 잠에 빠져들었습니다. 그런데 정확히 3시간 뒤인 새벽 2시 반, 심장이 가슴을 뚫고 나올 듯 쿵쾅거리고 숨이 턱 막히며 온몸이 땀으로 흠뻑 젖은 채 번쩍 눈이 떠졌습니다. 죽을 것 같은 공포감에 손발이 덜덜 떨려 응급실로 달려갔지만 심전도는 정상이라고 합니다. 왜 술만 마시면 새벽마다 이런 끔찍한 발작이 올까요?\" 불면과 불안을 잊기 위해 술을 수면제 대신 삼았다가 극심한 야간 발작을 경험하고 진료실을 찾으시는 분들의 절규입니다.\n\n많은 분들이 알코올을 단순한 '신경 안정제'나 '수면 유도제'로 착각하곤 합니다. 술을 마시면 에탄올이 뇌의 억제성 수용체인 GABA를 자극하고 흥분성 글루타메이트 수용체를 일시적으로 마취시키기 때문에, 마신 직후에는 긴장이 풀리고 나른해지며 잠이 쏟아지는 것처럼 느껴지는 것이 사실입니다. 그러나 이것은 자연스러운 생리적 수면이 아니라 알코올에 의한 '뇌 신경세포의 화학적 혼수(마취)' 상태에 불과합니다.\n\n진짜 위기는 음주 후 3~4시간이 경과하여 간에서 알코올이 1차 독성 물질인 '아세트알데하이드(Acetaldehyde)'로 분해되는 시점부터 폭발합니다. 뇌를 억누르고 있던 마취 효과가 사라지는 순간, 억압되어 있던 뇌 신경계가 극단적으로 튀어 오르는 **'야간 반동성 교감신경 폭풍(Rebound Sympathetic Storm)'**이 발생합니다. \n\n이때 부신에서는 평소 낮 시간의 서너 배에 달하는 아드레날린과 노르에피네프린을 혈관 속으로 한꺼번에 쏟아붓습니다. 뇌는 깊은 서파(Slow-wave) 수면으로 진입하지 못한 채 렘수면과 얕은 각성 단계에서 갇혀 버리고, 급격한 혈관 수축과 심박동 폭주로 인해 환자는 질식할 것 같은 공포감과 함께 강제로 잠에서 깨어나게 됩니다. 여기에 알코올의 이뇨 작용으로 인한 뇌 탈수와 미네랄 고갈이 겹치면서 뇌신경 세포는 극심한 허혈성 스트레스에 직면합니다. 만약 자율신경실조증 환자가 지속적으로 음주를 반복한다면 신경계 회복의 기회는 영원히 박탈당하게 됩니다.\n\n한방 치료에서는 알코올 독소로 찌든 간의 화(火)를 식히고 신경계의 메마른 진액을 보충하는 갈근, 지구자, 황금, 백자인 등의 해독청열(解毒淸熱) 한약 처방을 가동합니다. 밤사이 뇌세포를 들쑤시는 교감신경의 반동 스파크를 차분히 잠재우고 뇌간의 미주신경 전도력을 회복시킴으로써, 약물이나 알코올의 힘을 빌리지 않고도 자연스러운 숙면과 평온한 맥박을 되찾아 드립니다.\n\n[자율신경실조증 검사 알아보기](https://healim-autonomic.com/autonomic-diagnosis)\n\n[자율신경실조증 치료방법 알아보기](https://healim-autonomic.com/autonomic-treatment)\n\n[전국 지점 안내](https://www.healim.com)",
-    "isAutoPublished": true
-  },
-  {
-    "id": "col-p51-28-1790121600000",
-    "poolId": "col-auto-18",
-    "category": "칼럼",
-    "author": "해아림한의원",
-    "date": "2026.09.24",
-    "views": 295,
-    "image": "",
-    "title": "긴장하면 배가 부글거리고 설사하며 공황이 오던 30대 과민대장증후군 치료사례",
-    "summary": "소화불량, 복부 팽만, 잦은 설사가 있을 때 불안감과 우울감이 함께 찾아오는 이유, 장과 뇌를 잇는 장신경계와 세로토닌 회복 치료법입니다.",
     "content": "안녕하세요. 해아림한의원입니다.\n\n\"이상하게 소화가 안 되고 배에 가스가 가득 차는 날이면 어김없이 마음이 한없이 가라앉고 사소한 일에도 심장이 덜컥거리며 불안해집니다. 반대로 마음이 편안할 때는 밥도 잘 넘어가고 속도 편합니다. 정신과에서는 마음의 병이라 하고, 소화기내과에서는 과민대장증후군이라는데, 뇌와 뱃속 장기는 도대체 어떤 끈으로 연결되어 있는 걸까요?\" 진료실에서 만성 위장병과 공황·불안을 동시에 앓고 계신 수많은 복합 증상 환자분들이 공통적으로 제기하시는 의문입니다.\n\n현대 신경과학과 소화기내과학의 융합 연구가 밝혀낸 가장 놀라운 진실은 **'장(Gut)이 곧 제2의 뇌(Second Brain)'**라는 사실입니다. 우리 장벽에는 뇌 다음으로 많은 5억 개 이상의 신경세포가 밀집된 '장관신경계(ENS)'가 독자적으로 구축되어 있으며, 행복과 평온함을 느끼게 해주는 신경전달물질인 **세로토닌(Serotonin)의 90% 이상이 뇌가 아닌 바로 장 점막에서 합성**됩니다.\n\n만성 스트레스와 불규칙한 식습관, 항생제 오남용으로 자율신경 균형이 무너지면, 위장으로 가야 할 혈류가 차단되면서 장 점막의 상피세포 결합부위(Tight Junction)가 느슨하게 벌어지는 '장누수 증후군(Leaky Gut Syndrome)'이 촉발됩니다. 미처 소화되지 않은 고분자 음식물 찌꺼기와 장내 유해균이 뿜어내는 내독소(LPS, Lipopolysaccharide)가 벌어진 틈을 타고 혈류 속으로 여과 없이 쏟아져 들어옵니다. 이 독소들은 혈관을 타고 온몸을 돌며 전신 미세 염증을 유발하고, 혈액-뇌 장벽(BBB)을 통과하여 뇌의 미세아교세포(Microglia)를 자극해 '신경염증(Neuroinflammation)'을 일으킵니다.\n\n더욱 치명적인 것은 장내 환경이 황폐화되면 트립토판에서 세로토닌을 합성하는 경로가 차단되어 신경 독성 물질인 퀴놀린산(Quinolinic Acid)으로 변환된다는 점입니다. 그 결과 뇌는 심각한 세로토닌 기근에 빠져 불안증, 우울감, 강박증, 공황발작을 겪게 되고, 장은 장대로 복통, 설사, 변비, 가스 참의 연쇄 파탄에 직면합니다. 뇌와 장을 잇는 제10뇌신경인 미주신경(Vagus Nerve)을 통해 뇌의 스트레스가 장으로, 장의 염증 신호가 다시 뇌로 되먹임되는 지독한 양방향 악순환이 완성되는 것입니다.\n\n한의학에서는 수천 년 전부터 '비위(脾胃)는 기혈생화지원(氣血生化之源)'이라 하여 모든 신경과 혈액의 체계적 조절 에너지가 소화기에서 만들어진다고 강조해 왔습니다. 치료는 뇌만 보거나 장만 보아서는 지속적인 안정을 얻기 어렵습니다. 곽향정기산, 반하사심탕 등을 통해 장내 독소를 배출하고 느슨해진 장 점막의 면역 장벽을 복원함과 동시에, 뇌간의 긴장을 이완시키는 CST 추나요법으로 미주신경의 전도성을 살려내야 합니다. 장이 따뜻해지고 편안해질 때, 비로소 뇌의 불안과 공포가 씻은 듯 걷히고 잔잔한 일상의 행복이 찾아옵니다.\n\n[자율신경실조증 검사 알아보기](https://healim-autonomic.com/autonomic-diagnosis)\n\n[자율신경실조증 치료방법 알아보기](https://healim-autonomic.com/autonomic-treatment)\n\n[전국 지점 안내](https://www.healim.com)",
     "isAutoPublished": true
   },
@@ -3444,7 +3443,7 @@
             // Reuse shared deduplicated fetch from HealimCloudDB (eliminates redundant 600KB downloads)
             var hubPromise = (window.HealimCloudDB && typeof window.HealimCloudDB.getHubData === 'function')
               ? window.HealimCloudDB.getHubData(!!force)
-              : fetch('/data/healim_community_hub.json?v=20261215_ssot2' + (force ? ('&t=' + Date.now()) : ''))
+              : fetch('/data/healim_community_hub.json?v=20261225_1496' + (force ? ('&t=' + Date.now()) : ''))
                   .then(function(res) { if (!res.ok) throw new Error('Static hub offline'); return res.json(); })
                   .then(function(json) { return json ? (json.data || json) : null; });
 
@@ -3750,7 +3749,8 @@
             pullFromHub: pullFromHub,
             syncPostToRemote: syncPostToRemote,
             syncDeleteToRemote: syncDeleteToRemote,
-            getInMemoryHubData: function() { return inMemoryHubData; }
+            getInMemoryHubData: function() { return inMemoryHubData; },
+            getHubData: function() { return inMemoryHubData; }
           };
         })();
         window.HealimUniversalSync = HealimUniversalSync;
@@ -3991,12 +3991,16 @@
         // Guarantees /reviews/, /columns/, /faq/ and all bottom sections across PC & Mobile match 100% identically!
         var liveHubList = null;
         try {
-          if (typeof HealimUniversalSync !== 'undefined' && typeof HealimUniversalSync.getHubData === 'function') {
-            var uhd = HealimUniversalSync.getHubData();
+          if (typeof HealimUniversalSync !== 'undefined') {
+            var uhd = typeof HealimUniversalSync.getInMemoryHubData === 'function'
+              ? HealimUniversalSync.getInMemoryHubData()
+              : (typeof HealimUniversalSync.getHubData === 'function' ? HealimUniversalSync.getHubData() : null);
             if (uhd && Array.isArray(uhd[key]) && uhd[key].length > 0) liveHubList = uhd[key];
           }
-          if (!liveHubList && window.HealimCloudDB && typeof window.HealimCloudDB.getData === 'function') {
-            var cdd = window.HealimCloudDB.getData();
+          if (!liveHubList && window.HealimCloudDB) {
+            var cdd = typeof window.HealimCloudDB.getData === 'function'
+              ? window.HealimCloudDB.getData()
+              : (typeof window.HealimCloudDB.getStatus === 'function' ? (window.HealimCloudDB.getStatus() || {}).data : null);
             if (cdd && Array.isArray(cdd[key]) && cdd[key].length > 0) liveHubList = cdd[key];
           }
         } catch(e) {}

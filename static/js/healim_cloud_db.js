@@ -17,7 +17,7 @@
 
   var DEFAULT_CLOUD_DB_URL = '';
   var STORAGE_KEY_CONFIG = 'healim_cloud_db_custom_url';
-  var HUB_ASSET_VERSION = '20261225_instant2';
+  var HUB_ASSET_VERSION = '20261225_1496';
   var HUB_TTL_MS = 60000;
 
   var callbacks = [];
@@ -647,6 +647,7 @@
     init: init,
     pull: pullFromCloudOrFallback,
     getHubData: getHubData,
+    getData: function() { return inMemoryData; },
     fetchFromCloud: fetchFromCloud,
     savePost: savePost,
     deletePost: deletePost,

@@ -398,7 +398,7 @@
         // If hub data hasn't finished loading yet on a cold visit, load it once and open modal seamlessly
         var loadHub = (window.HealimCloudDB && typeof window.HealimCloudDB.getHubData === 'function')
           ? window.HealimCloudDB.getHubData(false)
-          : fetch('/data/healim_community_hub.json?v=20261206_noimg').then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
+          : fetch('/data/healim_community_hub.json?v=20261225_1496').then(function(r) { return r.ok ? r.json() : null; }).catch(function() { return null; });
 
         loadHub.then(function(data) {
           if (data) hydrateHubCache(data);

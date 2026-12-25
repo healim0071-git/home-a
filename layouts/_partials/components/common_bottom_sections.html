@@ -194,6 +194,29 @@
       <!-- 6-Review Grid -->
       <div id="commonBottomReviewsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 mb-8">
         <!-- Review 1 -->
+        <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-hub-70-1798194101496')">
+          <div class="relative overflow-hidden h-44 bg-slate-100">
+            <img src="/images/reviews/review_2.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
+            <div class="absolute top-3 left-3 bg-[#0d3a42]/80 backdrop-blur-xs text-white text-[11px] font-semibold px-2.5 py-1 rounded-full">
+              🔒 의료법 보호 흐림처리
+            </div>
+          </div>
+          <div class="p-5 flex flex-col flex-grow">
+            <span class="text-xs font-bold text-[#1c6e78] mb-1.5">야간 심계항진 &amp; 교감신경</span>
+            <h3 class="text-base font-bold text-[#0d3a42] mb-2 leading-snug">
+              누우면 심장이 쿵쿵 울리고 숨이 가쁘던 야간 교감신경 항진, 평온을 찾았습니다
+            </h3>
+            <p class="text-xs text-[#666666] leading-relaxed mb-4 flex-grow">
+              조용히 자리에 누우면 가슴속에서 심장이 쿵쿵 울리며 맥박이 빨라지고, 숨이 얕아지며 식은땀이 났습니다. 심장내과 검사에서는 정상이라는 말뿐이었으나 해아림에서 자율신경 치료를 받...
+            </p>
+            <div class="pt-3 border-t border-[#f0f4f5] flex items-center justify-between text-xs text-[#888888]">
+              <span>40대 주부 이OO 님 · 2026.12.25</span>
+              <a href="/reviews/?id=rev-hub-70-1798194101496" onclick="event.preventDefault(); event.stopPropagation(); openCommonBottomDetail('reviews', 'rev-hub-70-1798194101496')" class="text-[#1c6e78] font-semibold hover:underline">상세보기 &gt;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
         <div class="bg-white rounded-xl border border-[#e0eaec] overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col cursor-pointer" onclick="openCommonBottomDetail('reviews', 'rev-0-1796173200000')">
           <div class="relative overflow-hidden h-44 bg-slate-100">
             <img src="/images/reviews/review_3.jpg" alt="치료후기 사진" class="bottom-review-blurred-img w-full h-full object-cover" loading="lazy" decoding="async">
@@ -553,11 +576,11 @@
 {{- $isCommunityPage := in (slice "/columns/" "/faq/" "/reviews/" "/youtube/") .RelPermalink -}}
 {{- $isAdminPage := eq .RelPermalink "/admin/" -}}
 {{- if and (not $isCommunityPage) (not $isAdminPage) -}}
-    <script src="/js/auto_faq_engine.js?v=20261225_instant2" defer></script>
-    <script src="/js/auto_column_engine.js?v=20261225_instant2" defer></script>
-    <script src="/js/auto_review_engine.js?v=20261225_instant2" defer></script>
-    <script src="/js/healim_cloud_db.js?v=20261225_instant2" defer></script>
+    <script src="/js/auto_faq_engine.js?v=20261225_rev71" defer></script>
+    <script src="/js/auto_column_engine.js?v=20261225_rev71" defer></script>
+    <script src="/js/auto_review_engine.js?v=20261225_rev71" defer></script>
+    <script src="/js/healim_cloud_db.js?v=20261225_rev71" defer></script>
 {{- end -}}
-    <script src="/js/common_bottom_engine.js?v=20261225_instant2" defer></script>
+    <script src="/js/common_bottom_engine.js?v=20261225_rev71" defer></script>
   </div>
 </div>
