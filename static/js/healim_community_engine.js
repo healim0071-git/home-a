@@ -4243,7 +4243,8 @@
                   '<span><strong>자율신경 FAQ 자동 발행</strong>: 주 2~3회 (오전 08:00~11:00 랜덤)</span>' +
                   '<span class="text-[#888888] mx-1">|</span>' +
                   '<span id="autoFaqNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-                  '<button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+                  '<button type="button" id="btnTriggerFaqPublish" onclick="triggerAutoFaqPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+                  '<a href="https://github.com/healim0071-git/home-a/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>' +
                   '<button type="button" onclick="forceSyncAllCommunity()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="PC·모바일 기기 간 데이터 불일치 해결 및 최신 FAQ 즉시 동기화">🔄 최신 동기화</button>';
                 faqBadge.dataset.hydrated = '1';
               }
@@ -4264,7 +4265,8 @@
                   '<span><strong>자율신경 치료칼럼 자동 발행</strong>: 주 4~5회 (오전 08:00~11:00 랜덤)</span>' +
                   '<span class="text-[#888888] mx-1">|</span>' +
                   '<span id="autoColumnNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-                  '<button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>' +
+                  '<button type="button" id="btnTriggerColumnPublish" onclick="triggerAutoColumnPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+                  '<a href="https://github.com/healim0071-git/home-a/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>' +
                   '<button type="button" id="btnOpenCustomTitleColumnModal" onclick="openCustomTitleColumnModal()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="제목을 직접 입력하여 맞춤 임상 칼럼 생성 및 발행">✍️ 제목설정발행</button>' +
                   '<button type="button" onclick="forceSyncAllCommunity()" class="ml-1 text-xs px-2.5 py-1 bg-[#1c6e78] text-white rounded hover:bg-[#0d3a42] font-bold transition-colors shadow-2xs" title="PC·모바일 기기 간 데이터 불일치 해결 및 최신 SSOT 즉시 동기화">🔄 최신 동기화</button>';
                 colBadge.dataset.hydrated = '1';
@@ -4286,7 +4288,8 @@
                   '<span><strong>자율신경 치료후기 자동 발행</strong>: 4개월당 2~6회 (랜덤 일시)</span>' +
                   '<span class="text-[#888888] mx-1">|</span>' +
                   '<span id="autoReviewNextScheduleText" class="text-[#1c6e78] font-semibold">다음 예정: 확인 중...</span>' +
-                  '<button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="스케줄 대기 없이 지금 즉시 1편 자동 발행">⚡ 즉시 1편 발행</button>';
+                  '<button type="button" id="btnTriggerReviewPublish" onclick="triggerAutoReviewPublishManual()" class="ml-1 text-xs px-2.5 py-1 bg-white border border-[#badfe3] rounded hover:bg-[#eaf3f4] text-[#1c6e78] font-bold transition-colors shadow-2xs" title="현재 브라우저 미리보기용 즉시 1편 발행">⚡ 즉시 1편 발행</button>' +
+                  '<a href="https://github.com/healim0071-git/home-a/actions/workflows/auto-publish.yml" target="_blank" rel="noopener noreferrer" class="ml-1 text-xs px-2.5 py-1 bg-[#0d3a42] text-white rounded hover:bg-[#1c6e78] font-bold transition-colors shadow-2xs no-underline" title="토큰 없이 PC·모바일·모든 방문자에게 100% 공식 즉시발행 (Run workflow 클릭)">🌐 PC·모바일 공식발행 ↗</a>';
                 revBadge.dataset.hydrated = '1';
               }
               revBadge.style.display = 'flex';
