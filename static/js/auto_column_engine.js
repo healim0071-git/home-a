@@ -1634,6 +1634,7 @@
       hookType: article.hookType || '',
       endingType: article.endingType || '',
       isCustom: true,
+      isManualInstantPublish: true,
       isAutoPublished: true,
       createdAt: now,
       updatedAt: now
@@ -2210,8 +2211,8 @@
 
   function updateStatusBadgeUI(state) {
     var el = document.getElementById('autoColumnNextScheduleText');
-    if (el) {
-      el.textContent = formatDateTime(state.nextScheduledTime);
+    if (el && state) {
+      el.textContent = '다음 예정: ' + formatDateTime(state.nextScheduledTime);
     }
   }
 
@@ -2230,6 +2231,7 @@
   window.publishCustomColumnPost = publishCustomColumnPost;
   window.openCustomTitleColumnModal = openCustomTitleColumnModal;
   window.closeCustomTitleColumnModal = closeCustomTitleColumnModal;
+  window.updateAutoColumnStatusUI = updateStatusBadgeUI;
   window.triggerAutoColumnPublishManual = function() {
     var isHealimAdmin = false;
     if (typeof window.isHealimSuperAdmin === 'function') {

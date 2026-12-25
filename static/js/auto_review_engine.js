@@ -699,6 +699,14 @@
       if (poolLength === 0) return null;
 
       var existingTitles = getExistingReviewTitles();
+      try {
+        var detAlready = getDeterministicScheduledReviews([], Date.now());
+        if (Array.isArray(detAlready)) {
+          detAlready.forEach(function(it) {
+            if (it && it.title) existingTitles.add(normalizeReviewTitle(it.title));
+          });
+        }
+      } catch(e) {}
 
       // 1 & 3. 미발행이면서 영구 삭제 블랙리스트에 없는 항목 순회 탐색
       var chosenIndex = -1;
@@ -749,6 +757,7 @@
         hasTreatment: !!poolItem.hasTreatment,
         treatmentType: poolItem.treatmentType || null,
         isCustom: true,
+        isManualInstantPublish: true,
         isAutoPublished: true,
         poolId: poolItem.id,
         createdAt: pubTimestamp,
@@ -846,6 +855,7 @@
   window.getAutoReviewState = getAutoReviewState;
   window.calculateNextReviewScheduleTime = calculateNextReviewScheduleTime;
   window.formatReviewScheduleTime = formatScheduleTime;
+  window.updateAutoReviewStatusUI = updateAutoReviewStatusUI;
 
   window.triggerAutoReviewPublishManual = function() {
     var isHealimAdmin = false;
@@ -870,6 +880,9 @@
 
     var published = checkAndRunAutoReviewPublish(true);
     if (published) {
+      if (typeof window.currentReviewsPage !== 'undefined') {
+        window.currentReviewsPage = 1;
+      }
       if (typeof renderReviewsList === 'function') {
         try { renderReviewsList(); } catch(e) {}
       }

@@ -21,8 +21,9 @@
                 var kept = (JSON.parse(rawC) || []).filter(function(p) {
                   if (!p || !p.id) return false;
                   var sid = String(p.id);
-                  if (p.isAutoPublished === true || p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid)) return false;
                   if (p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) return false;
+                  if (p.isManualInstantPublish === true) return true;
+                  if (p.isAutoPublished === true || p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid)) return false;
                   return p.isEdited === true || p.isManualCustom === true || p.isCustom === true;
                 });
                 safeSet(cKey, JSON.stringify(kept));
@@ -500,8 +501,9 @@
         function isGenuineManualBottomPost(p) {
           if (!p || !p.id) return false;
           var sid = String(p.id);
-          if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid)) return false;
           if (boardKey === 'reviews' && p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) return false;
+          if (p.isManualInstantPublish === true) return true;
+          if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(sid)) return false;
           return p.isEdited === true || p.isManualCustom === true || p.isCustom === true;
         }
 

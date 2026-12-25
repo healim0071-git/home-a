@@ -14,10 +14,11 @@
           function isManualUserPostForCleanup(p) {
             if (!p || !p.id) return false;
             var strId = String(p.id);
-            if (p.isAutoPublished === true || p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
+            if (p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) {
               return false;
             }
-            if (p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) {
+            if (p.isManualInstantPublish === true) return true;
+            if (p.isAutoPublished === true || p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
               return false;
             }
             if (p.isEdited === true || p.isManualCustom === true) return true;
@@ -3538,7 +3539,7 @@
                     var strId = String(p.id);
                     var isAutoOrSeed = (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId));
                     var isStaleInsomniaRev = (bKey === 'reviews' && p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title));
-                    var isGenuineManual = !isAutoOrSeed && !isStaleInsomniaRev && (p.isEdited === true || p.isManualCustom === true || p.isCustom === true);
+                    var isGenuineManual = !isStaleInsomniaRev && (p.isManualInstantPublish === true || (!isAutoOrSeed && (p.isEdited === true || p.isManualCustom === true || p.isCustom === true)));
                     if (isGenuineManual && !seenIds[strId]) {
                       seenIds[strId] = true;
                       merged.push(p);
@@ -3871,10 +3872,11 @@
         function isGenuineManualPost(p) {
           if (!p || !p.id) return false;
           var strId = String(p.id);
-          if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
+          if (key === 'reviews' && p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) {
             return false;
           }
-          if (key === 'reviews' && p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) {
+          if (p.isManualInstantPublish === true) return true;
+          if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) {
             return false;
           }
           if (p.isEdited === true || p.isManualCustom === true || p.isCustom === true) return true;
@@ -4246,6 +4248,7 @@
                 faqBadge.dataset.hydrated = '1';
               }
               faqBadge.style.display = 'flex';
+              if (typeof window.checkAndRunAutoFaqPublish === 'function') { try { window.checkAndRunAutoFaqPublish(false); } catch(e) {} }
             } else {
               faqBadge.innerHTML = '';
               delete faqBadge.dataset.hydrated;
@@ -4267,6 +4270,7 @@
                 colBadge.dataset.hydrated = '1';
               }
               colBadge.style.display = 'flex';
+              if (typeof window.checkAndRunAutoColumnPublish === 'function') { try { window.checkAndRunAutoColumnPublish(false); } catch(e) {} }
             } else {
               colBadge.innerHTML = '';
               delete colBadge.dataset.hydrated;
@@ -4286,6 +4290,7 @@
                 revBadge.dataset.hydrated = '1';
               }
               revBadge.style.display = 'flex';
+              if (typeof window.checkAndRunAutoReviewPublish === 'function') { try { window.checkAndRunAutoReviewPublish(false); } catch(e) {} }
             } else {
               revBadge.innerHTML = '';
               delete revBadge.dataset.hydrated;
@@ -6321,7 +6326,7 @@
                 vaultList = vaultList.filter(function(it) {
                   if (!it || isDeletedPostId(bKey, it.id, it)) return false;
                   var strId = String(it.id || '');
-                  if (it.isEdited === true || it.isManualCustom === true) return true;
+                  if (it.isEdited === true || it.isManualCustom === true || it.isManualInstantPublish === true) return true;
                   if (it.isCustom === true && !it.isAutoPublished && !/^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) return true;
                   return false;
                 });
