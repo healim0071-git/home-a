@@ -475,7 +475,7 @@ sections:
         </div>
         </div>
 
-        <script src="/js/healim_cloud_db.js?v=20261121_opt" defer></script>
+        <script src="/js/healim_cloud_db.js?v=20261225_instant2" defer></script>
         <script>
         (function() {
           var currentActiveTab = 'all';

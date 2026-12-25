@@ -17,7 +17,7 @@
 
   var DEFAULT_CLOUD_DB_URL = '';
   var STORAGE_KEY_CONFIG = 'healim_cloud_db_custom_url';
-  var HUB_ASSET_VERSION = '20261215_ssot2';
+  var HUB_ASSET_VERSION = '20261225_instant2';
   var HUB_TTL_MS = 60000;
 
   var callbacks = [];
@@ -347,6 +347,20 @@
       rawV = localStorage.getItem(vKey);
       localList = rawV ? (JSON.parse(rawV) || []) : [];
     } catch (e) { localList = []; }
+    // Also union healim_custom_<board>_posts + in-memory instant posts so custom/instant posts can NEVER be wiped
+    try {
+      var cKey = (bKey === 'youtube') ? 'healim_custom_youtube_posts' : ('healim_custom_' + bKey + '_posts');
+      var rawC = localStorage.getItem(cKey);
+      var cArr = rawC ? (JSON.parse(rawC) || []) : [];
+      if (Array.isArray(cArr) && cArr.length > 0) {
+        localList = cArr.concat(localList);
+      }
+    } catch (e) { }
+    try {
+      if (window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS[bKey])) {
+        localList = window.__HEALIM_INSTANT_POSTS[bKey].concat(localList);
+      }
+    } catch (e) { }
     var editedMap = {};
     try { editedMap = JSON.parse(localStorage.getItem('healim_edited_posts_' + bKey) || '{}'); } catch (e) { }
 
@@ -357,14 +371,15 @@
       deletedIds = d1.concat(d2).map(String);
     } catch (e) { }
 
-    // 1. Preserve ONLY genuinely hand-written/edited custom posts from local
+    // 1. Preserve genuinely hand-written/edited/manual-instant-published custom posts from local
     // NEVER preserve stale per-device auto-published caches (prevents PC vs Mobile drift)
     var customLocalPosts = localList.filter(function (p) {
       if (!p || !p.id) return false;
       var strId = String(p.id);
       if (deletedIds.indexOf(strId) !== -1) return false;
-      if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) return false;
       if (bKey === 'reviews' && p.title && /3년 만성 불면증|수면제를 끊었습니다|조기 각성, 아침까지 숙면|악몽과 가위눌림|새벽 4시까지 잠을 못 이루던/.test(p.title)) return false;
+      if (p.isManualInstantPublish === true) return true;
+      if (p.isAutoPublished === true || !!p.poolId || /^(faq-auto-|col-auto-|col-p51-|faq-hub-|col-hub-|faq-sched-|col-sched-|rev-sched-|reviews-\d{10,})/.test(strId)) return false;
       if (p.isEdited === true || p.isManualCustom === true || p.isCustom === true) return true;
       return false;
     });

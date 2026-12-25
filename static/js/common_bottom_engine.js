@@ -509,6 +509,11 @@
 
         var customPosts = [];
         try { customPosts = (JSON.parse(localStorage.getItem('healim_custom_' + boardKey + '_posts') || '[]') || []).filter(isGenuineManualBottomPost); } catch(e) {}
+        try {
+          if (window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS[boardKey])) {
+            customPosts = window.__HEALIM_INSTANT_POSTS[boardKey].filter(isGenuineManualBottomPost).concat(customPosts);
+          }
+        } catch(e) {}
         var storedBoardPosts = [];
         try {
           var rawB = JSON.parse(localStorage.getItem('healim_board_' + boardKey) || '[]') || [];

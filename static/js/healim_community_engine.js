@@ -3519,6 +3519,13 @@
                 var vKey = 'healim_vault_all_posts_' + bKey;
                 var rawV = localStorage.getItem(vKey);
                 var localList = rawV ? (JSON.parse(rawV) || []) : [];
+                var customPostsList = (bKey === 'youtube') ? getCustomYoutubePosts() : getCustomUserPosts(bKey);
+                if (Array.isArray(customPostsList) && customPostsList.length > 0) {
+                  localList = customPostsList.concat(localList);
+                }
+                if (window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS[bKey])) {
+                  localList = window.__HEALIM_INSTANT_POSTS[bKey].concat(localList);
+                }
                 var editedMap = getEditedPostsMap(bKey);
                 var merged = [];
                 var seenIds = {};
@@ -3970,7 +3977,12 @@
         // 1. Authoritative User Edited Posts (Absolute Top Precedence on F5 / Reload)
         Object.keys(editedMap).forEach(function(eid) { addPostItem(editedMap[eid]); });
 
-        // 2. Genuine User-written manual custom posts ONLY (never stale per-device auto-published remnants)
+        // 2. Genuine User-written / manual instant-published custom posts ONLY (never stale per-device auto-published remnants)
+        if (window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS[key])) {
+          window.__HEALIM_INSTANT_POSTS[key].forEach(function(p) {
+            if (isGenuineManualPost(p)) addPostItem(p);
+          });
+        }
         customList.forEach(function(p) {
           if (isGenuineManualPost(p)) addPostItem(p);
         });
@@ -4114,6 +4126,9 @@
         window.renderReviewsList = function() { renderReviewsList(); };
         window.renderYoutubeList = function() { renderYoutubeList(); };
         window.renderColumnsList = function() { renderColumnsList(); };
+        window.resetFaqPage = function() { currentFaqPage = 1; };
+        window.resetReviewsPage = function() { currentReviewsPage = 1; };
+        window.resetColumnsPage = function() { currentColumnsPage = 1; };
 
         // Active States
         var activeTab = 'faq';

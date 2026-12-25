@@ -1613,7 +1613,7 @@
     }
 
     var dateStr = formatDateOnly(new Date());
-    var postId = 'col-auto-' + now;
+    var postId = 'col-manual-' + now;
 
     var colTitle = sanitizeMedicalCompliance(article.title);
     var colSummary = sanitizeMedicalCompliance(article.summary || '');
@@ -1622,7 +1622,7 @@
 
     var newPost = {
       id: postId,
-      poolId: article.idPrefix,
+      sourcePoolId: article.idPrefix,
       category: '칼럼',
       author: '해아림한의원',
       date: dateStr,
@@ -1634,8 +1634,9 @@
       hookType: article.hookType || '',
       endingType: article.endingType || '',
       isCustom: true,
+      isManualCustom: true,
       isManualInstantPublish: true,
-      isAutoPublished: true,
+      isAutoPublished: false,
       createdAt: now,
       updatedAt: now
     };
@@ -1667,36 +1668,43 @@
       return false;
     }
 
-    // Insert at top of list
-    currentColumns.unshift(newPost);
+    // Insert at top of list (in-memory + custom-first with quota recovery)
     try {
-      localStorage.setItem(STORAGE_BOARD_KEY, JSON.stringify(currentColumns));
+      window.__HEALIM_INSTANT_POSTS = window.__HEALIM_INSTANT_POSTS || {};
+      window.__HEALIM_INSTANT_POSTS.columns = window.__HEALIM_INSTANT_POSTS.columns || [];
+      window.__HEALIM_INSTANT_POSTS.columns.unshift(newPost);
+    } catch(e) {}
 
-      // Save to Permanent Master Vault
-      var vaultList = [];
-      var rawV = localStorage.getItem('healim_vault_all_posts_columns');
-      if (rawV) vaultList = JSON.parse(rawV) || [];
-      vaultList = vaultList.filter(function(p) { return p.id !== newPost.id && normalizeColumnTitle(p.title) !== normNew; });
-      vaultList.unshift(newPost);
-      localStorage.setItem('healim_vault_all_posts_columns', JSON.stringify(vaultList));
-
-      // Save to IndexedDB
-      if (typeof window !== 'undefined' && window.HealimPermanentDB && window.HealimPermanentDB.saveVault) {
-        window.HealimPermanentDB.saveVault('columns', vaultList);
-      }
-
+    try {
       var customCols = [];
       var rawC = localStorage.getItem('healim_custom_columns_posts');
       if (rawC) customCols = JSON.parse(rawC) || [];
-      customCols = customCols.filter(function(p) { return p.id !== newPost.id && normalizeColumnTitle(p.title) !== normNew; });
+      customCols = customCols.filter(function(p) { return p && p.id !== newPost.id && normalizeColumnTitle(p.title) !== normNew; });
       customCols.unshift(newPost);
-      localStorage.setItem('healim_custom_columns_posts', JSON.stringify(customCols));
+      try {
+        localStorage.setItem('healim_custom_columns_posts', JSON.stringify(customCols));
+      } catch(quotaErr) {
+        ['healim_vault_all_posts_columns', 'healim_board_columns', 'healim_vault_all_posts_faq', 'healim_board_faq', 'healim_vault_all_posts_reviews', 'healim_board_reviews', 'healim_dynamic_faq_pool', 'healim_dynamic_column_pool'].forEach(function(ck) {
+          try { localStorage.removeItem(ck); } catch(e2) {}
+        });
+        localStorage.setItem('healim_custom_columns_posts', JSON.stringify(customCols));
+      }
+    } catch(e) {}
 
-      var rawLeg = localStorage.getItem('healim_community_posts_v2');
-      var legList = rawLeg ? (JSON.parse(rawLeg) || []) : [];
-      legList = legList.filter(function(p) { return p.id !== newPost.id && normalizeColumnTitle(p.title) !== normNew; });
-      legList.unshift(newPost);
-      localStorage.setItem('healim_community_posts_v2', JSON.stringify(legList));
+    currentColumns.unshift(newPost);
+    try {
+      localStorage.setItem(STORAGE_BOARD_KEY, JSON.stringify(currentColumns));
+    } catch(e) {}
+    try {
+      var vaultList = [];
+      var rawV = localStorage.getItem('healim_vault_all_posts_columns');
+      if (rawV) vaultList = JSON.parse(rawV) || [];
+      vaultList = vaultList.filter(function(p) { return p && p.id !== newPost.id && normalizeColumnTitle(p.title) !== normNew; });
+      vaultList.unshift(newPost);
+      localStorage.setItem('healim_vault_all_posts_columns', JSON.stringify(vaultList));
+      if (typeof window !== 'undefined' && window.HealimPermanentDB && window.HealimPermanentDB.saveVault) {
+        window.HealimPermanentDB.saveVault('columns', vaultList);
+      }
     } catch(e) {}
 
     // Update state
@@ -2255,6 +2263,9 @@
 
     var published = checkAndRunAutoColumnPublish(true);
     if (published) {
+      if (typeof window.resetColumnsPage === 'function') {
+        try { window.resetColumnsPage(); } catch(e) {}
+      }
       if (typeof window.renderColumnsList === 'function') {
         try { window.renderColumnsList(); } catch(e) {}
       }

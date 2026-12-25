@@ -389,6 +389,11 @@
         }
       } catch(e) {}
     });
+    if (typeof window !== 'undefined' && window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS.reviews)) {
+      window.__HEALIM_INSTANT_POSTS.reviews.forEach(function(it) {
+        if (it && it.title) titles.add(normalizeReviewTitle(it.title));
+      });
+    }
     if (typeof window !== 'undefined' && Array.isArray(window.defaultReviewsData)) {
       window.defaultReviewsData.forEach(function(it) {
         if (it && it.title) titles.add(normalizeReviewTitle(it.title));
@@ -721,9 +726,9 @@
         }
       }
 
-      // 만약 기존 풀에서 찾지 못했다면 신규 배치를 생성하여 미발행 글 탐색
+      // 만약 기존 풀에서 찾지 못했다면 신규 배치를 강제 생성하여 미발행 글 탐색
       if (chosenIndex === -1) {
-        ensureDynamicReviewBatch();
+        ensureDynamicReviewBatch(true);
         for (var j = 0; j < window.autoReviewContentPool.length; j++) {
           var cItem = window.autoReviewContentPool[j];
           var nT = normalizeReviewTitle(cItem.title);
@@ -746,7 +751,7 @@
 
       var imgIdx = (chosenIndex % 6) + 1;
       var newPost = {
-        id: 'reviews-' + pubTimestamp,
+        id: 'rev-manual-' + pubTimestamp,
         category: poolItem.category || '치료후기',
         author: poolItem.author || '30대 직장인 김OO 님',
         date: dateStr,
@@ -757,9 +762,10 @@
         hasTreatment: !!poolItem.hasTreatment,
         treatmentType: poolItem.treatmentType || null,
         isCustom: true,
+        isManualCustom: true,
         isManualInstantPublish: true,
-        isAutoPublished: true,
-        poolId: poolItem.id,
+        isAutoPublished: false,
+        sourcePoolId: poolItem.id,
         createdAt: pubTimestamp,
         updatedAt: pubTimestamp
       };
@@ -790,23 +796,42 @@
         return null;
       }
 
-      // 스토리지 및 IndexedDB 영구 반영
+      // 0. 메모리 즉시 반영 (스토리지 용량 초과·차단 환경에서도 화면 즉시 표시 보장)
       try {
-        currentRevList.unshift(newPost);
-        localStorage.setItem('healim_board_reviews', JSON.stringify(currentRevList));
+        window.__HEALIM_INSTANT_POSTS = window.__HEALIM_INSTANT_POSTS || {};
+        window.__HEALIM_INSTANT_POSTS.reviews = window.__HEALIM_INSTANT_POSTS.reviews || [];
+        window.__HEALIM_INSTANT_POSTS.reviews.unshift(newPost);
+      } catch(e) {}
 
-        var vaultList = [];
-        var rawV = localStorage.getItem('healim_vault_all_posts_reviews');
-        if (rawV) vaultList = JSON.parse(rawV) || [];
-        vaultList.unshift(newPost);
-        localStorage.setItem('healim_vault_all_posts_reviews', JSON.stringify(vaultList));
-
+      // 1. 핵심 소용량 커스텀 목록(healim_custom_reviews_posts) 최우선 저장 (용량 초과 시 대용량 캐시 비우고 재시도)
+      try {
         var customList = [];
         var rawC = localStorage.getItem('healim_custom_reviews_posts');
         if (rawC) customList = JSON.parse(rawC) || [];
+        customList = customList.filter(function(p) { return p && p.id !== newPost.id && normalizeReviewTitle(p.title) !== normNew; });
         customList.unshift(newPost);
-        localStorage.setItem('healim_custom_reviews_posts', JSON.stringify(customList));
+        try {
+          localStorage.setItem('healim_custom_reviews_posts', JSON.stringify(customList));
+        } catch(quotaErr) {
+          ['healim_vault_all_posts_columns', 'healim_board_columns', 'healim_vault_all_posts_faq', 'healim_board_faq', 'healim_vault_all_posts_reviews', 'healim_board_reviews', 'healim_dynamic_faq_pool', 'healim_dynamic_column_pool'].forEach(function(ck) {
+            try { localStorage.removeItem(ck); } catch(e2) {}
+          });
+          localStorage.setItem('healim_custom_reviews_posts', JSON.stringify(customList));
+        }
+      } catch(e) {}
 
+      // 2. 게시판/볼트 캐시 및 IndexedDB 개별 안전 반영 (한 곳 실패해도 customList 보호)
+      try {
+        currentRevList.unshift(newPost);
+        localStorage.setItem('healim_board_reviews', JSON.stringify(currentRevList));
+      } catch(e) {}
+      try {
+        var vaultList = [];
+        var rawV = localStorage.getItem('healim_vault_all_posts_reviews');
+        if (rawV) vaultList = JSON.parse(rawV) || [];
+        vaultList = vaultList.filter(function(p) { return p && p.id !== newPost.id && normalizeReviewTitle(p.title) !== normNew; });
+        vaultList.unshift(newPost);
+        localStorage.setItem('healim_vault_all_posts_reviews', JSON.stringify(vaultList));
         if (typeof window !== 'undefined' && window.HealimPermanentDB && window.HealimPermanentDB.saveVault) {
           window.HealimPermanentDB.saveVault('reviews', vaultList);
         }
@@ -880,23 +905,27 @@
 
     var published = checkAndRunAutoReviewPublish(true);
     if (published) {
-      if (typeof window.currentReviewsPage !== 'undefined') {
-        window.currentReviewsPage = 1;
+      if (typeof window.resetReviewsPage === 'function') {
+        try { window.resetReviewsPage(); } catch(e) {}
       }
-      if (typeof renderReviewsList === 'function') {
+      if (typeof window.renderReviewsList === 'function') {
+        try { window.renderReviewsList(); } catch(e) {}
+      } else if (typeof renderReviewsList === 'function') {
         try { renderReviewsList(); } catch(e) {}
       }
-      if (typeof syncBottomCommunity === 'function') {
-        try { syncBottomCommunity(); } catch(e) {}
+      if (typeof window.syncBottomCommunity === 'function') {
+        try { window.syncBottomCommunity(); } catch(e) {}
       }
       setTimeout(function() {
         alert('⚡ [자율신경 치료후기 신규 글 즉시 발행 완료]\n\n' +
               '제목: ' + published.title + '\n' +
               '작성자: ' + published.author + '\n' +
               '일자: ' + published.date + '\n\n' +
-              '현재 브라우저 목록 최상단에 즉시 반영되었습니다.\n' +
-              '(※ 정적 홈페이지 특성상 수동 즉시발행은 현재 브라우저에만 임시 저장되며, 모든 방문자·브라우저 공통 반영은 정기 스케줄 또는 서버 데이터 반영 시 동기화됩니다.)');
+              '현재 브라우저 목록 최상단(1페이지)에 즉시 반영되었습니다.\n' +
+              '(※ PC·모바일·모든 방문자에게 100% 공식 반영하려면 옆의 [🌐 PC·모바일 공식발행 ↗] 버튼을 이용해 주세요.)');
       }, 50);
+    } else {
+      alert('⚠️ 현재 대기 중인 미발행 치료후기를 찾지 못했습니다. 새로고침 후 다시 시도하거나 [🌐 PC·모바일 공식발행 ↗]을 이용해 주세요.');
     }
   };
 

@@ -1479,6 +1479,62 @@
             organ: '외부 스트레스 자극을 완충하는 전신 자율신경 회복 탄력성',
             herb: '체질 맞춤 안정기 관리 한약 및 생활 루틴',
             situation: '치료로 많이 좋아졌다가 가벼운 과로나 감기 뒤 증상이 살짝 올라와 걱정되시는'
+          },
+          {
+            q: '아침에 눈을 뜨자마자 심장이 빨리 뛰고 속이 메스꺼운 이유도 자율신경과 관련이 있나요?',
+            directAnswer: '기상 직후에는 코르티솔 각성 반응과 체위 변화가 겹쳐 교감신경 긴장이 높아지기 쉬우며, 빈혈·갑상선·저혈당·위염 등 내과적 원인을 감별한 뒤에도 반복된다면 아침 자율신경 전환 조절 저하를 의심해 볼 수 있습니다.',
+            organ: '기상 시 심박·혈압·위장 운동 전환을 담당하는 자율신경망',
+            herb: '소화기·신경 안정을 돕는 체질 맞춤 한약',
+            situation: '눈을 뜨자마자 가슴이 두근거리고 메스꺼워 아침 일과를 시작하기 힘드신'
+          },
+          {
+            q: '자율신경실조증이 있으면 사우나·반신욕이나 격렬한 운동을 피해야 하나요?',
+            directAnswer: '고온 사우나나 갑작스러운 고강도 운동은 말초 혈관 확장과 탈수를 유발해 기립성 어지럼증·빈맥을 악화시킬 수 있으므로, 초기에는 미지근한 족욕과 누워서 하거나 앉아서 하는 저강도 근력·호흡 운동부터 단계적으로 늘리는 것이 안전합니다.',
+            organ: '체온 변화와 운동 부하에 대응하는 말초 혈관·심박 조절 반사',
+            herb: '체력 회복과 순환 안정에 맞춘 한약 및 바이오피드백 훈련',
+            situation: '건강을 위해 사우나나 운동을 했다가 오히려 어지럼증과 탈진이 심해져 당황하신'
+          },
+          {
+            q: '오래 서 있거나 샤워할 때 다리가 붉게 변하고 무거워지는 것도 기립성 자율신경 증상인가요?',
+            directAnswer: '기립 시 하지 정맥에 혈액이 정체(venous pooling)되면 다리가 붓고 붉거나 보랏빛으로 변하며 어지럼·심박 상승이 동반될 수 있으며, 말초혈관 질환 감별과 함께 기립 혈압·심박 평가 및 수분·압박스타킹·하지 근력 관리가 도움이 됩니다.',
+            organ: '기립 시 하지 정맥 환류와 혈관 수축을 조절하는 자율신경 반사',
+            herb: '말초 순환과 기립 내성을 지원하는 체질 맞춤 한약',
+            situation: '샤워하거나 줄을 서 있을 때 다리가 묵직하고 눈앞이 아찔해져 불편하신'
+          },
+          {
+            q: '자율신경실조증 검사 전날 카페인이나 수면 부족이 HRV 결과에 영향을 주나요?',
+            directAnswer: '네, 2026 국제 HRV 측정 가이드라인에서도 카페인·니코틴·격렬한 운동·수면 부족·식사 직후 상태가 심박변이도 지표에 큰 영향을 미치므로, 검사 2~3시간 전 카페인·흡연을 피하고 안정 상태에서 측정하며 결과는 문진과 함께 종합 해석해야 합니다.',
+            organ: '호흡·체위·각성 상태에 민감하게 반응하는 심장 자율신경 조절망',
+            herb: '객관적 추적 지표에 맞춘 개별 한방 치료 계획',
+            situation: '정확한 자율신경 검사를 받기 위해 검사 전 주의사항이 궁금하신'
+          },
+          {
+            q: '자율신경실조증 환자가 불안약이나 베타차단제를 복용 중일 때 한약을 병행해도 되나요?',
+            directAnswer: '기존 처방약은 절대로 임의로 중단하지 않아야 하며, 복용 중인 약물 목록을 의료진에게 정확히 공유한 뒤 약물 간 상호작용과 간·신장 안전성을 확인하고 복용 간격(1~2시간)을 조정하여 협진 원칙하에 신중히 결정합니다.',
+            organ: '약물 치료와 한의학적 체질 관리가 조화를 이루어야 하는 자율신경 회복 과정',
+            herb: 'hGMP 기준 안전성 검토를 거친 체질 맞춤 한약',
+            situation: '신경과·정신건강의학과 약을 복용하면서 한방 치료 병행 여부가 궁금하신'
+          },
+          {
+            q: '스마트워치로 측정한 HRV 수치가 낮게 나오면 자율신경실조증으로 진단할 수 있나요?',
+            directAnswer: '스마트워치 HRV는 일상 추세를 참고하는 용도로는 유용하지만 측정 자세·움직임·수면·음주 등에 크게 흔들리므로 단독으로 자율신경실조증을 진단할 수 없으며, 증상 문진·기립 혈압/심박 평가·임상 검사를 종합해야 합니다.',
+            organ: '일상 활동과 회복 리듬에 따라 변동하는 자율신경 조절 지표',
+            herb: '임상 문진과 추적 지표를 바탕으로 한 개별 맞춤 관리',
+            situation: '웨어러블 기기의 HRV 수치가 계속 낮게 나와 걱정이 커지신'
+          },
+          {
+            q: '만성적인 목·어깨 결림과 거북목이 두근거림이나 어지럼증과 함께 나타나는 이유는 무엇인가요?',
+            directAnswer: '지속적인 스트레스와 과각성 상태에서는 후두하근·승모근 같은 두경부 근육의 만성 긴장과 자율신경 불편감이 함께 나타나기 쉬우며, 경추 디스크나 전정·심혈관 질환 감별을 우선한 뒤 근막 이완과 자율신경 안정 관리를 병행하는 것이 도움이 됩니다.',
+            organ: '두경부·흉곽 근막 긴장과 연계된 자율신경 스트레스 반응',
+            herb: '근긴장 완화와 신경 안정을 돕는 맞춤 한약·침·이완 수기요법',
+            situation: '뒷목이 뻣뻣할수록 머리가 멍하고 어지럼증·답답함이 함께 심해지시는'
+          },
+          {
+            q: '자율신경실조증 증상이 있을 때 꼭 대학병원 신경과나 순환기내과 검사를 먼저 받아야 하는 경우는 언제인가요?',
+            directAnswer: '실신, 흉통, 운동 시 호흡곤란, 맥박이 불규칙하게 뛰는 부정맥 의심, 신경학적 마비·언어장애, 급격한 체중감소나 발열이 동반된다면 자율신경 기능 이상으로 단정하지 말고 즉시 순환기내과·신경과에서 기질 질환을 우선 감별받아야 합니다.',
+            organ: '기질적 심혈관·신경계 질환 감별이 최우선인 안전 진료 체계',
+            herb: '기질 질환 배제 후 체질 변증에 따른 맞춤 회복 관리',
+            situation: '내 증상이 한의원에서 관리할 단계인지 대학병원 정밀 검사가 먼저인지 판단이 어려우신'
           }
         ];
 
@@ -1487,19 +1543,21 @@
           var newTitle = th.q;
           var normT = normalizeQuestionTitle(newTitle);
           if (!window.autoFaqContentPool.some(function(p) { return normalizeQuestionTitle(p.title) === normT; })) {
+            var lead = th.directAnswer ? ('**핵심 답변:** ' + th.directAnswer + '\n\n') : '';
             var answerText =
-              '진료실을 찾는 수많은 ' + th.situation + ' 자율신경실조증 환자분들께서 대학병원과 정밀 검진 센터를 전전하며 수차례 MRI, CT, 혈액 검사를 받아도 \"아무런 이상이 없으니 신경정신과나 가보라\"는 허탈한 답변을 듣고 좌절하시곤 합니다. 당사자는 일상생활을 유지할 수 없을 만큼 극심한 고통에 시달리는데, 영상 의학적 검사 결과는 정상이라는 괴리 앞에서 깊은 고립감에 빠지게 됩니다.\n\n' +
-              '이러한 현상이 발생하는 본질적인 이유는 특정 장기 조직 자체의 기질적인 파괴가 아닌, 장기와 뇌를 연결하는 자율신경계 신호 전달 체계의 혼선에 있습니다. ' + th.organ + '을 관장하는 교감신경과 부교감신경의 상호 길항 작용이 무너지면서, 뇌간의 비상경보 버튼이 꺼지지 않고 지속적인 과각성 신호를 내보내는 것입니다. 신경 세포막의 이온 통로가 불안정해지고 혈류 공급이 왜곡되면서 해당 부위의 감각 과민과 기능 저하가 악화됩니다.\n\n' +
-              '한의학에서는 이를 오장육부의 음양 평형이 깨지고 기혈 순환이 정체된 병증으로 진단합니다. 치료의 핵심은 단순 대증적 진통제나 신경안정제로 증상을 억누르는 것이 아니라, 과열된 중추 신경을 식히고 억압된 자가 치유 신경망을 되살리는 데 있습니다. ' + th.herb + '을 바탕으로 환자 개개인의 체질과 취약 장부에 맞춘 정밀 탕약 처방은 신경계의 항상성을 복원하며, 척추 신경절 약침 치료와 온열 뜸 요법은 정체된 혈류 통로를 시원하게 열어줍니다.\n\n' +
-              '자가 조절의 힘이 단단히 뿌리내릴 때, 자율신경계는 외부 스트레스라는 파도 속에서도 스스로 안정을 되찾을 수 있습니다. 해아림한의원에서는 치료 종료 단계까지 환자분의 체질에 맞춘 1:1 자율신경 수호 프로토콜을 성심을 다해 지도해 드립니다.\n\n' +
-              '[자율신경실조증 검사 알아보기](https://healim-autonomic.com/autonomic-diagnosis)\n\n' +
-              '[자율신경실조증 치료방법 알아보기](https://healim-autonomic.com/autonomic-treatment)\n\n' +
+              lead +
+              '진료실을 찾는 많은 ' + th.situation + ' 환자분들께서 심전도, 혈액검사, MRI 등 기본 검사에서 뚜렷한 기질적 이상이 발견되지 않아 답답함을 호소하십니다. 먼저 심장·갑상선·빈혈·신경계·이비인후과적 기질 질환의 가능성을 충분히 감별하는 것이 안전 진료의 출발점입니다.\n\n' +
+              '기질적 원인이 배제된 뒤에도 증상이 반복된다면 ' + th.organ + '의 조절 탄력성이 저하된 자율신경 기능 불균형 상태를 점검해 볼 필요가 있습니다. 해아림한의원에서는 HRV(심박변이도)와 정량화 뇌파(QEEG)를 단독 확진 도구가 아닌 보조 평가 지표로 활용하고, COMPASS-31 설문·기립 전후 혈압 및 심박 변화·상세 문진을 종합해 원인을 분석합니다.\n\n' +
+              '치료는 환자분의 증상 양상과 체질 변증에 따라 ' + th.herb + ', 침·약침, HRV 호흡 바이오피드백, 생활 리듬 교정 등을 단계적으로 조합합니다. 기존에 복용 중인 양약이 있다면 임의로 중단하지 않고 처방 의료진과 협의하는 안전 원칙을 준수하며, 증상과 기능 변화를 주기적으로 추적 평가합니다.\n\n' +
+              '[자율신경실조증 검사 알아보기](https://healim-autonomic.com/autonomic-diagnosis/)\n\n' +
+              '[자율신경실조증 치료방법 알아보기](https://healim-autonomic.com/autonomic-treatment/)\n\n' +
               '[전국 지점 안내](https://www.healim.com)';
 
             var item = {
               id: newId,
               category: '자율신경FAQ',
               title: newTitle,
+              summary: th.directAnswer || newTitle,
               image: getSafeFaqImage(curPoolCount + idx),
               content: answerText
             };
@@ -1651,6 +1709,21 @@
       ensureDynamicFaqBatch();
 
       var existingTitles = getExistingFaqTitles();
+      try {
+        var detAlreadyFaq = getDeterministicScheduledFaqs([], Date.now());
+        if (Array.isArray(detAlreadyFaq)) {
+          detAlreadyFaq.forEach(function(it) {
+            if (it && it.title) existingTitles.add(normalizeQuestionTitle(it.title));
+          });
+        }
+      } catch(e) {}
+      try {
+        if (window.__HEALIM_INSTANT_POSTS && Array.isArray(window.__HEALIM_INSTANT_POSTS.faq)) {
+          window.__HEALIM_INSTANT_POSTS.faq.forEach(function(it) {
+            if (it && it.title) existingTitles.add(normalizeQuestionTitle(it.title));
+          });
+        }
+      } catch(e) {}
       var poolLength = window.autoFaqContentPool.length;
       var candidatePoolItem = null;
       var chosenIndex = -1;
@@ -1659,22 +1732,22 @@
       for (var i = 0; i < poolLength; i++) {
         var testIdx = (state.poolIndex + i) % poolLength;
         var pItem = window.autoFaqContentPool[testIdx];
-        var normTitle = normalizeQuestionTitle(pItem.title);
+        var normTitle = normalizeQuestionTitle(sanitizeMedicalCompliance(pItem.title));
 
-        if (!existingTitles.has(normTitle) && !isFaqPoolBlacklisted(pItem)) {
+        if (!existingTitles.has(normTitle) && !existingTitles.has(normalizeQuestionTitle(pItem.title)) && !isFaqPoolBlacklisted(pItem)) {
           candidatePoolItem = pItem;
           chosenIndex = testIdx;
           break;
         }
       }
 
-      // 만약 기존 풀에서 찾지 못했다면 다시 한 번 신규 배치를 생성하여 미발행 글 탐색
+      // 만약 기존 풀에서 찾지 못했다면 다시 한 번 신규 배치를 강제 생성하여 미발행 글 탐색
       if (!candidatePoolItem) {
-        ensureDynamicFaqBatch();
+        ensureDynamicFaqBatch(true);
         for (var j = 0; j < window.autoFaqContentPool.length; j++) {
           var cand = window.autoFaqContentPool[j];
-          var n = normalizeQuestionTitle(cand.title);
-          if (!existingTitles.has(n) && !isFaqPoolBlacklisted(cand)) {
+          var n = normalizeQuestionTitle(sanitizeMedicalCompliance(cand.title));
+          if (!existingTitles.has(n) && !existingTitles.has(normalizeQuestionTitle(cand.title)) && !isFaqPoolBlacklisted(cand)) {
             candidatePoolItem = cand;
             chosenIndex = j;
             break;
@@ -1698,7 +1771,7 @@
       var faqContent = ensureAeoGeoDirectAnswerFaq(rawFaqContent, poolItem.title, poolItem.summary, poolItem.category);
 
       var newPost = {
-        id: 'faq-auto-' + pubTimestamp,
+        id: 'faq-manual-' + pubTimestamp,
         category: poolItem.category || '자율신경FAQ',
         author: '해아림한의원',
         date: dateStr,
@@ -1709,8 +1782,8 @@
         isCustom: true,
         isManualCustom: true,
         isManualInstantPublish: true,
-        isAutoPublished: true,
-        poolId: poolItem.id,
+        isAutoPublished: false,
+        sourcePoolId: poolItem.id,
         createdAt: pubTimestamp,
         updatedAt: pubTimestamp
       };
@@ -1743,36 +1816,43 @@
         return null;
       }
 
-      currentFaqList.unshift(newPost);
+      try {
+        window.__HEALIM_INSTANT_POSTS = window.__HEALIM_INSTANT_POSTS || {};
+        window.__HEALIM_INSTANT_POSTS.faq = window.__HEALIM_INSTANT_POSTS.faq || [];
+        window.__HEALIM_INSTANT_POSTS.faq.unshift(newPost);
+      } catch(e) {}
+
+      try {
+        var customList = [];
+        var rawC = localStorage.getItem('healim_custom_faq_posts');
+        if (rawC) customList = JSON.parse(rawC) || [];
+        customList = customList.filter(function(p) { return p && p.id !== newPost.id && normalizeQuestionTitle(p.title) !== normCandidate; });
+        customList.unshift(newPost);
         try {
-          localStorage.setItem('healim_board_faq', JSON.stringify(currentFaqList));
-
-          // Save to Permanent Master Vault
-          var vaultList = [];
-          var rawV = localStorage.getItem('healim_vault_all_posts_faq');
-          if (rawV) vaultList = JSON.parse(rawV) || [];
-          vaultList = vaultList.filter(function(p) { return p.id !== newPost.id && normalizeQuestionTitle(p.title) !== normCandidate; });
-          vaultList.unshift(newPost);
-          localStorage.setItem('healim_vault_all_posts_faq', JSON.stringify(vaultList));
-
-          // Save to IndexedDB
-          if (typeof window !== 'undefined' && window.HealimPermanentDB && window.HealimPermanentDB.saveVault) {
-            window.HealimPermanentDB.saveVault('faq', vaultList);
-          }
-
-          var customList = [];
-          var rawC = localStorage.getItem('healim_custom_faq_posts');
-          if (rawC) customList = JSON.parse(rawC) || [];
-          customList = customList.filter(function(p) { return p.id !== newPost.id && normalizeQuestionTitle(p.title) !== normCandidate; });
-          customList.unshift(newPost);
           localStorage.setItem('healim_custom_faq_posts', JSON.stringify(customList));
+        } catch(quotaErr) {
+          ['healim_vault_all_posts_columns', 'healim_board_columns', 'healim_vault_all_posts_faq', 'healim_board_faq', 'healim_vault_all_posts_reviews', 'healim_board_reviews', 'healim_dynamic_faq_pool', 'healim_dynamic_column_pool'].forEach(function(ck) {
+            try { localStorage.removeItem(ck); } catch(e2) {}
+          });
+          localStorage.setItem('healim_custom_faq_posts', JSON.stringify(customList));
+        }
+      } catch(e) {}
 
-          var rawLeg = localStorage.getItem('healim_community_posts_v2');
-          var legList = rawLeg ? (JSON.parse(rawLeg) || []) : [];
-          legList = legList.filter(function(p) { return p.id !== newPost.id && normalizeQuestionTitle(p.title) !== normCandidate; });
-          legList.unshift(newPost);
-          localStorage.setItem('healim_community_posts_v2', JSON.stringify(legList));
-        } catch(e) {}
+      currentFaqList.unshift(newPost);
+      try {
+        localStorage.setItem('healim_board_faq', JSON.stringify(currentFaqList));
+      } catch(e) {}
+      try {
+        var vaultList = [];
+        var rawV = localStorage.getItem('healim_vault_all_posts_faq');
+        if (rawV) vaultList = JSON.parse(rawV) || [];
+        vaultList = vaultList.filter(function(p) { return p && p.id !== newPost.id && normalizeQuestionTitle(p.title) !== normCandidate; });
+        vaultList.unshift(newPost);
+        localStorage.setItem('healim_vault_all_posts_faq', JSON.stringify(vaultList));
+        if (typeof window !== 'undefined' && window.HealimPermanentDB && window.HealimPermanentDB.saveVault) {
+          window.HealimPermanentDB.saveVault('faq', vaultList);
+        }
+      } catch(e) {}
 
       // 상태 전진 (선택된 인덱스 다음으로)
       state.lastPublishedTime = pubTimestamp;
@@ -1838,7 +1918,12 @@
 
     var published = checkAndRunAutoFaqPublish(true);
     if (published) {
-      if (typeof renderFaqList === 'function') {
+      if (typeof window.resetFaqPage === 'function') {
+        try { window.resetFaqPage(); } catch(e) {}
+      }
+      if (typeof window.renderFaqList === 'function') {
+        try { window.renderFaqList(); } catch(e) {}
+      } else if (typeof renderFaqList === 'function') {
         try { renderFaqList(); } catch(e) {}
       }
       if (typeof syncBottomCommunity === 'function') {
